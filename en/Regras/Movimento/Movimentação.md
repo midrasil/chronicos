@@ -1,4 +1,4 @@
-<!-- source: 34c23b3b33a5 -->
+<!-- source: a4887aef9842 -->
 # Movement
 
 During their Turn, a character can move across the battlefield using their **Movement**.
@@ -17,7 +17,7 @@ Movement can be used before and after the Action, and split between the two as t
 
 Each square moved costs **1 point of Movement**.
 
-Moving diagonally also costs only **1 point of Movement**. Astra does not use extra costs for diagonal movement.
+Moving diagonally also costs only **1 point of Movement**. Chronicos does not use extra costs for diagonal movement.
 
 A character can move through a square occupied by an **ally** (without staying in it), but not through a square occupied by any other creature.
 

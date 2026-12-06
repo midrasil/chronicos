@@ -1,7 +1,7 @@
-<!-- source: 5d6d76bf1c7b -->
+<!-- source: 2db551e91eaa -->
 # Character Creation
 
-**Character Creation** is the process of building a new character in Astra. The result is a sheet ready to play, with identity, Attributes, Skills and starting equipment.
+**Character Creation** is the process of building a new character in Chronicos. The result is a sheet ready to play, with identity, Attributes, Skills and starting equipment.
 
 The steps are done in order, but you can go back and adjust earlier choices while the character's concept takes shape.
 
@@ -16,4 +16,4 @@ Finally, round out the character with a name, appearance and backstory. The shee
 
 ---
 
-← [Back to Astra](../Readme.md)
+← [Back to Chronicos](../Readme.md)

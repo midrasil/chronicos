@@ -22,4 +22,4 @@ Esta seção organiza as regras usadas quando uma situação exige ordem de inic
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

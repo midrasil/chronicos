@@ -1,4 +1,4 @@
-Este é o catálogo de Consumíveis do núcleo do Astra. As regras de uso, de Drogas e de alquímicos estão em [Consumíveis](Consum%C3%ADveis.md).
+Este é o catálogo de Consumíveis do núcleo do Chronicos. As regras de uso, de Drogas e de alquímicos estão em [Consumíveis](Consum%C3%ADveis.md).
 
 ## Drogas
 

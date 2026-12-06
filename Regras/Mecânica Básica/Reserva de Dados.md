@@ -2,7 +2,7 @@ A **Reserva de Dados** representa a quantidade de dados utilizados para resolver
 
 ## Dados Utilizados
 
-O Astra utiliza **dados de dez faces**, representados pela abreviação **d10**. Cada ponto da Reserva de Dados corresponde a um d10 rolado: uma Reserva de **5 dados** significa rolar **5d10**.
+O Chronicos utiliza **dados de dez faces**, representados pela abreviação **d10**. Cada ponto da Reserva de Dados corresponde a um d10 rolado: uma Reserva de **5 dados** significa rolar **5d10**.
 
 ## Montando uma Reserva de Dados
 

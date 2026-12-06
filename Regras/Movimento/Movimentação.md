@@ -14,7 +14,7 @@ A Movimentação pode ser usada antes e depois da Ação, e dividida entre os do
 
 Cada quadrado percorrido custa **1 ponto de Movimentação**.
 
-Mover-se na diagonal também custa apenas **1 ponto de Movimentação**. O Astra não utiliza custos adicionais para deslocamentos diagonais.
+Mover-se na diagonal também custa apenas **1 ponto de Movimentação**. O Chronicos não utiliza custos adicionais para deslocamentos diagonais.
 
 Um personagem pode atravessar um quadrado ocupado por um **aliado** (sem permanecer nele), mas não um quadrado ocupado por qualquer outra criatura.
 

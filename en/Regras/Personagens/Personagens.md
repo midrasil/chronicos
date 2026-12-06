@@ -1,4 +1,4 @@
-<!-- source: 597b11b33100 -->
+<!-- source: fd7b652f47d8 -->
 # Characters
 
 This section gathers the elements that define a character's capabilities, resources, motivations and particularities.
@@ -38,4 +38,4 @@ These traits feed the [Dice Pool](../Mec%C3%A2nica%20B%C3%A1sica/Reserva%20de%20
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

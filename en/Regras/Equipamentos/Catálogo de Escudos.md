@@ -1,7 +1,7 @@
-<!-- source: 27425e63da67 -->
+<!-- source: 66d94d56940b -->
 # Shield Catalog
 
-This is the shield catalog of the Astra core. See [Shields](Escudos.md) for the Protection, Category, Minimum Strength and Properties rules.
+This is the shield catalog of the Chronicos core. See [Shields](Escudos.md) for the Protection, Category, Minimum Strength and Properties rules.
 
 **Value** is abstract and has no currency name.
 

@@ -1,7 +1,7 @@
-<!-- source: 3ff39e1f3ba4 -->
+<!-- source: d49c8f00703e -->
 # Item Catalog
 
-This is the Astra core's catalog of common items. Drugs and alchemicals are in the [Consumable Catalog](Cat%C3%A1logo%20de%20Consum%C3%ADveis.md). The Load and Value rules are in [Equipment](Equipamentos.md).
+This is the Chronicos core's catalog of common items. Drugs and alchemicals are in the [Consumable Catalog](Cat%C3%A1logo%20de%20Consum%C3%ADveis.md). The Load and Value rules are in [Equipment](Equipamentos.md).
 
 **Value** is abstract, has no currency name and may have decimals.
 

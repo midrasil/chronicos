@@ -1,4 +1,4 @@
-<!-- source: d77192cc8a29 -->
+<!-- source: ccd35c89277f -->
 # Creatures
 
 This section gathers the NPC sheet and the rules that classify characters and creatures.
@@ -12,4 +12,4 @@ The Capabilities only NPCs can have are in [NPC Capabilities](../Capacidades/Cap
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

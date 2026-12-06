@@ -1,9 +1,9 @@
-<!-- source: 1744644efc03 -->
+<!-- source: a5f546b7ac17 -->
 # Equipment
 
 Equipment is the objects characters carry and use, whether to attack, protect themselves or carry out other tasks.
 
-The Astra core currently organizes equipment into **five types**:
+The Chronicos core currently organizes equipment into **five types**:
 
 - [Weapons](Armas.md) — equipment used to attack.
 - [Armor](Armaduras.md) — equipment used for protection.
@@ -32,7 +32,7 @@ All equipment has a **Value**, used to compare prices and build budgets. Value i
 
 ## Load
 
-The weight of equipment is **not measured in kilograms**. In Astra, the space an item takes up is measured by its **Load**, a whole number. This applies equally to weapons, armor, shields, Consumables and common items. Very small items have Load 0 (see [Item Catalog](Cat%C3%A1logo%20de%20Itens.md)).
+The weight of equipment is **not measured in kilograms**. In Chronicos, the space an item takes up is measured by its **Load**, a whole number. This applies equally to weapons, armor, shields, Consumables and common items. Very small items have Load 0 (see [Item Catalog](Cat%C3%A1logo%20de%20Itens.md)).
 
 ### Maximum Load
 
@@ -57,4 +57,4 @@ Overload ends as soon as the Load is back within the limit.
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

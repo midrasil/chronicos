@@ -18,7 +18,7 @@ Quando sofre dano, o jogador marca uma quantidade de espaços igual ao dano rece
 
 ## Gravidade do Dano
 
-O Astra utiliza duas **gravidades** de dano: **superficial** e **agravado**. A diferença entre elas representa a gravidade do ferimento e o que é necessário para se recuperar dele.
+O Chronicos utiliza duas **gravidades** de dano: **superficial** e **agravado**. A diferença entre elas representa a gravidade do ferimento e o que é necessário para se recuperar dele.
 
 **Por padrão, todo dano é agravado.** A exceção é o dano que a própria fonte indica como superficial, como o [Desarmado](../Equipamentos/Armas.md#desarmado) e as armas Não letais. O Narrador também pode determinar que outras fontes causem dano superficial quando a situação pedir.
 

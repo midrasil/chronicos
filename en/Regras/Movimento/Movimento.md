@@ -1,4 +1,4 @@
-<!-- source: 85adea54b33b -->
+<!-- source: aa5443bdc09a -->
 # Moving
 
 This section gathers the movement rules used mainly during Tactical Scenes.
@@ -15,4 +15,4 @@ Movement happens within the structure of [Scenes and Conflicts](../Cenas%20e%20C
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

@@ -1,4 +1,4 @@
-As Cenas Táticas no **Astra** representam conflitos nos quais posição, tempo, movimentação e decisões tomadas durante a Cena passam a ter importância direta para o resultado.
+As Cenas Táticas no **Chronicos** representam conflitos nos quais posição, tempo, movimentação e decisões tomadas durante a Cena passam a ter importância direta para o resultado.
 
 O uso de um **mapa** é recomendado, com personagens e demais elementos da Cena ocupando posições específicas em quadrados.
 
@@ -20,7 +20,7 @@ Essa mudança não precisa acontecer apenas em combates. Perseguições, fugas, 
 
 Da mesma forma, nem todo conflito precisa ser tratado dessa maneira. Um confronto rápido, uma travessia sem risco ou uma ação cuja posição exata não seja importante pode continuar sendo resolvido de forma narrativa, utilizando testes e decisões sem dividir a Cena em Turnos.
 
-O objetivo dessa distinção é permitir que o Astra utilize precisão quando ela realmente acrescenta algo à Cena, sem transformar todas as situações em uma sequência rígida de ações, deslocamentos e medições.
+O objetivo dessa distinção é permitir que o Chronicos utilize precisão quando ela realmente acrescenta algo à Cena, sem transformar todas as situações em uma sequência rígida de ações, deslocamentos e medições.
 
 Rodadas, Turnos e Iniciativa estão em [A Cena](A%20Cena.md).
 

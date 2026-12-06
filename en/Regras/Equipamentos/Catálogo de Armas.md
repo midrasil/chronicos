@@ -1,7 +1,7 @@
-<!-- source: 1cc539f0d614 -->
+<!-- source: 5a2f87888d74 -->
 # Weapon Catalog
 
-This is the Astra core weapon catalog. The rules for the fields and Properties are in [Weapons](Armas.md).
+This is the Chronicos core weapon catalog. The rules for the fields and Properties are in [Weapons](Armas.md).
 
 Every weapon has the **Crafted** Origin, except the Improvised Weapon. When no Grip Property appears, the weapon uses one hand. **Value** is abstract, has no currency name and can have decimal places. A dash in the **Mastery** column means the weapon has no Mastery.
 

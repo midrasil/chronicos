@@ -1,4 +1,4 @@
-<!-- source: 09b175feace7 -->
+<!-- source: 0c73d1ba6804 -->
 # Health
 
 **Health** represents a character's physical condition and their ability to keep acting after being wounded.
@@ -21,7 +21,7 @@ When they take damage, the player marks a number of boxes equal to the damage ta
 
 ## Damage Severity
 
-Astra uses two damage **severities**: **superficial** and **aggravated**. The difference between them represents how serious the wound is and what it takes to recover from it.
+Chronicos uses two damage **severities**: **superficial** and **aggravated**. The difference between them represents how serious the wound is and what it takes to recover from it.
 
 **By default, all damage is aggravated.** The exception is damage that its own source marks as superficial, such as [Unarmed](../Equipamentos/Armas.md#unarmed) attacks and Nonlethal weapons. The Narrator can also decide that other sources deal superficial damage when the situation calls for it.
 

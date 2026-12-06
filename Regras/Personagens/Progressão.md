@@ -1,4 +1,4 @@
-No **Astra**, personagens não possuem níveis globais. Sua evolução acontece gradualmente por meio de aprimoramentos comprados com **Pontos de Experiência** (**XP**).
+No **Chronicos**, personagens não possuem níveis globais. Sua evolução acontece gradualmente por meio de aprimoramentos comprados com **Pontos de Experiência** (**XP**).
 
 ## Pontos de Experiência
 

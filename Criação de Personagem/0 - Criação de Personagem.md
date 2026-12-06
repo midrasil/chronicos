@@ -1,4 +1,4 @@
-**Criação de Personagem** é o processo de montar um novo personagem no Astra. O resultado é uma ficha pronta para jogar, com identidade, Atributos, Perícias e equipamento inicial.
+**Criação de Personagem** é o processo de montar um novo personagem no Chronicos. O resultado é uma ficha pronta para jogar, com identidade, Atributos, Perícias e equipamento inicial.
 
 As etapas são feitas em ordem, mas você pode voltar e ajustar escolhas anteriores enquanto o conceito do personagem se firma.
 
@@ -13,4 +13,4 @@ Por fim, feche o personagem com nome, aparência e história. A ficha está pron
 
 ---
 
-← [Voltar ao Astra](../Readme.md)
+← [Voltar ao Chronicos](../Readme.md)

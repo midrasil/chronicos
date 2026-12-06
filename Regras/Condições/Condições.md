@@ -35,4 +35,4 @@ As Condições costumam ser aplicadas por [Manobras](../Cenas%20e%20Conflitos/A%
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

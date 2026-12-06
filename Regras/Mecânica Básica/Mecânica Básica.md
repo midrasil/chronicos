@@ -1,4 +1,4 @@
-Esta seção reúne as regras fundamentais usadas para resolver ações no **Astra**.
+Esta seção reúne as regras fundamentais usadas para resolver ações no **Chronicos**.
 
 ## Regras
 
@@ -14,4 +14,4 @@ As características usadas para formar uma Reserva de Dados estão descritas em 
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

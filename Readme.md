@@ -1,16 +1,16 @@
-# Astra
+# Chronicos
 
-**Astra** é um sistema genérico de RPG de mesa, pensado para servir a diferentes cenários, gêneros e estilos de jogo. Os personagens são construídos livremente, sem classes nem níveis, e os conflitos podem ser resolvidos de forma narrativa ou tática, em mapa.
+**Chronicos** é um sistema genérico de RPG de mesa, pensado para servir a diferentes cenários, gêneros e estilos de jogo. Os personagens são construídos livremente, sem classes nem níveis, e os conflitos podem ser resolvidos de forma narrativa ou tática, em mapa.
 
 As regras se organizam em um **núcleo**, comum a qualquer mesa, sobre o qual podem ser construídos **módulos** que acrescentam regras para necessidades específicas, como magia ou veículos. Cada cenário escolhe os módulos que usa e pode ajustar partes do núcleo, como os Tipos de Criatura e os equipamentos disponíveis, sem precisar reescrevê-lo.
 
-No centro do Astra está a resolução da família **Storyteller**: Reservas de d10, dano superficial e agravado, Vontade, Ambição, Desejo e Convicções. Sobre ela, o jogo se organiza no formato de **Pathfinder 2e** e **Dungeons & Dragons**: Turnos com Ação e Movimentação, combate em quadrados, Condições e propriedades de armas.
+No centro do Chronicos está a resolução da família **Storyteller**: Reservas de d10, dano superficial e agravado, Vontade, Ambição, Desejo e Convicções. Sobre ela, o jogo se organiza no formato de **Pathfinder 2e** e **Dungeons & Dragons**: Turnos com Ação e Movimentação, combate em quadrados, Condições e propriedades de armas.
 
-O sistema possui forte integração com o **Foundry Virtual Tabletop**, que funciona como sua principal implementação digital. A proposta, entretanto, não é limitar o Astra ao ambiente virtual: suas regras são desenvolvidas para que possam ser utilizadas tanto em mesas presenciais quanto em outras plataformas.
+O sistema possui forte integração com o **Foundry Virtual Tabletop**, que funciona como sua principal implementação digital. A proposta, entretanto, não é limitar o Chronicos ao ambiente virtual: suas regras são desenvolvidas para que possam ser utilizadas tanto em mesas presenciais quanto em outras plataformas.
 
 ## Como se joga
 
-Uma partida de Astra reúne um **Narrador** e um grupo de **jogadores**. Cada jogador controla um personagem, chamado **personagem de jogador**. O Narrador descreve o mundo e as situações, interpreta todos os demais personagens, chamados **NPCs**, e aplica as regras.
+Uma partida de Chronicos reúne um **Narrador** e um grupo de **jogadores**. Cada jogador controla um personagem, chamado **personagem de jogador**. O Narrador descreve o mundo e as situações, interpreta todos os demais personagens, chamados **NPCs**, e aplica as regras.
 
 Quando um personagem tenta algo cujo resultado é incerto, o jogador faz um teste: rola dados de dez faces e conta os Sucessos obtidos (ver [Mecânica Básica](Regras/Mec%C3%A2nica%20B%C3%A1sica/Mec%C3%A2nica%20B%C3%A1sica.md)).
 

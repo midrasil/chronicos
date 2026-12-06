@@ -1,4 +1,4 @@
-<!-- source: 29bc7d7afd80 -->
+<!-- source: 0d7a938778bb -->
 # Conditions
 
 A **Condition** is a state that affects a character during a Scene, imposing mechanical effects while it stays active.
@@ -38,4 +38,4 @@ Conditions are usually applied by [Maneuvers](../Cenas%20e%20Conflitos/A%C3%A7%C
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)
