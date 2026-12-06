@@ -2,8 +2,8 @@
 
 - Elaborado por: opencode
 - Data: 2026-12-06
-- Branch: `docs/renomear-para-chronicos`
-- Estado: Chronicos é o novo nome do sistema na documentação ativa em PT/EN; [PR #104](https://github.com/midrasil/chronicos/pull/104) aberto para revisão. A retirada das Competências dos jogadores já entrou na `main` pelo [PR #103](https://github.com/midrasil/chronicos/pull/103).
-- Validação: 22 hashes atualizados; `git diff --check` passou; busca pelo nome antigo sem resultados no escopo; 97 páginas por idioma na validação local, com apenas o aviso conhecido sobre `LICENSE.md`.
-- Pendências: revisão editorial da renomeação; licença e publicação ficaram fora desta etapa. Foundry VTT não é prioridade neste momento.
-- ⭐ Próximo passo: revisar o README e o retorno da Criação de Personagem nos dois idiomas.
+- Branch: `docs/primeiro-livro-de-regras`
+- Estado: primeira versão do site estático em `site/`, com foco em leitura e consulta em português, a paleta oficial e um favicon de d10.
+- Validação: build de 100 páginas, links e âncoras verificados, navegação e busca por “Vontade” testadas no Edge a 1440 px e 390 px.
+- Pendências: revisão visual em celular real e escolha da hospedagem. A edição em inglês continua fora desta versão do site.
+- ⭐ Próximo passo: revisar o PR e experimentar a leitura de um capítulo longo no celular.
