@@ -6,6 +6,7 @@
 - `cofre/` concentra notas, rascunhos, tradução e configuração do Obsidian. `site/` usa essas notas como fonte sem duplicar as regras.
 - O workflow `.github/workflows/pages.yml` substitui a publicação antiga da wiki. O Pages recebe somente o artefato compilado e a geração da wiki do Foundry segue separada, conforme `tools/README.md`.
 - Validação: 100 páginas com links válidos na raiz e em `/chronicos/`; navegação e busca no Edge; geração da wiki PT/EN e do HTML do livro.
+- PR: [#106](https://github.com/midrasil/chronicos/pull/106).
 
 ## 2026-12-06 — Livro de regras online em português (opencode)
 
