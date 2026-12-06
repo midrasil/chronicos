@@ -1,4 +1,4 @@
-Este é o catálogo de escudos do núcleo do Astra. Consulte [Escudos](Escudos.md) para as regras de Proteção, Categoria, Força mínima e Propriedades.
+Este é o catálogo de escudos do núcleo do Chronicos. Consulte [Escudos](Escudos.md) para as regras de Proteção, Categoria, Força mínima e Propriedades.
 
 O **Valor** é abstrato e não possui nome de moeda.
 

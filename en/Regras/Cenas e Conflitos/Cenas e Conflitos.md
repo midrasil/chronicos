@@ -1,4 +1,4 @@
-<!-- source: cfcc02d806dc -->
+<!-- source: 565c5fd139ca -->
 # Scenes and Conflicts
 
 This section gathers the rules used when a situation calls for initiative order, Turns, positioning or direct opposition between characters.
@@ -25,4 +25,4 @@ This section gathers the rules used when a situation calls for initiative order,
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

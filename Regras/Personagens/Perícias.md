@@ -70,7 +70,7 @@ Em testes sobre o seu assunto, o personagem pode utilizar o Conhecimento Especí
 
 ## Perícias por Cenário
 
-Esta lista representa o **núcleo padrão** do Astra, mas cada cenário é livre para **adicionar, remover ou substituir** Perícias conforme o mundo e a proposta da campanha.
+Esta lista representa o **núcleo padrão** do Chronicos, mas cada cenário é livre para **adicionar, remover ou substituir** Perícias conforme o mundo e a proposta da campanha.
 
 - Um cenário **medieval** não teria **Dirigir** nem **Pilotar**, pois esses veículos não existem. Em troca, poderia incluir Perícias próprias, como **Etiqueta** ou **Comando**.
 - Um cenário de **ficção científica** manteria **Pilotar** e poderia adicionar Perícias como **Hacking** ou **Engenharia**.

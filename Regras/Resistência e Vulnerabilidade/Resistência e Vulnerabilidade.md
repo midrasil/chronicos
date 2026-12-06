@@ -41,4 +41,4 @@ O dano causado por [Zonas](../Cenas%20e%20Conflitos/Zonas.md) não utiliza a Abs
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

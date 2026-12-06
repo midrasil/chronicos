@@ -1,7 +1,7 @@
-<!-- source: d157eaae1d14 -->
+<!-- source: 925d5d8abfe4 -->
 # Advancement
 
-In **Astra**, characters have no global levels. They grow gradually through improvements purchased with **Experience Points** (**XP**).
+In **Chronicos**, characters have no global levels. They grow gradually through improvements purchased with **Experience Points** (**XP**).
 
 ## Experience Points
 

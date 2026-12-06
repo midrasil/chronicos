@@ -9,4 +9,4 @@ As Capacidades que só NPCs podem ter estão em [Capacidades de NPC](../Capacida
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

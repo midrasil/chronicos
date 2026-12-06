@@ -1,17 +1,17 @@
-<!-- source: 9ac3dd4cdb3e -->
-# Astra
+<!-- source: e14c20d6e41b -->
+# Chronicos
 
-**Astra** is a generic tabletop RPG system, designed to serve different settings, genres and play styles. Characters are built freely, without classes or levels, and conflicts can be resolved narratively or tactically, on a map.
+**Chronicos** is a generic tabletop RPG system, designed to serve different settings, genres and play styles. Characters are built freely, without classes or levels, and conflicts can be resolved narratively or tactically, on a map.
 
 The rules are organized into a **core**, shared by every table, on top of which **modules** can be built to add rules for specific needs, such as magic or vehicles. Each setting chooses the modules it uses and can adjust parts of the core, such as Creature Types and available equipment, without having to rewrite it.
 
-At the heart of Astra is the resolution of the **Storyteller** family: d10 Dice Pools, superficial and aggravated damage, Willpower, Ambition, Desire and Convictions. On top of it, play is organized in the format of **Pathfinder 2e** and **Dungeons & Dragons**: Turns with an Action and Movement, combat on a square grid, Conditions and weapon properties.
+At the heart of Chronicos is the resolution of the **Storyteller** family: d10 Dice Pools, superficial and aggravated damage, Willpower, Ambition, Desire and Convictions. On top of it, play is organized in the format of **Pathfinder 2e** and **Dungeons & Dragons**: Turns with an Action and Movement, combat on a square grid, Conditions and weapon properties.
 
-The system is tightly integrated with **Foundry Virtual Tabletop**, which works as its main digital implementation. The goal, however, is not to limit Astra to the virtual table: its rules are designed so they can be used both at in-person tables and on other platforms.
+The system is tightly integrated with **Foundry Virtual Tabletop**, which works as its main digital implementation. The goal, however, is not to limit Chronicos to the virtual table: its rules are designed so they can be used both at in-person tables and on other platforms.
 
 ## How to play
 
-A game of Astra brings together a **Narrator** and a group of **players**. Each player controls a character, called a **player character**. The Narrator describes the world and the situations, plays every other character, called **NPCs**, and applies the rules.
+A game of Chronicos brings together a **Narrator** and a group of **players**. Each player controls a character, called a **player character**. The Narrator describes the world and the situations, plays every other character, called **NPCs**, and applies the rules.
 
 When a character attempts something whose outcome is uncertain, the player makes a test: they roll ten-sided dice and count the Successes (see [Basic Mechanics](Regras/Mec%C3%A2nica%20B%C3%A1sica/Mec%C3%A2nica%20B%C3%A1sica.md)).
 

@@ -1,7 +1,7 @@
-<!-- source: d8fa4fd82520 -->
+<!-- source: 1eba350f5d91 -->
 # Basic Mechanics
 
-This section gathers the fundamental rules used to resolve actions in **Astra**.
+This section gathers the fundamental rules used to resolve actions in **Chronicos**.
 
 ## Rules
 
@@ -17,4 +17,4 @@ The traits used to build a Dice Pool are described in [Characters](../Personagen
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

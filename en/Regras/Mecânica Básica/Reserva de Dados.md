@@ -1,11 +1,11 @@
-<!-- source: 12456cc83a01 -->
+<!-- source: 0abfe54df860 -->
 # Dice Pool
 
 The **Dice Pool** is the number of dice used to resolve an action whose outcome is uncertain. The larger the Pool, the better the character's chances of a good result.
 
 ## Dice Used
 
-Astra uses **ten-sided dice**, written with the abbreviation **d10**. Each point of the Dice Pool is one d10 rolled: a Pool of **5 dice** means rolling **5d10**.
+Chronicos uses **ten-sided dice**, written with the abbreviation **d10**. Each point of the Dice Pool is one d10 rolled: a Pool of **5 dice** means rolling **5d10**.
 
 ## Building a Dice Pool
 

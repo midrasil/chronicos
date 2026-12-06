@@ -1,4 +1,4 @@
-Este é o catálogo de armas do núcleo do Astra. As regras dos campos e das Propriedades estão em [Armas](Armas.md).
+Este é o catálogo de armas do núcleo do Chronicos. As regras dos campos e das Propriedades estão em [Armas](Armas.md).
 
 Todas as armas são de Origem **Fabricada**, exceto a Arma Improvisada. Quando nenhuma Propriedade de Empunhadura aparece, a arma utiliza uma mão. O **Valor** é abstrato, não possui nome de moeda e pode conter casas decimais. Um travessão na coluna **Maestria** indica que a arma não possui Maestria.
 

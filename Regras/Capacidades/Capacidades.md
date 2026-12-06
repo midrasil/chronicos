@@ -5,4 +5,4 @@ As **Capacidades** do núcleo são exclusivas de NPCs. Elas são escolhidas pelo
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

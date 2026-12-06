@@ -1,7 +1,7 @@
-<!-- source: a025ff345651 -->
+<!-- source: 1016fe222bdd -->
 # Tactical Scenes
 
-Tactical Scenes in **Astra** represent conflicts in which position, timing, movement and the decisions made during the Scene directly matter to the outcome.
+Tactical Scenes in **Chronicos** represent conflicts in which position, timing, movement and the decisions made during the Scene directly matter to the outcome.
 
 Using a **map** is recommended, with characters and other Scene elements occupying specific positions in squares.
 
@@ -23,7 +23,7 @@ This shift does not have to happen only in combat. Chases, escapes, infiltration
 
 Likewise, not every conflict needs to be handled this way. A quick fight, a riskless crossing or an action whose exact position does not matter can still be resolved narratively, using tests and decisions without dividing the Scene into Turns.
 
-The purpose of this distinction is to let Astra use precision when it really adds something to the Scene, without turning every situation into a rigid sequence of actions, moves and measurements.
+The purpose of this distinction is to let Chronicos use precision when it really adds something to the Scene, without turning every situation into a rigid sequence of actions, moves and measurements.
 
 Rounds, Turns and Initiative are in [The Scene](A%20Cena.md).
 

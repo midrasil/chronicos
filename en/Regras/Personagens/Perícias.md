@@ -1,4 +1,4 @@
-<!-- source: b7df3035c679 -->
+<!-- source: 5299367b690b -->
 # Skills
 
 **Skills** represent trained abilities and areas of knowledge a character has developed through practice, study or experience. They do not describe innate talent, but what the character has learned to do.
@@ -73,7 +73,7 @@ On tests about its subject, the character can use the Specific Knowledge instead
 
 ## Skills by Setting
 
-This list represents Astra's **default core**, but each setting is free to **add, remove or replace** Skills to fit the world and the campaign's premise.
+This list represents Chronicos's **default core**, but each setting is free to **add, remove or replace** Skills to fit the world and the campaign's premise.
 
 - A **medieval** setting would have no **Driving** or **Piloting**, since those vehicles do not exist. In exchange, it could include its own Skills, such as **Etiquette** or **Command**.
 - A **science fiction** setting would keep **Piloting** and could add Skills such as **Hacking** or **Engineering**.

@@ -35,4 +35,4 @@ Essas características alimentam a [Reserva de Dados](../Mec%C3%A2nica%20B%C3%A1
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

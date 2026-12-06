@@ -1,4 +1,4 @@
-Este é o catálogo de armaduras do núcleo do Astra. Consulte [Armaduras](Armaduras.md) para as regras de Absorção, Categoria, Força mínima e Propriedades.
+Este é o catálogo de armaduras do núcleo do Chronicos. Consulte [Armaduras](Armaduras.md) para as regras de Absorção, Categoria, Força mínima e Propriedades.
 
 O **Valor** é abstrato, não possui nome de moeda e pode conter casas decimais.
 

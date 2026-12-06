@@ -1,4 +1,4 @@
-<!-- source: ff83c537105c -->
+<!-- source: 988070ca681b -->
 # Capabilities
 
 Core **Capabilities** are exclusive to NPCs. The Narrator chooses them; they are not part of player character creation or advancement.
@@ -8,4 +8,4 @@ Core **Capabilities** are exclusive to NPCs. The Narrator chooses them; they are
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

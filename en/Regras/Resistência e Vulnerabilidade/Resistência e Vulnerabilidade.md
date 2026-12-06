@@ -1,4 +1,4 @@
-<!-- source: cc99006b2997 -->
+<!-- source: 76ea3a75d2c0 -->
 # Resistance and Vulnerability
 
 This section gathers the rules that define how characters and creatures react to damage from specific [Damage Types](../Equipamentos/Armas.md#damage-types) and [Materials](../Equipamentos/Armas.md#material-required-one-per-weapon), through **Resistances**, **Vulnerabilities** and **Immunities**.
@@ -44,4 +44,4 @@ Damage dealt by [Zones](../Cenas%20e%20Conflitos/Zonas.md) does not use Effectiv
 
 ---
 
-← [Back to Astra](../../Readme.md)
+← [Back to Chronicos](../../Readme.md)

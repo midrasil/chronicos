@@ -1,4 +1,4 @@
-Este é o catálogo de itens comuns do núcleo do Astra. As Drogas e os alquímicos estão no [Catálogo de Consumíveis](Cat%C3%A1logo%20de%20Consum%C3%ADveis.md). As regras de Carga e Valor estão em [Equipamentos](Equipamentos.md).
+Este é o catálogo de itens comuns do núcleo do Chronicos. As Drogas e os alquímicos estão no [Catálogo de Consumíveis](Cat%C3%A1logo%20de%20Consum%C3%ADveis.md). As regras de Carga e Valor estão em [Equipamentos](Equipamentos.md).
 
 O **Valor** é abstrato, não possui nome de moeda e pode conter casas decimais.
 

@@ -12,4 +12,4 @@ O movimento ocorre dentro da estrutura de [Cenas e Conflitos](../Cenas%20e%20Con
 
 ---
 
-← [Voltar ao Astra](../../Readme.md)
+← [Voltar ao Chronicos](../../Readme.md)

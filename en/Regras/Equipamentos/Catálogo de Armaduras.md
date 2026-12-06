@@ -1,7 +1,7 @@
-<!-- source: 2a183c8ada69 -->
+<!-- source: a82a3ec10472 -->
 # Armor Catalog
 
-This is the armor catalog of the Astra core. See [Armor](Armaduras.md) for the Absorption, Category, Minimum Strength and Properties rules.
+This is the armor catalog of the Chronicos core. See [Armor](Armaduras.md) for the Absorption, Category, Minimum Strength and Properties rules.
 
 **Value** is abstract, has no currency name and may have decimals.
 

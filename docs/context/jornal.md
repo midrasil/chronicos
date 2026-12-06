@@ -1,4 +1,12 @@
-# Jornal do Astra
+# Jornal do Chronicos
+
+## 2026-12-06 — Renomear o sistema para Chronicos (opencode)
+
+- Executor: opencode
+- O autor escolheu Chronicos como novo nome oficial. A primeira etapa atualiza o README, as regras, a criação de personagem e os rótulos de navegação em PT/EN.
+- Licença, registros históricos, publicação e Foundry VTT ficaram fora da renomeação.
+- Arquivos principais: `Readme.md`, `Regras/`, `Criação de Personagem/` e `en/`.
+- Validação: 22 hashes atualizados, `git diff --check` e busca sem referências ao nome antigo no escopo. A validação da wiki local encontrou 97 páginas por idioma e apenas o aviso conhecido sobre `LICENSE.md`.
 
 ## 2026-12-06 — Retirar Competências dos jogadores (opencode)
 

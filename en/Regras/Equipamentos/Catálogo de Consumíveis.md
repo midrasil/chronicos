@@ -1,7 +1,7 @@
-<!-- source: 1c510ecfb681 -->
+<!-- source: dae2c3d3f53a -->
 # Consumable Catalog
 
-This is the Astra core's catalog of Consumables. The rules for using them, for Drugs and for alchemicals are in [Consumables](Consum%C3%ADveis.md).
+This is the Chronicos core's catalog of Consumables. The rules for using them, for Drugs and for alchemicals are in [Consumables](Consum%C3%ADveis.md).
 
 ## Drugs
 
