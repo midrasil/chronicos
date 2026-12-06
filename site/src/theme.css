@@ -49,7 +49,7 @@ h1, .sl-markdown-content h2, .sl-markdown-content h3 { font-family: Georgia, ser
   inset: 14% 1% 14% auto;
   width: min(32%, 19rem);
   opacity: .32;
-  background: center / contain no-repeat url('/d10.svg');
+  background: center / contain no-repeat var(--book-hero-art);
   pointer-events: none;
 }
 .hero h1 { font-size: clamp(3rem, 9vw, 6.5rem); letter-spacing: -.065em; }

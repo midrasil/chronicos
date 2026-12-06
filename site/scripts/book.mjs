@@ -3,7 +3,9 @@ import { dirname, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { visit } from 'unist-util-visit';
 
-const source = new URL('../../', import.meta.url);
+const repository = new URL('../../', import.meta.url);
+const source = new URL('cofre/', repository);
+const license = '../LICENSE.md';
 const generated = new URL('../src/generated/', import.meta.url);
 const creation = 'Criação de Personagem';
 const areas = [
@@ -15,14 +17,14 @@ const slug = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(
 const titleFor = (path) => posix.basename(path, '.md').replace(/^\d+ - /, '');
 const routeFor = (path) => {
   if (path === 'Readme.md') return 'sobre';
-  if (path === 'LICENSE.md') return 'licenca';
+  if (path === license) return 'licenca';
   const parts = path.slice(0, -3).split('/');
   parts[parts.length - 1] = titleFor(path);
   if (parts.at(-1) === parts.at(-2)) parts.pop();
   return parts.map(slug).join('/');
 };
 const url = (base, path) => new URL(path.split('/').map(encodeURIComponent).join('/'), base);
-const read = (path) => readFileSync(url(source, path), 'utf8').replace(/^\uFEFF/, '');
+const read = (path) => readFileSync(path === license ? new URL('LICENSE.md', repository) : url(source, path), 'utf8').replace(/^\uFEFF/, '');
 const list = (dir) => readdirSync(url(source, dir), { withFileTypes: true })
   .filter((entry) => !entry.name.startsWith('.'))
   .sort((a, b) => a.name.localeCompare(b.name, 'pt-BR', { numeric: true }))
@@ -31,10 +33,10 @@ const list = (dir) => readdirSync(url(source, dir), { withFileTypes: true })
     return entry.isDirectory() ? list(path) : entry.name.endsWith('.md') ? [path] : [];
   });
 
-export function prepareBook() {
+export function prepareBook(base = '') {
   const rules = list('Regras');
   const steps = list(creation);
-  const paths = ['Readme.md', 'LICENSE.md', ...rules, ...steps];
+  const paths = ['Readme.md', license, ...rules, ...steps];
   const routes = new Map(paths.map((path) => [path, routeFor(path)]));
   if (new Set(routes.values()).size !== routes.size) throw new Error('Rotas duplicadas no livro.');
   const sources = new Map();
@@ -49,7 +51,7 @@ export function prepareBook() {
   }
 
   for (const [path, route] of routes) {
-    const title = path === 'Readme.md' ? 'Sobre o sistema' : path === 'LICENSE.md' ? 'Licença' : titleFor(path);
+    const title = path === 'Readme.md' ? 'Sobre o sistema' : path === license ? 'Licença' : titleFor(path);
     // The page layout already renders a level-one title.
     const body = read(path).replace(/^# [^\r\n]+\r?\n(?:\r?\n)?/, '');
     write(route, `---\ntitle: ${JSON.stringify(title)}\n---\n\n${body}`, path);
@@ -87,10 +89,10 @@ hero:
   tagline: Um sistema de RPG de mesa sem classes nem níveis, para os mundos que sua mesa quiser jogar.
   actions:
     - text: Começar a ler
-      link: /${routes.get(trail[0][0])}/
+      link: ${base}/${routes.get(trail[0][0])}/
       icon: right-arrow
     - text: Sobre o sistema
-      link: /sobre/
+      link: ${base}/sobre/
       variant: minimal
 ---
 
@@ -101,7 +103,7 @@ hero:
 Siga esta ordem para aprender o sistema ou abra o capítulo que você precisa consultar.
 
 <ol class="reading-trail">
-${trail.map(([path, description], i) => `<li><a href="/${routes.get(path)}/"><span class="step" aria-hidden="true">0${i + 1}</span><strong>${titleFor(path)}</strong><span>${description}</span></a></li>`).join('\n')}
+${trail.map(([path, description], i) => `<li><a href="${base}/${routes.get(path)}/"><span class="step" aria-hidden="true">0${i + 1}</span><strong>${titleFor(path)}</strong><span>${description}</span></a></li>`).join('\n')}
 </ol>
 `, 'Readme.md');
 
@@ -127,7 +129,7 @@ ${trail.map(([path, description], i) => `<li><a href="/${routes.get(path)}/"><sp
           if (!/\.md$/i.test(pathname)) return;
           const target = posix.normalize(posix.join(posix.dirname(current), decodeURIComponent(pathname)));
           if (!routes.has(target)) throw new Error(`${current}: destino não encontrado: ${node.url}`);
-          node.url = `/${routes.get(target)}/${fragment}`;
+          node.url = `${base}/${routes.get(target)}/${fragment}`;
         });
       };
     },

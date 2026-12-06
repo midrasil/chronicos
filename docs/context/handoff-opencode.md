@@ -2,8 +2,8 @@
 
 - Elaborado por: opencode
 - Data: 2026-12-06
-- Branch: `docs/primeiro-livro-de-regras`
-- Estado: primeira versão do site estático em `site/`, com foco em leitura e consulta em português, a paleta oficial e um favicon de d10. [PR #105](https://github.com/midrasil/chronicos/pull/105) aberto para revisão.
-- Validação: build de 100 páginas, links e âncoras verificados, navegação e busca por “Vontade” testadas no Edge a 1440 px e 390 px.
-- Pendências: revisão visual em celular real e escolha da hospedagem. A edição em inglês continua fora desta versão do site.
-- ⭐ Próximo passo: revisar o PR e experimentar a leitura de um capítulo longo no celular.
+- Branch: `refactor/site-e-cofre`
+- Estado: notas e configurações do Obsidian em `cofre/`; o Astro lê desse diretório. O novo workflow prepara o site para `/chronicos/` e envia somente `site/dist/` ao Pages quando habilitado. A wiki do Foundry é gerada separadamente. [PR #106](https://github.com/midrasil/chronicos/pull/106) aberto para revisão.
+- Validação: 100 páginas com links e âncoras válidos na raiz e em `/chronicos/`; navegação, busca e favicon testados no Edge sob `/chronicos/`; wiki do Foundry gerada em PT/EN e HTML do PDF validado nas duas estruturas.
+- Pendências: confirmar suporte a Pages para o repositório privado e habilitar GitHub Actions e `PUBLISH_PAGES=true` quando for publicar.
+- ⭐ Próximo passo: abrir `cofre/` no Obsidian e testar a leitura da introdução antes de revisar o PR.
