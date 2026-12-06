@@ -1,4 +1,4 @@
-<!-- source: 06fb794bbbd6 -->
+<!-- source: a2f7f473a663 -->
 # Consumables
 
 A **Consumable** is a piece of equipment that is spent in a single use. In the core, Consumables are **Drugs** and **alchemicals** (remedies, bombs, poisons and oils), gathered in the [Consumable Catalog](Cat%C3%A1logo%20de%20Consum%C3%ADveis.md).
@@ -48,7 +48,7 @@ Each effect has an **Intensity**. The sum of a Drug's Intensities equals its Gra
 | **+1 to an Attribute.** The Attribute can go above 5, with no limit. The bonus applies to rolls and requirements, but does not change Health, Willpower, Load or Initiative | 1 per point |
 | **[Resistance](../Resist%C3%AAncia%20e%20Vulnerabilidade/Resist%C3%AAncia.md) 1** to a Damage Type | 1 per point |
 | **+2 base [Movement](../Movimento/Movimenta%C3%A7%C3%A3o.md)** | 1 per +2 |
-| **Ignore a Condition:** [Fear](../Condi%C3%A7%C3%B5es/Medo.md), [Stunned](../Condi%C3%A7%C3%B5es/Atordoado.md), [Poisoned](../Condi%C3%A7%C3%B5es/Envenenado.md), [Slowed](../Condi%C3%A7%C3%B5es/Lento.md), [Shaken](../Condi%C3%A7%C3%B5es/Abalado.md) or [Challenged](../Condi%C3%A7%C3%B5es/Desafiado.md) has no effect while the Drug lasts | 1 each |
+| **Ignore a Condition:** [Fear](../Condi%C3%A7%C3%B5es/Medo.md), [Stunned](../Condi%C3%A7%C3%B5es/Atordoado.md), [Poisoned](../Condi%C3%A7%C3%B5es/Envenenado.md), [Slowed](../Condi%C3%A7%C3%B5es/Lento.md) or [Shaken](../Condi%C3%A7%C3%B5es/Abalado.md) has no effect while the Drug lasts | 1 each |
 | **[Darkvision](../Cenas%20e%20Conflitos/Ilumina%C3%A7%C3%A3o.md#darkvision)** up to 6 squares | 1 |
 | becomes [Numbed](../Condi%C3%A7%C3%B5es/Anestesiado.md): ignores the penalties of Debilitated, Impaired and Poisoned | 2 |
 | becomes [Lucid](../Condi%C3%A7%C3%B5es/L%C3%BAcido.md): the next Willpower use costs no Willpower damage | 2 |

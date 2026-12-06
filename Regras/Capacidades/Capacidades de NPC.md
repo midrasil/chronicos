@@ -1,4 +1,4 @@
-**Capacidades de NPC** são [Capacidades](Capacidades.md) a que só NPCs, criaturas e inimigos têm acesso. Elas não pertencem a nenhuma Competência: o Narrador as coloca diretamente na [Ficha de NPC](../Criaturas/Ficha%20de%20NPC.md). NPCs também podem receber Capacidades de Competências como Capacidades soltas (ver [Uso por NPCs](Capacidades.md#uso-por-npcs)).
+**Capacidades de NPC** são efeitos exclusivos de NPCs. O Narrador as escolhe e registra diretamente na [Ficha de NPC](../Criaturas/Ficha%20de%20NPC.md), conforme o orçamento de [Criação de NPCs](../Criaturas/Cria%C3%A7%C3%A3o%20de%20NPCs.md#pontos-de-capacidade). Personagens de jogador não recebem essas Capacidades.
 
 ## Valores configuráveis
 
@@ -108,6 +108,33 @@ Quando a criatura **vence um Ataque com um [Ataque natural](../Criaturas/Ficha%2
 ### Visão no Escuro (12 quadrados)
 
 - **Descrição:** até o alcance, a criatura trata a **Penumbra** como **Claro** e o **Escuro** como **Penumbra**, mas enxerga sem distinguir cores. Além do alcance, a [Iluminação](../Cenas%20e%20Conflitos/Ilumina%C3%A7%C3%A3o.md) vale normalmente. A [escuridão sobrenatural](../Cenas%20e%20Conflitos/Ilumina%C3%A7%C3%A3o.md#escurid%C3%A3o-sobrenatural) bloqueia a Visão no Escuro.
+
+## Corpo Robusto (N)
+
+A trilha de [Vida](../Personagens/Vida.md) do NPC recebe **N espaços adicionais**, com N de 1 a 5. Some esses espaços ao valor calculado pela fórmula da Vida, mesmo se a fórmula usar outro Atributo no lugar de Vigor. Espaços adicionados entram vazios e não alteram a recuperação de dano superficial, os testes de Vigor nem outras regras que utilizem Vigor.
+
+## Fúria
+
+Fúria é um estado, não uma Condição. Durante uma [Cena Tática](../Cenas%20e%20Conflitos/Cenas%20T%C3%A1ticas.md), no seu Turno, o NPC pode sofrer 1 ponto de dano superficial de Vontade para entrar em Fúria, sem gastar sua Ação.
+
+A Fúria dura até o final do próximo Turno do NPC. Sempre que ele iniciar um Confronto com um Ataque corpo a corpo ou com uma arma arremessada, a duração é prolongada até o final do Turno seguinte. Aceitar o Confronto não prolonga a Fúria. Ela também termina no fim da Cena.
+
+Enquanto estiver em Fúria, o NPC:
+
+- pode utilizar **Força** no lugar do Atributo normalmente determinado para Ataques corpo a corpo;
+- recebe **+2 dados** na Reserva ao iniciar um Confronto corpo a corpo;
+- sofre **−2 dados** na Reserva ao Defender e ao Esquivar. Aceitar o Confronto não sofre essa penalidade.
+
+## Sangue por Sangue
+
+**Requisito:** [Fúria](#f%C3%BAria).
+
+Enquanto estiver em Fúria, os Ataques corpo a corpo do NPC recebem um bônus no dano da arma de acordo com o dano marcado na sua trilha de Vida:
+
+- **+1** para cada ponto de dano superficial;
+- **+2** para cada ponto de dano agravado.
+
+O bônus é calculado no momento em que o dano do Ataque é aplicado e soma-se ao bônus de dano da arma em todas as situações em que ele é causado, inclusive no empate, quando o dano é causado como dano superficial. Esse bônus não acrescenta dados à Reserva e não se aplica ao revide ao Aceitar o Confronto.
 
 ---
 

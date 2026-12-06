@@ -1,4 +1,4 @@
-<!-- source: c09eab246433 -->
+<!-- source: 96451bdd483b -->
 # NPC Sheet
 
 The **NPC sheet** is the simplified character sheet. It is used for human NPCs, such as a guard or a rival, and for creatures.
@@ -22,9 +22,7 @@ The **NPC sheet** is the simplified character sheet. It is used for human NPCs, 
 | **[Maximum Load](../Equipamentos/Equipamentos.md#maximum-load)** | 5 + Strength, as for characters |
 | **Capabilities** | standalone Capabilities, with their values in parentheses |
 
-Left off the sheet: Ambition, Desire, Convictions and Pillars, XP, Competencies and Competency Points.
-
-Instead of Competencies, the NPC receives standalone [Capabilities](../Capacidades/Capacidades.md), chosen by the Narrator from the Competency Capabilities and the [NPC Capabilities](../Capacidades/Capacidades%20de%20NPC.md) (see [Use by NPCs](../Capacidades/Capacidades.md#use-by-npcs)).
+The sheet does not include Ambition, Desire, Convictions, Pillars or XP. The Narrator chooses [NPC Capabilities](../Capacidades/Capacidades%20de%20NPC.md) within the tier's budget.
 
 The NPC has a Maximum Load like characters, **5 + Strength**. The Narrator chooses equipment that fits it, and carrying more than the Maximum Load leaves it [Overloaded](../Equipamentos/Equipamentos.md#overload).
 
@@ -33,7 +31,7 @@ The NPC has a Maximum Load like characters, **5 + Strength**. The Narrator choos
 The [Health](../Personagens/Vida.md) track follows the characters' rule: **3 + Vigor** spaces. A creature that withstands more damage gets more Health in two ways:
 
 - **Vigor above 5**, for creatures that are not human. This also makes it more resistant to effects on the body, such as poisons.
-- **[Robust Body](../Compet%C3%AAncias/Robusto.md#robust-body) (N)**, which adds N spaces and changes nothing else.
+- **[Robust Body (N)](../Capacidades/Capacidades%20de%20NPC.md#robust-body-n)**, which adds N spaces and changes nothing else.
 
 Size does not change Health.
 
@@ -106,7 +104,7 @@ NPCs do not earn XP. An NPC who comes back stronger gets a new sheet, or one adj
 | **Health · Willpower · Initiative · Movement · Absorption** | 7 · 5 · 4 · 6 · 3 (base 0, Breastplate 3) |
 | **Vulnerabilities** | Electric 1 (Breastplate) |
 | **Attacks** | Battle Axe, Damage 2 (3 with both hands), Slashing, Reach 1, Flexible, Heavy |
-| **Capabilities** | [Fury](../Compet%C3%AAncias/Furioso.md#level-1--fury), [Darkvision](../Capacidades/Capacidades%20de%20NPC.md#darkvision-12-squares) (12 squares) |
+| **Capabilities** | [Fury](../Capacidades/Capacidades%20de%20NPC.md#fury), [Darkvision](../Capacidades/Capacidades%20de%20NPC.md#darkvision-12-squares) (12 squares) |
 | **Equipment** | Battle Axe, Breastplate |
 
 ---

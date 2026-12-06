@@ -19,9 +19,7 @@ A **ficha de NPC** é a ficha de personagem simplificada. Ela vale para NPCs hum
 | **[Carga máxima](../Equipamentos/Equipamentos.md#carga-m%C3%A1xima)** | 5 + Força, como nos personagens |
 | **Capacidades** | Capacidades soltas, com os valores entre parênteses |
 
-Saem da ficha: Ambição, Desejo, Convicções e Pilares, XP, Competências e Pontos de Competência.
-
-Em vez de Competências, o NPC recebe [Capacidades](../Capacidades/Capacidades.md) soltas, escolhidas pelo Narrador entre as das Competências e as [Capacidades de NPC](../Capacidades/Capacidades%20de%20NPC.md) (ver [Uso por NPCs](../Capacidades/Capacidades.md#uso-por-npcs)).
+A ficha não inclui Ambição, Desejo, Convicções, Pilares ou XP. O Narrador escolhe as [Capacidades de NPC](../Capacidades/Capacidades%20de%20NPC.md) conforme o orçamento do patamar.
 
 O NPC tem Carga máxima como os personagens, **5 + Força**. O Narrador escolhe um equipamento coerente com ele, e carregar além da Carga máxima o deixa em [Sobrecarga](../Equipamentos/Equipamentos.md#sobrecarga).
 
@@ -30,7 +28,7 @@ O NPC tem Carga máxima como os personagens, **5 + Força**. O Narrador escolhe 
 A trilha de [Vida](../Personagens/Vida.md) segue a regra dos personagens: **3 + Vigor** espaços. Uma criatura que aguenta mais dano recebe mais Vida de duas formas:
 
 - **Vigor acima de 5**, para criaturas que não são humanas. Isso também a torna mais resistente a efeitos no corpo, como venenos.
-- **[Corpo Robusto](../Compet%C3%AAncias/Robusto.md#corpo-robusto) (N)**, que soma N espaços sem mudar mais nada.
+- **[Corpo Robusto (N)](../Capacidades/Capacidades%20de%20NPC.md#corpo-robusto-n)**, que soma N espaços sem mudar mais nada.
 
 O Tamanho não muda a Vida.
 
@@ -103,7 +101,7 @@ NPCs não ganham XP. Um NPC que volta mais forte recebe uma ficha nova ou ajusta
 | **Vida · Vontade · Iniciativa · Movimentação · Absorção** | 7 · 5 · 4 · 6 · 3 (base 0, Placa Peitoral 3) |
 | **Vulnerabilidades** | Elétrica 1 (Placa Peitoral) |
 | **Ataques** | Machado de Batalha, Dano 2 (3 com duas mãos), Corte, Alcance 1, Flexível, Pesado |
-| **Capacidades** | [Fúria](../Compet%C3%AAncias/Furioso.md#n%C3%ADvel-1--f%C3%BAria), [Visão no Escuro](../Capacidades/Capacidades%20de%20NPC.md#vis%C3%A3o-no-escuro-12-quadrados) (12 quadrados) |
+| **Capacidades** | [Fúria](../Capacidades/Capacidades%20de%20NPC.md#f%C3%BAria), [Visão no Escuro](../Capacidades/Capacidades%20de%20NPC.md#vis%C3%A3o-no-escuro-12-quadrados) (12 quadrados) |
 | **Equipamento** | Machado de Batalha, Placa Peitoral |
 
 ---

@@ -1,4 +1,4 @@
-<!-- source: cabeb15a0f71 -->
+<!-- source: 34c23b3b33a5 -->
 # Movement
 
 During their Turn, a character can move across the battlefield using their **Movement**.
@@ -39,7 +39,7 @@ Certain **Capabilities** or effects can create exceptions to this rule, letting 
 
 **Forced movement** is any movement another character or an effect imposes on a character, such as that of the [Reposition](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#reposition) Maneuver, a shield's Repel, the Displace Mastery or the dragging of a [grapple](../Condi%C3%A7%C3%B5es/Agarrado.md#dragging).
 
-It does not spend the moved character's Movement, happens even with Movement 0 and does not provoke effects that react to movement, such as the Sentinel's Opportunity Attack. Obstacles and edges follow the rules of [Reposition](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#obstacles-and-edges).
+It does not spend the moved character's Movement, happens even with Movement 0 and does not provoke effects that react to movement. Obstacles and edges follow the rules of [Reposition](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#obstacles-and-edges).
 
 ## Special Movement
 

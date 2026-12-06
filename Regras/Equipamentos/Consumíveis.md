@@ -45,7 +45,7 @@ Cada efeito tem uma **Intensidade**. A soma das Intensidades de uma Droga é igu
 | **+1 num Atributo.** O Atributo pode passar de 5, sem limite. O bônus vale em rolagens e requisitos, mas não muda Vida, Vontade, Carga nem Iniciativa | 1 por ponto |
 | **[Resistência](../Resist%C3%AAncia%20e%20Vulnerabilidade/Resist%C3%AAncia.md) 1** a um Tipo de Dano | 1 por ponto |
 | **+2 de [Movimentação](../Movimento/Movimenta%C3%A7%C3%A3o.md) base** | 1 a cada +2 |
-| **Ignorar uma Condição:** [Medo](../Condi%C3%A7%C3%B5es/Medo.md), [Atordoado](../Condi%C3%A7%C3%B5es/Atordoado.md), [Envenenado](../Condi%C3%A7%C3%B5es/Envenenado.md), [Lento](../Condi%C3%A7%C3%B5es/Lento.md), [Abalado](../Condi%C3%A7%C3%B5es/Abalado.md) ou [Desafiado](../Condi%C3%A7%C3%B5es/Desafiado.md) não têm efeito enquanto a Droga dura | 1 cada |
+| **Ignorar uma Condição:** [Medo](../Condi%C3%A7%C3%B5es/Medo.md), [Atordoado](../Condi%C3%A7%C3%B5es/Atordoado.md), [Envenenado](../Condi%C3%A7%C3%B5es/Envenenado.md), [Lento](../Condi%C3%A7%C3%B5es/Lento.md) ou [Abalado](../Condi%C3%A7%C3%B5es/Abalado.md) não têm efeito enquanto a Droga dura | 1 cada |
 | **[Visão no Escuro](../Cenas%20e%20Conflitos/Ilumina%C3%A7%C3%A3o.md#vis%C3%A3o-no-escuro)** até 6 quadrados | 1 |
 | fica [Anestesiado](../Condi%C3%A7%C3%B5es/Anestesiado.md): ignora as penalidades do Debilitado, do Prejudicado e do Envenenado | 2 |
 | fica [Lúcido](../Condi%C3%A7%C3%B5es/L%C3%BAcido.md): o próximo uso de Vontade não custa dano de Vontade | 2 |

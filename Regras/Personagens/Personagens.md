@@ -24,7 +24,6 @@ Esta seção reúne os elementos que definem as capacidades, recursos, motivaç�
 
 - [Ambição e Desejo](Ambi%C3%A7%C3%A3o%20e%20Desejo.md) — objetivos de longo e curto prazo.
 - [Convicções e Pilares](Convic%C3%A7%C3%B5es%20e%20Pilares.md) — princípios que o personagem defende e o que os sustenta.
-- [Competências](../Compet%C3%AAncias/Compet%C3%AAncias.md) — conjuntos de Capacidades que modificam aquilo que o personagem consegue fazer.
 
 ## Progressão
 

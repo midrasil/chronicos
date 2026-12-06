@@ -1,4 +1,4 @@
-<!-- source: ba50d4a45c2b -->
+<!-- source: 12456cc83a01 -->
 # Dice Pool
 
 The **Dice Pool** is the number of dice used to resolve an action whose outcome is uncertain. The larger the Pool, the better the character's chances of a good result.
@@ -94,7 +94,7 @@ When a Pool uses a Skill, determine its Attribute in this order:
 2. an Action, equipment or another rule can replace that Attribute;
 3. a **Capability** can set another Attribute and always takes precedence over the previous steps.
 
-For example, Fighting is linked to Agility. A melee Attack normally uses **Agility + Fighting**. If the weapon has a property that sets Strength, the Attack uses **Strength + Fighting**. If a Capability sets Cunning as the Attribute of that Attack, the final Pool is **Cunning + Fighting**.
+For example, Fighting is linked to Agility. A melee Attack normally uses **Agility + Fighting**. If the weapon has a property that sets Strength, the Attack uses **Strength + Fighting**. An NPC in [Fury](../Capacidades/Capacidades%20de%20NPC.md#fury) can use **Strength + Fighting** even with a weapon that normally uses Agility.
 
 A replacement follows these principles:
 

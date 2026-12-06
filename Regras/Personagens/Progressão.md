@@ -1,4 +1,4 @@
-No **Astra**, personagens não possuem níveis globais. Sua evolução acontece gradualmente por meio da aquisição e do aprimoramento de capacidades ao longo da campanha, pagos com **Pontos de Experiência** (**XP**).
+No **Astra**, personagens não possuem níveis globais. Sua evolução acontece gradualmente por meio de aprimoramentos comprados com **Pontos de Experiência** (**XP**).
 
 ## Pontos de Experiência
 
@@ -22,16 +22,16 @@ O XP pode ser utilizado para:
 
 - aumentar [Atributos](Atributos.md);
 - aumentar [Perícias](Per%C3%ADcias.md);
-- adquirir ou aumentar [Competências](../Compet%C3%AAncias/Compet%C3%AAncias.md);
-- adquirir ou desenvolver capacidades específicas de um cenário ou módulo.
+- [dominar armas](../Equipamentos/Armas.md#dom%C3%ADnio-de-arma);
+- adquirir aprimoramentos previstos em um cenário ou módulo.
 
 Aumentar uma característica significa comprar seu **próximo nível**. Não é possível ignorar níveis intermediários. Quando uma regra utilizar o termo **novo nível**, considere o valor que a característica possuirá depois da compra.
 
-Atributos e Perícias vão até **5**. Cada Competência vai até o Nível máximo de sua progressão.
+Atributos e Perícias vão até **5**.
 
 Quando um Atributo aumenta, todos os valores derivados cuja fórmula **utilize atualmente esse Atributo**, como Vida, Vontade, Carga e Iniciativa, são recalculados imediatamente (ver [Características Derivadas](../../Cria%C3%A7%C3%A3o%20de%20Personagem/3%20-%20Caracter%C3%ADsticas%20Derivadas.md)).
 
-Se uma Capacidade substituiu o Atributo de uma fórmula, o valor passa a acompanhar o substituto. Por exemplo, se a Vida do personagem utiliza Astúcia no lugar de Vigor, aumentar Astúcia recalcula sua Vida, enquanto aumentar Vigor não altera essa característica.
+Se uma regra substituiu o Atributo de uma fórmula, o valor passa a acompanhar o substituto. Por exemplo, se a Vida do personagem utiliza Astúcia no lugar de Vigor, aumentar Astúcia recalcula sua Vida, enquanto aumentar Vigor não altera essa característica.
 
 ## Custos de Experiência
 
@@ -39,9 +39,8 @@ Se uma Capacidade substituiu o Atributo de uma fórmula, o valor passa a acompan
 |---|---:|
 | Aumentar um **Atributo** | novo nível × 5 XP |
 | Aumentar uma **Perícia** | novo nível × 3 XP |
-| Adquirir ou aumentar uma **Competência** | novo Nível Total de Competências × 3 XP (ver [Competências](../Compet%C3%AAncias/Compet%C3%AAncias.md#aquisi%C3%A7%C3%A3o-durante-a-campanha)) |
 | Dominar uma **arma** a mais | 3 XP (ver [Domínio de arma](../Equipamentos/Armas.md#dom%C3%ADnio-de-arma)) |
-| Outras capacidades | determinado pela regra, cenário ou módulo |
+| Outros aprimoramentos | determinado pelo cenário ou módulo |
 
 Enquanto o personagem tiver Convicções rompidas, toda compra custa **+2 XP para cada Convicção rompida** (ver [Convicção Rompida](Convic%C3%A7%C3%B5es%20e%20Pilares.md#convic%C3%A7%C3%A3o-rompida)).
 
@@ -49,11 +48,10 @@ Enquanto o personagem tiver Convicções rompidas, toda compra custa **+2 XP par
 
 - Aumentar um Atributo de 2 para 3 custa **15 XP**.
 - Aumentar uma Perícia de 2 para 3 custa **9 XP**.
-- Um personagem com Nível Total de Competências 2 paga **9 XP** para adquirir mais um Nível de Competência, seja numa Competência que já possui ou numa nova.
 
 ## Desenvolvimento do Personagem
 
-A progressão por experiência permite que personagens que viveram as mesmas aventuras se desenvolvam de maneiras diferentes: um pode concentrar seu XP em poucas capacidades, enquanto outro o distribui entre diferentes Perícias, Competências e outras opções.
+A progressão por experiência permite que personagens que viveram as mesmas aventuras se desenvolvam de maneiras diferentes: um pode concentrar seu XP em poucas Perícias, enquanto outro investe em Atributos ou no domínio de armas.
 
 ---
 

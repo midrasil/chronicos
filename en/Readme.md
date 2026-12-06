@@ -1,11 +1,11 @@
-<!-- source: cbd2ad1e743a -->
+<!-- source: 9ac3dd4cdb3e -->
 # Astra
 
 **Astra** is a generic tabletop RPG system, designed to serve different settings, genres and play styles. Characters are built freely, without classes or levels, and conflicts can be resolved narratively or tactically, on a map.
 
 The rules are organized into a **core**, shared by every table, on top of which **modules** can be built to add rules for specific needs, such as magic or vehicles. Each setting chooses the modules it uses and can adjust parts of the core, such as Creature Types and available equipment, without having to rewrite it.
 
-At the heart of Astra is the resolution of the **Storyteller** family: d10 Dice Pools, superficial and aggravated damage, Willpower, Ambition, Desire and Convictions. On top of it, play is organized in the format of **Pathfinder 2e** and **Dungeons & Dragons**: Turns with an Action and Movement, combat on a square grid, Conditions, weapon properties and Competencies that advance by Levels.
+At the heart of Astra is the resolution of the **Storyteller** family: d10 Dice Pools, superficial and aggravated damage, Willpower, Ambition, Desire and Convictions. On top of it, play is organized in the format of **Pathfinder 2e** and **Dungeons & Dragons**: Turns with an Action and Movement, combat on a square grid, Conditions and weapon properties.
 
 The system is tightly integrated with **Foundry Virtual Tabletop**, which works as its main digital implementation. The goal, however, is not to limit Astra to the virtual table: its rules are designed so they can be used both at in-person tables and on other platforms.
 
@@ -26,7 +26,7 @@ To get to know the system, this is the recommended reading order:
 
 ## System rules
 
-The core is organized into ten main areas, in the order in which they depend on each other:
+The core is organized into nine main areas, in the order in which they depend on each other:
 
 - [Basic Mechanics](Regras/Mec%C3%A2nica%20B%C3%A1sica/Mec%C3%A2nica%20B%C3%A1sica.md) — resolving tests and results.
 - [Characters](Regras/Personagens/Personagens.md) — the characters' capabilities, resources, motivations and traits.
@@ -35,8 +35,7 @@ The core is organized into ten main areas, in the order in which they depend on 
 - [Equipment](Regras/Equipamentos/Equipamentos.md) — load, common items, Consumables, weapons, armor, shields and switching items.
 - [Resistance and Vulnerability](Regras/Resist%C3%AAncia%20e%20Vulnerabilidade/Resist%C3%AAncia%20e%20Vulnerabilidade.md) — how characters and creatures react to damage types.
 - [Conditions](Regras/Condi%C3%A7%C3%B5es/Condi%C3%A7%C3%B5es.md) — states that affect characters during a scene.
-- [Competencies](Regras/Compet%C3%AAncias/Compet%C3%AAncias.md) — sets of Capabilities that change what the character can do.
-- [Capabilities](Regras/Capacidades/Capacidades.md) — single list of Competency Capabilities and NPC Capabilities, with the rules for their use by NPCs.
+- [Capabilities](Regras/Capacidades/Capacidades.md) — effects exclusive to NPCs.
 - [Creatures](Regras/Criaturas/Criaturas.md) — NPC sheet, creating NPCs, bestiary and creature types.
 
 All rules on this page belong to the core. Modules, when they exist, live in their own folders.

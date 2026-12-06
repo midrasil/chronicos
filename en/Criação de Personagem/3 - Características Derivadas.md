@@ -1,4 +1,4 @@
-<!-- source: fef692ae1058 -->
+<!-- source: d070ede7cffd -->
 # Derived Traits
 
 Some of the character's values are not chosen directly: they are **calculated from the Attributes**.
@@ -12,15 +12,15 @@ Some of the character's values are not chosen directly: they are **calculated fr
 
 ## Replacements in formulas
 
-Capabilities and other rules can replace an Attribute used in a derived trait. The replacement affects only the given formula, does not add the two Attributes together and does not change their other roles.
+A specific rule can replace an Attribute used in a derived trait. The replacement affects only the given formula, does not add the two Attributes together and does not change their other roles.
 
-For example, if a Capability says Health uses Cunning instead of Vigor, its formula becomes:
+For example, if a rule says Health uses Cunning instead of Vigor, its formula becomes:
 
 > **Health = 3 + Cunning**
 
 This replacement does not make Cunning work as Vigor in tests, recovery or any other rule.
 
-When the Attribute that currently makes up a derived trait increases, the value is recalculated immediately, and new Health or Willpower boxes start empty. Capabilities always take precedence over the default formulas.
+When the Attribute that currently makes up a derived trait increases, the value is recalculated immediately, and new Health or Willpower boxes start empty.
 
 ---
 

@@ -9,7 +9,7 @@ Brutamontes de quase três metros, aparentados aos orcs e aos gigantes.
 | **Vida · Vontade · Iniciativa · Movimentação · Absorção** | 9 · 6 · 4 · 7 · 1 (base 0, Peles Grossas 1) |
 | **Resistências, Vulnerabilidades e Imunidades** | Resistência a Gelo 1 |
 | **Ataques** | Clava Massiva, Dano 4, Contusão, Alcance 1, Duas mãos, Pesado, Manobra (Derrubar) |
-| **Capacidades** | [Frenesi](../../Capacidades/Capacidades%20de%20NPC.md#frenesi), [Corpo Robusto](../../Compet%C3%AAncias/Robusto.md#corpo-robusto) (2) · custo 3 |
+| **Capacidades** | [Frenesi](../../Capacidades/Capacidades%20de%20NPC.md#frenesi), [Corpo Robusto](../../Capacidades/Capacidades%20de%20NPC.md#corpo-robusto-n) (2) · custo 3 |
 | **Equipamento** | Clava Massiva, Peles Grossas |
 
 ---

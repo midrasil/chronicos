@@ -2,7 +2,7 @@ Antes e além dos números, um personagem é definido por **quem ele é**: seu c
 
 ## Conceito
 
-Defina **quem é o personagem** em poucas palavras: origem, ocupação, personalidade e o que o move. O conceito orienta as escolhas seguintes — quais Atributos priorizar e quais Competências desenvolver.
+Defina **quem é o personagem** em poucas palavras: origem, ocupação, personalidade e o que o move. O conceito orienta as escolhas seguintes — quais Atributos e Perícias priorizar.
 
 ## Ambição e Desejo
 

@@ -9,15 +9,15 @@ Alguns valores do personagem não são escolhidos diretamente: eles são **calcu
 
 ## Substituições nas fórmulas
 
-Capacidades e outras regras podem substituir um Atributo utilizado em uma característica derivada. A substituição afeta somente a fórmula indicada, não soma os dois Atributos e não altera as demais funções deles.
+Uma regra específica pode substituir um Atributo utilizado em uma característica derivada. A substituição afeta somente a fórmula indicada, não soma os dois Atributos e não altera as demais funções deles.
 
-Por exemplo, se uma Capacidade determinar que a Vida utiliza Astúcia no lugar de Vigor, sua fórmula passa a ser:
+Por exemplo, se uma regra determinar que a Vida utiliza Astúcia no lugar de Vigor, sua fórmula passa a ser:
 
 > **Vida = 3 + Astúcia**
 
 Essa substituição não faz Astúcia funcionar como Vigor em testes, recuperação ou qualquer outra regra.
 
-Quando o Atributo que atualmente compõe uma característica derivada aumentar, o valor é recalculado imediatamente, e os novos espaços de Vida ou Vontade entram vazios. Capacidades sempre prevalecem sobre as fórmulas padrão.
+Quando o Atributo que atualmente compõe uma característica derivada aumentar, o valor é recalculado imediatamente, e os novos espaços de Vida ou Vontade entram vazios.
 
 ---
 

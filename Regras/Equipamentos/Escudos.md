@@ -38,8 +38,6 @@ As **Propriedades** representam características especiais de um escudo. A lista
 - **Repelir** — ao vencer ao Defender um Ataque corpo a corpo, o personagem pode empurrar o atacante **1 quadrado**, seguindo os limites de [Reposicionar](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#reposicionar).
 - **Golpe de Escudo** — o escudo também é uma **arma** corpo a corpo de uma mão, com **Dano 1**, Contusão e Alcance 1. Ele não é Leve e não tem Maestria.
 
-Capacidades podem modificar a forma de utilizar um Escudo ou permitir que sua Proteção seja aplicada em outras situações quando seu efeito disser expressamente.
-
 Módulos e cenários podem adicionar novas propriedades e escudos ao catálogo do núcleo.
 
 ---

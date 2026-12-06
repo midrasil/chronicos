@@ -1,4 +1,4 @@
-<!-- source: 38896d86bf3f -->
+<!-- source: 24206a2e0c55 -->
 # Shields
 
 **Shields** are equipment used for defense.
@@ -40,8 +40,6 @@ With Strength below the Minimum Strength of the shield in hand, the character ha
 - **Cover** — the shield grants **+1 Protection** against ranged Attacks.
 - **Repel** — on winning a Defend against a melee Attack, the character can push the attacker **1 square**, following the limits of [Reposition](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#reposition).
 - **Shield Bash** — the shield is also a one-handed melee **weapon**, with **Damage 1**, Bludgeoning and Reach 1. It is not Light and has no Mastery.
-
-Capabilities can change how a Shield is used or let its Protection apply in other situations when their effect expressly says so.
 
 Modules and settings can add new properties and shields to the core catalog.
 

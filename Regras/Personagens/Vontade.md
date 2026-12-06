@@ -40,7 +40,7 @@ Essa consequência não representa necessariamente inconsciência ou perda total
 
 ## Usando a Vontade
 
-Ao utilizar Vontade, o personagem sofre **1 ponto de dano superficial de Vontade** e escolhe um dos efeitos abaixo. Algumas Capacidades concedidas por Competências também exigem o uso de Vontade.
+Ao utilizar Vontade, o personagem sofre **1 ponto de dano superficial de Vontade** e escolhe um dos efeitos abaixo. Algumas Capacidades de NPC também exigem o uso de Vontade.
 
 Com a trilha de Vontade cheia, qualquer uso de Vontade é pago ao [Romper Limite](#romper-limite).
 

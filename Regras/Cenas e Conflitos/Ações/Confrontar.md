@@ -19,7 +19,7 @@ Todo personagem pode usar uma arma em cada mão por padrão. Isso permite manter
 A cada Confronto, atacando ou respondendo, o personagem escolhe qual das duas armas utiliza:
 
 - a **arma principal** é a arma escolhida. Ela define a Reserva, o Dano, o Tipo de Dano e a Maestria do Confronto;
-- a **arma secundária** é a da outra mão. Ela não tem efeito no Confronto, a menos que uma Capacidade, como as do [Ambidestro](../../Compet%C3%AAncias/Ambidestro.md), determine o contrário.
+- a **arma secundária** é a da outra mão. Ela não tem efeito no Confronto.
 
 O [Desarmado](../../Equipamentos/Armas.md#desarmado), armas Naturais e [Escudos](../../Equipamentos/Escudos.md) não contam como arma secundária, exceto um escudo com [Golpe de Escudo](../../Equipamentos/Escudos.md#propriedades).
 
@@ -67,7 +67,7 @@ Para Aceitar o Confronto, você precisa conseguir atingir o atacante com a arma 
 
 ## Defender
 
-Um personagem equipado com um **Escudo** pode escolher Defender. Algumas Capacidades permitem Defender de outra forma, como [Aparar](../../Compet%C3%AAncias/Aparador.md#n%C3%ADvel-1--aparar) e [Cobrir Aliado](../../Compet%C3%AAncias/Guardi%C3%A3o.md#n%C3%ADvel-1--cobrir-aliado).
+Um personagem equipado com um **Escudo** pode escolher Defender.
 
 Nesse caso, ele realiza uma rolagem oposta ao Ataque. A Reserva de Dados utilizada é:
 

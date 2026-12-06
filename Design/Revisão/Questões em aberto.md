@@ -134,3 +134,4 @@ Itens para revisitar. Cada um tem um **gatilho**: o momento da revisão em que d
 - **Origem:** guia de criaturas, parte 01 (ideia do autor, 2026-11-05).
 - **Descrição:** personagens poderiam receber Capacidades soltas como recompensa de campanha, bênção, item ou por um futuro módulo de magia, sem comprá-las com XP. Os Trunfos e Privilégios de `Design/Arquivo/Privilégios/` que não viraram Competência seriam a fonte inicial.
 - **Gatilho:** depois do guia de criaturas, por decisão do autor.
+- **Status:** arquivada nesta etapa. O núcleo não concede Capacidades a personagens de jogador; ver [Sistema de Competências arquivado](../Arquivo/Sistema%20de%20Compet%C3%AAncias/Readme.md).

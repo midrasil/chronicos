@@ -1,4 +1,4 @@
-<!-- source: 9fed14febf11 -->
+<!-- source: aae9ad037120 -->
 # Giant Worm
 
 Fifteen-meter worms that burrow under plains and sense vibrations from afar. Scales give base Absorption 4.
@@ -11,7 +11,7 @@ Fifteen-meter worms that burrow under plains and sense vibrations from afar. Sca
 | **Skills** | Acrobatics 1, Athletics 2, Fighting 4, Perception 4, Stealth 4 |
 | **Health · Willpower · Initiative · Movement · Absorption** | 11 · 5 · 4 · 6 · 4 (base 4) |
 | **Attacks** | Bite, Damage 4, Piercing, Reach 1, Heavy; Slam, Damage 5, Bludgeoning, Reach 2, Heavy |
-| **Capabilities** | [Burrowing](../../Capacidades/Capacidades%20de%20NPC.md#burrowing), [Burrowing Ambush](../../Capacidades/Capacidades%20de%20NPC.md#burrowing-ambush), [Robust Body](../../Compet%C3%AAncias/Robusto.md#robust-body) (3) · cost 4 |
+| **Capabilities** | [Burrowing](../../Capacidades/Capacidades%20de%20NPC.md#burrowing), [Burrowing Ambush](../../Capacidades/Capacidades%20de%20NPC.md#burrowing-ambush), [Robust Body](../../Capacidades/Capacidades%20de%20NPC.md#robust-body-n) (3) · cost 4 |
 
 ---
 

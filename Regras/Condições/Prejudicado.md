@@ -8,7 +8,7 @@ A Condição não termina no fim da Cena. Cada [Tratamento](../Personagens/Vida.
 
 Receber Prejudicado de novo soma os acúmulos aos que o personagem já tem.
 
-Prejudicado é aplicado pelo fim da Condição [Remendado](Remendado.md) e pode ser aplicado por outras Capacidades ou efeitos que façam referência a esta Condição.
+Prejudicado pode ser aplicado por [Drogas](../Equipamentos/Consum%C3%ADveis.md#drogas) ou outros efeitos que façam referência a esta Condição.
 
 ---
 
