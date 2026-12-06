@@ -1,0 +1,95 @@
+:root {
+  --ink: #12161c; --deep: #1c222b; --raised: #323a45;
+  --line: #46505c; --brand: #a7b0ba; --highlight: #c8d0d8;
+  --paper: #e9e6df; --muted: #8c949d; --accent: #66788a;
+  color: var(--ink); font-family: Georgia, serif; font-size: 10.5pt;
+  line-height: 1.46; print-color-adjust: exact;
+}
+@page {
+  size: A4; margin: 18mm 19mm 19mm;
+  @top-left { content: 'CHRONICOS'; }
+  @top-right { content: 'LIVRO DE REGRAS  /  01'; }
+  @bottom-left { content: 'REGRAS DO NÚCLEO'; }
+  @bottom-right { content: counter(page, decimal-leading-zero); }
+  @top-left, @top-right, @bottom-left, @bottom-right {
+    font: 8pt 'Segoe UI', sans-serif; letter-spacing: .12em; color: #46505c;
+  }
+}
+@page cover {
+  margin: 0;
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #323a45; text-decoration-color: #66788a; text-underline-offset: .13em; }
+p, ul, ol, blockquote, table, pre { margin: 0 0 3.5mm; }
+p, li { orphans: 2; widows: 2; }
+ul, ol { padding-left: 6mm; }
+li { margin-bottom: 1.2mm; }
+h1, h2, h3, h4, h5, h6, figcaption { break-after: avoid; line-height: 1.15; }
+h1, h2, h3, h4, h5, h6 { margin: 5mm 0 2.5mm; }
+h2 { font-size: 20pt; color: var(--deep); }
+h3 { font-size: 14pt; }
+h4 { font-size: 11.5pt; }
+h5, h6 { font-size: 10.5pt; }
+hr { border: 0; border-top: .3mm solid var(--brand); margin: 5mm 0; }
+
+.cover { page: cover; break-after: page; height: 296.5mm; padding: 18mm;
+  background: var(--ink); color: var(--paper); position: relative;
+  display: flex; flex-direction: column; justify-content: space-between; }
+.cover::before { content: ''; position: absolute; inset: 9mm; border: .25mm solid var(--line); }
+.cover-top, .cover-bottom, .eyebrow, .chapter-head div, .contents li span, .edition {
+  font: 8.5pt 'Segoe UI', sans-serif; font-weight: 600; letter-spacing: .17em;
+}
+.cover-top { display: flex; justify-content: space-between; color: var(--muted); }
+.cover-main { text-align: center; margin-top: -5mm; }
+.cover-main .eyebrow { color: var(--brand); }
+.wordmark { font-size: 64pt; letter-spacing: -.06em; line-height: 1.2; color: var(--highlight); }
+.subtitle { font-size: 22pt; margin-top: 2mm; }
+.emblem { width: 95mm; margin: 15mm auto 0; }
+.cover-bottom { color: var(--brand); padding-top: 5mm; border-top: .25mm solid var(--line); }
+.cover-bottom span { padding: 0 1mm; color: var(--accent); }
+.byline { color: var(--paper); margin-top: 3mm; font-size: 10pt; font-weight: 400; letter-spacing: .05em; }
+
+.contents { padding-top: 7mm; }
+.contents .eyebrow { color: var(--line); }
+.contents h1 { font-size: 36pt; margin: 2mm 0 9mm; }
+.contents ol { list-style: none; padding: 0; }
+.contents li { border-bottom: .23mm solid var(--highlight); margin: 0; }
+.contents li a { display: block; text-decoration: none; color: var(--ink); padding: 2.5mm 0; font-size: 13pt; }
+.contents li span { display: inline-block; width: 12mm; color: var(--line); }
+.edition { border-left: 1mm solid var(--accent); background: var(--paper); padding: 4mm;
+  margin-top: 8mm; line-height: 1.55; letter-spacing: .07em; }
+
+.chapter { break-before: page; }
+.chapter-head { break-inside: avoid; break-after: avoid; padding: 7mm 8mm;
+  background: var(--deep); border-left: 2mm solid var(--accent); color: var(--paper); margin-bottom: 6mm; }
+.chapter-head div { color: var(--brand); }
+.chapter-head h1 { margin: 2mm 0 0; font-size: 29pt; font-weight: 400; }
+.entry + .entry { margin-top: 5mm; }
+.entry > h2 { border-top: .55mm solid var(--brand); padding-top: 3mm; }
+.card { break-inside: avoid; border: .25mm solid var(--brand); border-top: 1mm solid var(--accent); margin-bottom: 5mm; padding: 3.5mm; }
+.card > h2 { margin-top: 0; border: 0; padding: 0; }
+.card table { margin-bottom: 0; }
+.card td:first-child { width: 29%; }
+
+table { width: 100%; border-collapse: collapse; font: 9pt/1.33 'Segoe UI', sans-serif;
+  overflow-wrap: break-word; }
+thead { display: table-header-group; }
+th, td { padding: 1.7mm 1.5mm; border: .2mm solid var(--brand); vertical-align: top; }
+th { background: var(--raised); color: var(--paper); text-align: left; }
+th a { color: var(--paper); }
+table:has(thead th:nth-child(8)) { font-size: 8.3pt; }
+table:has(thead th:nth-child(8)) :is(th, td) { padding-inline: 1.05mm; }
+.editorial-note { padding: 3mm 4mm; background: var(--paper); border-left: 1mm solid var(--accent); }
+tr { break-inside: avoid; }
+tbody tr:nth-child(even) { background: var(--paper); }
+blockquote { background: var(--paper); border-left: 1mm solid var(--accent); padding: 3mm 4mm; break-inside: avoid; }
+blockquote > :last-child { margin-bottom: 0; }
+pre { white-space: pre-wrap; }
+code { font-family: Consolas, monospace; }
+.diagrams { display: flex; flex-wrap: wrap; gap: 4mm; align-items: flex-start; margin-bottom: 4mm; break-inside: avoid; }
+figure { margin: 0; padding: 3mm; border: .25mm solid var(--brand); background: var(--paper); }
+figcaption { font: 600 9pt/1.2 'Segoe UI', sans-serif; margin-bottom: 2mm; max-width: 40mm; }
+svg { display: block; }

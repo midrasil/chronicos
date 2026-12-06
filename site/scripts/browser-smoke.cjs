@@ -3,8 +3,8 @@ const assert = require('node:assert/strict');
 const { spawn } = require('node:child_process');
 const { chromium } = require('playwright-core');
 
-const base = 'http://127.0.0.1:4389/';
-const server = spawn(process.execPath, ['node_modules/astro/bin/astro.mjs', 'preview', '--host', '127.0.0.1', '--port', '4389'], { cwd: require('node:path').resolve(__dirname, '..'), stdio: 'inherit' });
+const base = `http://127.0.0.1:4389${(process.env.CHRONICOS_BASE_PATH ?? '').replace(/\/$/, '')}/`;
+const server = spawn(process.execPath, ['node_modules/astro/bin/astro.mjs', 'preview', '--ignore-lock', '--host', '127.0.0.1', '--port', '4389'], { cwd: require('node:path').resolve(__dirname, '..'), stdio: 'inherit' });
 
 (async () => {
   for (let attempt = 0; ; attempt++) {
@@ -20,6 +20,12 @@ const server = spawn(process.execPath, ['node_modules/astro/bin/astro.mjs', 'pre
       await page.goto(base);
       assert.equal(await page.locator('.reading-trail a').count(), 4);
       assert.equal(await page.locator('html').getAttribute('lang'), 'pt-BR');
+      const favicon = await page.locator('link[rel~="icon"]').getAttribute('href');
+      assert.equal(new URL(favicon, base).href, new URL('favicon.svg', base).href);
+      assert.ok((await page.request.get(new URL(favicon, base).href)).ok());
+      const heroArt = await page.locator('.hero').evaluate((hero) => getComputedStyle(hero, '::after').backgroundImage);
+      assert.ok(heroArt.includes(new URL('d10.svg', base).href));
+      assert.ok((await page.request.get(new URL('d10.svg', base).href)).ok());
       await page.getByRole('link', { name: 'Começar a ler' }).click();
       await page.getByRole('heading', { name: 'Mecânica Básica', exact: true }).waitFor();
       if (width < 500) {

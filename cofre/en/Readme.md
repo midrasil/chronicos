@@ -1,4 +1,4 @@
-<!-- source: e14c20d6e41b -->
+<!-- source: ed2d6777ec58 -->
 # Chronicos
 
 **Chronicos** is a generic tabletop RPG system, designed to serve different settings, genres and play styles. Characters are built freely, without classes or levels, and conflicts can be resolved narratively or tactically, on a map.
