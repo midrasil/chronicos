@@ -1,36 +1,30 @@
-<!-- source: 7e544ab5e32b -->
+<!-- source: b2266d4cc88b -->
 # Creating NPCs
 
-**Creating NPCs** is the budget the Narrator uses to build an [NPC Sheet](Ficha%20de%20NPC.md). It says how much an NPC can have at each tier, so the Narrator knows whether an enemy is a minion, an equal or a threat to the whole group, and so a strong Capability does not come cheaper to an NPC than to a character.
+**Creating NPCs** is the budget the Narrator uses to build an [NPC Sheet](Ficha%20de%20NPC.md). It says how much an NPC can have at each tier, so the Narrator knows whether an enemy is a minion, an equal or a threat to the whole group.
 
 The budget is a reference, not an exact count: two NPCs of the same tier can have different strengths.
 
 ## Tiers
 
-| Tier | Equivalent to | Attributes (sum; maximum) | Skills (sum; maximum) | Capability Points (maximum Level) | Maximum natural Absorption |
+| Tier | Benchmark | Attributes (sum; maximum) | Skills (sum; maximum) | Capability Points (maximum Robust Body N) | Maximum natural Absorption |
 | --- | --- | --- | --- | --- | ---: |
-| **Minion** | below a starting character | 12; 3 | 8; 3 | 1 (Level 1) | 1 |
-| **Peer** | a starting character | 15; 4 | 18; 4 | 2 (Level 2) | 2 |
-| **Veteran** | a character with about 30 XP | 16; 5 | 22; 5 | 3 (Level 3) | 3 |
-| **Elite** | a character with about 85 XP | 17; 5 | 26; 5 | 5 (Level 4) | 4 |
-| **Legendary** | beyond the characters | 19 or more; above 5 for creatures that are not human | 30; 5 | 8 (Level 5) | 5 |
-
-Each tier's XP is the minimum [Advancement](../Personagens/Progress%C3%A3o.md) cost for a starting character to reach it.
+| **Minion** | below a starting character | 12; 3 | 8; 3 | 1 (1) | 1 |
+| **Peer** | a starting character | 15; 4 | 18; 4 | 2 (2) | 2 |
+| **Veteran** | an experienced opponent | 16; 5 | 22; 5 | 3 (3) | 3 |
+| **Elite** | an exceptional opponent | 17; 5 | 26; 5 | 5 (4) | 4 |
+| **Legendary** | a threat to the whole group | 19 or more; above 5 for creatures that are not human | 30; 5 | 8 (5) | 5 |
 
 ## Capability Points
 
-The NPC's standalone [Capabilities](../Capacidades/Capacidades.md) come out of a single budget, the **Capability Points**:
-
-- **Competency Capabilities:** a Competency costs the **highest Level** the NPC has in it. Capabilities from Levels below it can be added at no extra cost. For example, Fury and Refuse to Fall cost 5, and a guard with Opportunity Attack and Halt costs 2.
-- **[Robust Body](../Compet%C3%AAncias/Robusto.md#robust-body) (N)** costs N.
-- **Maximum Level:** the NPC cannot have a Competency Capability of a Level above its tier's maximum.
-- **[NPC Capabilities](../Capacidades/Capacidades%20de%20NPC.md):** cost as in the table below.
+[NPC Capabilities](../Capacidades/Capacidades%20de%20NPC.md) come out of a single budget, the **Capability Points**. Add the costs from the table. **Blood for Blood** requires **Fury**: together they cost 2 points.
 
 | Cost | NPC Capabilities |
 | ---: | --- |
 | **0** | Aquatic, Burrowing, Climbing, Darkvision, Infectious |
-| **1** | Flying, Frenzy, Improved Frenzy, Charge, Go for the Throat, Constrictor, Web, Burrowing Ambush, Venomous, Paralyzing, Stunning, Terrifying |
+| **1** | Flying, Frenzy, Improved Frenzy, Charge, Go for the Throat, Constrictor, Web, Burrowing Ambush, Venomous, Paralyzing, Stunning, Terrifying, Fury, Blood for Blood |
 | **2** | Breath, Swarm, Regeneration |
+| **N** | [Robust Body (N)](../Capacidades/Capacidades%20de%20NPC.md#robust-body-n) |
 
 Each point of Potency above 2, each point of Regeneration above 2 and each point of Charge Damage above +2 costs **+1**. For example, Venomous (Potency 4) costs 3.
 

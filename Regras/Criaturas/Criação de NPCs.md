@@ -1,33 +1,27 @@
-**Criação de NPCs** é o orçamento que o Narrador usa para montar uma [Ficha de NPC](Ficha%20de%20NPC.md). Ele diz quanto um NPC pode ter em cada patamar, para que o Narrador saiba se o inimigo é um capanga, um igual ou uma ameaça para o grupo inteiro, e para que uma Capacidade forte não saia mais barata para o NPC do que para um personagem.
+**Criação de NPCs** é o orçamento que o Narrador usa para montar uma [Ficha de NPC](Ficha%20de%20NPC.md). Ele diz quanto um NPC pode ter em cada patamar, para que o Narrador saiba se o inimigo é um capanga, um igual ou uma ameaça para o grupo inteiro.
 
 O orçamento é uma referência, não uma conta exata: dois NPCs do mesmo patamar podem ter forças diferentes.
 
 ## Patamares
 
-| Patamar | Equivale a | Atributos (soma; máximo) | Perícias (soma; máximo) | Pontos de Capacidade (Nível máximo) | Absorção natural máxima |
+| Patamar | Referência | Atributos (soma; máximo) | Perícias (soma; máximo) | Pontos de Capacidade (N máximo de Corpo Robusto) | Absorção natural máxima |
 | --- | --- | --- | --- | --- | ---: |
-| **Capanga** | abaixo de um personagem inicial | 12; 3 | 8; 3 | 1 (Nível 1) | 1 |
-| **Par** | personagem inicial | 15; 4 | 18; 4 | 2 (Nível 2) | 2 |
-| **Veterano** | personagem com cerca de 30 XP | 16; 5 | 22; 5 | 3 (Nível 3) | 3 |
-| **Elite** | personagem com cerca de 85 XP | 17; 5 | 26; 5 | 5 (Nível 4) | 4 |
-| **Lendário** | além dos personagens | 19 ou mais; acima de 5 para criaturas que não são humanas | 30; 5 | 8 (Nível 5) | 5 |
-
-O XP de cada patamar é o custo mínimo de [Progressão](../Personagens/Progress%C3%A3o.md) para um personagem inicial chegar até ele.
+| **Capanga** | abaixo de um personagem inicial | 12; 3 | 8; 3 | 1 (1) | 1 |
+| **Par** | personagem inicial | 15; 4 | 18; 4 | 2 (2) | 2 |
+| **Veterano** | adversário experiente | 16; 5 | 22; 5 | 3 (3) | 3 |
+| **Elite** | adversário excepcional | 17; 5 | 26; 5 | 5 (4) | 4 |
+| **Lendário** | ameaça para o grupo inteiro | 19 ou mais; acima de 5 para criaturas que não são humanas | 30; 5 | 8 (5) | 5 |
 
 ## Pontos de Capacidade
 
-As [Capacidades](../Capacidades/Capacidades.md) soltas do NPC saem de um só orçamento, os **Pontos de Capacidade**:
-
-- **Capacidades de Competências:** uma Competência custa o **Nível mais alto** que o NPC tem dela. As Capacidades de Níveis abaixo desse podem entrar sem custo a mais. Por exemplo, Fúria e Recusar a Queda custam 5, e um guarda com Ataque de Oportunidade e Deter custa 2.
-- **[Corpo Robusto](../Compet%C3%AAncias/Robusto.md#corpo-robusto) (N)** custa N.
-- **Nível máximo:** o NPC não pode ter Capacidade de Competência de Nível acima do máximo do seu patamar.
-- **[Capacidades de NPC](../Capacidades/Capacidades%20de%20NPC.md):** custam pela tabela abaixo.
+As [Capacidades de NPC](../Capacidades/Capacidades%20de%20NPC.md) saem de um só orçamento, os **Pontos de Capacidade**. Some os custos da tabela. **Sangue por Sangue** exige **Fúria**: juntas custam 2 pontos.
 
 | Custo | Capacidades de NPC |
 | ---: | --- |
 | **0** | Aquática, Escavadora, Escaladora, Visão no Escuro, Infecciosa |
-| **1** | Voadora, Frenesi, Frenesi Aprimorado, Investida, Ir para a Garganta, Constritora, Teia, Emboscada Subterrânea, Venenosa, Paralisante, Atordoante, Aterrorizante |
+| **1** | Voadora, Frenesi, Frenesi Aprimorado, Investida, Ir para a Garganta, Constritora, Teia, Emboscada Subterrânea, Venenosa, Paralisante, Atordoante, Aterrorizante, Fúria, Sangue por Sangue |
 | **2** | Sopro, Enxame, Regeneração |
+| **N** | [Corpo Robusto (N)](../Capacidades/Capacidades%20de%20NPC.md#corpo-robusto-n) |
 
 Cada ponto de Potência acima de 2, cada ponto de Regeneração acima de 2 e cada ponto de Dano da Investida acima de +2 custa **+1**. Por exemplo, Venenosa (Potência 4) custa 3.
 

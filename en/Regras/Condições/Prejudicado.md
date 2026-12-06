@@ -1,4 +1,4 @@
-<!-- source: 4a8f6a0b3f75 -->
+<!-- source: f92984def7ad -->
 # Impaired
 
 **Impaired** is a stacking Condition. Each stack gives:
@@ -11,7 +11,7 @@ The Condition does not end at the end of the Scene. Each [Treatment](../Personag
 
 Becoming Impaired again adds the stacks to those the character already has.
 
-Impaired is applied by the end of the [Patched](Remendado.md) Condition and can be applied by other Capabilities or effects that refer to this Condition.
+Impaired can be applied by [Drugs](../Equipamentos/Consum%C3%ADveis.md#drugs) or other effects that refer to this Condition.
 
 ---
 

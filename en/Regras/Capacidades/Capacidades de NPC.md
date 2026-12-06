@@ -1,7 +1,7 @@
-<!-- source: 5aa10fd9d593 -->
+<!-- source: dccb509cb183 -->
 # NPC Capabilities
 
-**NPC Capabilities** are [Capabilities](Capacidades.md) that only NPCs, creatures and enemies have access to. They belong to no Competency: the Narrator puts them directly on the [NPC Sheet](../Criaturas/Ficha%20de%20NPC.md). NPCs can also receive Competency Capabilities as standalone Capabilities (see [Use by NPCs](Capacidades.md#use-by-npcs)).
+**NPC Capabilities** are effects exclusive to NPCs. The Narrator chooses them and records them directly on the [NPC Sheet](../Criaturas/Ficha%20de%20NPC.md), within the [Creating NPCs](../Criaturas/Cria%C3%A7%C3%A3o%20de%20NPCs.md#capability-points) budget. Player characters do not receive these Capabilities.
 
 ## Configurable values
 
@@ -111,6 +111,33 @@ When the creature **wins an Attack with a melee [natural Attack](../Criaturas/Fi
 ### Darkvision (12 squares)
 
 - **Description:** up to its range, the creature treats **Dim** as **Bright** and **Dark** as **Dim**, but sees without telling colors apart. Beyond its range, [Lighting](../Cenas%20e%20Conflitos/Ilumina%C3%A7%C3%A3o.md) applies as usual. [Supernatural darkness](../Cenas%20e%20Conflitos/Ilumina%C3%A7%C3%A3o.md#supernatural-darkness) blocks Darkvision.
+
+## Robust Body (N)
+
+The NPC's [Health](../Personagens/Vida.md) track gains **N extra boxes**, with N from 1 to 5. Add these boxes to the value calculated by the Health formula, even if it uses another Attribute instead of Vigor. Added boxes start empty and do not change superficial damage recovery, Vigor tests or other rules that use Vigor.
+
+## Fury
+
+Fury is a state, not a Condition. During a [Tactical Scene](../Cenas%20e%20Conflitos/Cenas%20T%C3%A1ticas.md), on its Turn, the NPC can take 1 point of superficial Willpower damage to enter Fury without spending its Action.
+
+Fury lasts until the end of the NPC's next Turn. Whenever it starts a Confront with a melee Attack or a thrown weapon, the duration is extended until the end of its following Turn. Accepting the Confront does not extend Fury. It also ends at the end of the Scene.
+
+While in Fury, the NPC:
+
+- can use **Strength** instead of the Attribute normally set for melee Attacks;
+- gets **+2 dice** to the Pool when starting a melee Confront;
+- suffers **−2 dice** to the Pool when Defending and Dodging. Accepting the Confront does not suffer this penalty.
+
+## Blood for Blood
+
+**Requirement:** [Fury](#fury).
+
+While in Fury, the NPC's melee Attacks get a bonus to weapon damage according to the damage marked on its Health track:
+
+- **+1** for each point of superficial damage;
+- **+2** for each point of aggravated damage.
+
+The bonus is calculated when the Attack's damage is applied and is added to the weapon's damage bonus in every situation in which it is dealt, including on a tie, when the damage is dealt as superficial damage. This bonus adds no dice to the Pool and does not apply to the counterattack when Accepting the Confront.
 
 ---
 

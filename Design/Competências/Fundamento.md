@@ -1,6 +1,6 @@
 # Fundamento das Competências
 
-Este documento registra a direção estrutural do sistema de **Competências**, já incorporada às regras oficiais em [Competências](../../Regras/Compet%C3%AAncias/Compet%C3%AAncias.md).
+Este documento registra a direção estrutural do antigo sistema de **Competências**, hoje [arquivado](../Arquivo/Sistema%20de%20Compet%C3%AAncias/Readme.md).
 
 ## Identidade
 

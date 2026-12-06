@@ -9,7 +9,7 @@ O guerreiro mais mortal do clã, que lidera pelo medo.
 | **Vida · Vontade · Iniciativa · Movimentação · Absorção** | 7 · 5 · 3 · 6 · 3 (base 0, Placa Peitoral 3) |
 | **Resistências, Vulnerabilidades e Imunidades** | Vulnerabilidade a Elétrica 1 |
 | **Ataques** | Machado de Batalha, Dano 2 (3 com duas mãos), Corte, Alcance 1, Flexível, Pesado |
-| **Capacidades** | [Fúria](../../Compet%C3%AAncias/Furioso.md#n%C3%ADvel-1--f%C3%BAria) e [Sangue por Sangue](../../Compet%C3%AAncias/Furioso.md#n%C3%ADvel-2--sangue-por-sangue) (Furioso 2), [Visão no Escuro](../../Capacidades/Capacidades%20de%20NPC.md#vis%C3%A3o-no-escuro-12-quadrados) (12 quadrados) · custo 2 |
+| **Capacidades** | [Fúria](../../Capacidades/Capacidades%20de%20NPC.md#f%C3%BAria) e [Sangue por Sangue](../../Capacidades/Capacidades%20de%20NPC.md#sangue-por-sangue), [Visão no Escuro](../../Capacidades/Capacidades%20de%20NPC.md#vis%C3%A3o-no-escuro-12-quadrados) (12 quadrados) · custo 2 |
 | **Equipamento** | Machado de Batalha, Placa Peitoral |
 
 ---

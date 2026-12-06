@@ -91,7 +91,7 @@ Quando uma Reserva utiliza uma Perícia, determine seu Atributo nesta ordem:
 2. uma Ação, equipamento ou outra regra pode substituir esse Atributo;
 3. uma **Capacidade** pode estabelecer outro Atributo e sempre prevalece sobre as etapas anteriores.
 
-Por exemplo, Lutar está vinculado a Agilidade. Um Ataque corpo a corpo normalmente utiliza **Agilidade + Lutar**. Se a arma possuir uma propriedade que determine Força, o Ataque utiliza **Força + Lutar**. Se uma Capacidade estabelecer Astúcia como Atributo daquele Ataque, a Reserva final será **Astúcia + Lutar**.
+Por exemplo, Lutar está vinculado a Agilidade. Um Ataque corpo a corpo normalmente utiliza **Agilidade + Lutar**. Se a arma possuir uma propriedade que determine Força, o Ataque utiliza **Força + Lutar**. Um NPC em [Fúria](../Capacidades/Capacidades%20de%20NPC.md#f%C3%BAria) pode utilizar **Força + Lutar** mesmo com uma arma que normalmente utilize Agilidade.
 
 Uma substituição segue estes princípios:
 

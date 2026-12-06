@@ -1,4 +1,4 @@
-<!-- source: 9ac88c1c70f4 -->
+<!-- source: 507978c3d1ac -->
 # Weapons
 
 **Weapons** are equipment used to attack, usually in a [Confront](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Confrontar.md).
@@ -66,7 +66,7 @@ Material is considered together with the Damage Type when applying [Resistances,
 
 ### Grip (optional)
 
-- **Light** — a nimble, balanced weapon. It has no effect of its own; some Capabilities require Light weapons, such as [Ambidextrous](../Compet%C3%AAncias/Ambidestro.md).
+- **Light** — a nimble, balanced weapon. It has no effect of its own.
 - **Two-handed** — a weapon that must be held in both hands to be used.
 - **Flexible** — a weapon that can be used in one hand or both. Held in both hands, it gets **+1 Damage**.
 - **Attached** — a weapon fixed to the body or the armor, which does not take up the hand and cannot be the target of the [Disarm](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#disarm) Maneuver. It only attacks when the hand it is attached to holds nothing. Each hand has at most one Attached weapon.
@@ -90,8 +90,6 @@ Material is considered together with the Damage Type when applying [Resistances,
 **Mastery** is an effect characteristic of the weapon's model, which only shows itself in the hands of someone who has mastered it. It belongs to the weapon, but can only be used by a character who has **mastered** that weapon (see [Mastering a Weapon](#mastering-a-weapon)). Anyone who has not mastered it uses the weapon normally, without the Mastery.
 
 Each weapon has at most **one Mastery**. A Mastery can create effects on winning an Attack, change a specific interaction or represent an advantage that does not fit the structural categories above.
-
-Techniques the character has learned still belong to **Capabilities**. The Mastery describes what the weapon does in the hands of someone who has mastered it; a Capability describes what the character knows how to do.
 
 A Mastery that says **on winning an Attack** does not trigger on a tie. When the effect requires giving up part of the damage, the attacker decides after winning and before calculating it.
 

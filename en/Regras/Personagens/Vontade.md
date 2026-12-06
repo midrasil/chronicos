@@ -1,4 +1,4 @@
-<!-- source: f524390adce1 -->
+<!-- source: e76799633792 -->
 # Willpower
 
 **Willpower** is a **resource**: the character spends it to push past their own limits. While [Health](Vida.md) represents the character's physical condition, the damage built up on the Willpower track represents the state of their **psyche**: the strain of that effort and the marks left by their Convictions.
@@ -43,7 +43,7 @@ This consequence does not necessarily mean unconsciousness or total loss of cont
 
 ## Using Willpower
 
-When using Willpower, the character takes **1 point of superficial Willpower damage** and chooses one of the effects below. Some Capabilities granted by Competencies also require using Willpower.
+When using Willpower, the character takes **1 point of superficial Willpower damage** and chooses one of the effects below. Some NPC Capabilities also require using Willpower.
 
 With a full Willpower track, any use of Willpower is paid by [Breaking Limit](#break-limit).
 

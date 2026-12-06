@@ -1,4 +1,4 @@
-<!-- source: c97bfaa9fc39 -->
+<!-- source: f3d51b2c83fa -->
 # Ogre
 
 Brutes nearly three meters tall, kin to orcs and giants.
@@ -12,7 +12,7 @@ Brutes nearly three meters tall, kin to orcs and giants.
 | **Health · Willpower · Initiative · Movement · Absorption** | 9 · 6 · 4 · 7 · 1 (base 0, Thick Hides 1) |
 | **Resistances, Vulnerabilities and Immunities** | Cold Resistance 1 |
 | **Attacks** | Massive Club, Damage 4, Bludgeoning, Reach 1, Two-handed, Heavy, Maneuver (Trip) |
-| **Capabilities** | [Frenzy](../../Capacidades/Capacidades%20de%20NPC.md#frenzy), [Robust Body](../../Compet%C3%AAncias/Robusto.md#robust-body) (2) · cost 3 |
+| **Capabilities** | [Frenzy](../../Capacidades/Capacidades%20de%20NPC.md#frenzy), [Robust Body](../../Capacidades/Capacidades%20de%20NPC.md#robust-body-n) (2) · cost 3 |
 | **Equipment** | Massive Club, Thick Hides |
 
 ---

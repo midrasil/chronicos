@@ -63,7 +63,7 @@ O Material é considerado junto ao Tipo de Dano ao aplicar [Resistências, Vulne
 
 ### Empunhadura (opcional)
 
-- **Leve** — arma ágil e equilibrada. Não tem efeito próprio; algumas Capacidades exigem armas Leves, como [Ambidestro](../Compet%C3%AAncias/Ambidestro.md).
+- **Leve** — arma ágil e equilibrada. Não tem efeito próprio.
 - **Duas mãos** — arma que exige ser empunhada com as duas mãos para ser utilizada.
 - **Flexível** — arma que pode ser usada com uma mão ou com as duas. Empunhada com as duas mãos, recebe **+1 de Dano**.
 - **Acoplada** — arma presa ao corpo ou à armadura, que não ocupa a mão e não pode ser alvo da Manobra [Desarmar](../Cenas%20e%20Conflitos/A%C3%A7%C3%B5es/Manobras.md#desarmar). Ela só ataca quando a mão em que está acoplada não segura nada. Cada mão tem no máximo uma arma Acoplada.
@@ -87,8 +87,6 @@ O Material é considerado junto ao Tipo de Dano ao aplicar [Resistências, Vulne
 A **Maestria** é um efeito característico do modelo da arma, que só se revela nas mãos de quem a domina. Ela pertence à arma, mas só pode ser utilizada por um personagem que **domine** aquela arma (ver [Domínio de arma](#dom%C3%ADnio-de-arma)). Quem não a domina usa a arma normalmente, sem a Maestria.
 
 Cada arma possui no máximo **uma Maestria**. Uma Maestria pode criar efeitos ao vencer um Ataque, modificar uma interação específica ou representar uma vantagem que não cabe nas categorias estruturais anteriores.
-
-Técnicas aprendidas pelo personagem continuam pertencendo às **Capacidades**. A Maestria descreve o que a arma faz nas mãos de quem a domina; uma Capacidade descreve o que o personagem sabe fazer.
 
 Uma Maestria que diga **ao vencer um Ataque** não é ativada em caso de empate. Quando o efeito exige abrir mão de uma parte do dano, o atacante decide depois de vencer e antes de calculá-lo.
 

@@ -1,4 +1,4 @@
-<!-- source: 4f9b753d44f5 -->
+<!-- source: c05020fe125f -->
 # Confront
 
 A **Confront** happens when a character uses their Action to attack another character during a Tactical Scene.
@@ -22,7 +22,7 @@ Every character can use one weapon in each hand by default. This lets them keep 
 On each Confront, whether attacking or responding, the character chooses which of the two weapons to use:
 
 - the **main weapon** is the chosen weapon. It sets the Pool, the Damage, the Damage Type and the Mastery of the Confront;
-- the **off-hand weapon** is the one in the other hand. It has no effect on the Confront, unless a Capability, such as those of [Ambidextrous](../../Compet%C3%AAncias/Ambidestro.md), says otherwise.
+- the **off-hand weapon** is the one in the other hand. It has no effect on the Confront.
 
 [Unarmed](../../Equipamentos/Armas.md#unarmed), Natural weapons and [Shields](../../Equipamentos/Escudos.md) do not count as an off-hand weapon, except a shield with [Shield Bash](../../Equipamentos/Escudos.md#properties).
 
@@ -70,7 +70,7 @@ To Accept the Confront, you must be able to hit the attacker with the weapon use
 
 ## Defend
 
-A character equipped with a **Shield** can choose to Defend. Some Capabilities allow Defending another way, such as [Parry](../../Compet%C3%AAncias/Aparador.md#level-1--parry) and [Cover Ally](../../Compet%C3%AAncias/Guardi%C3%A3o.md#level-1--cover-ally).
+A character equipped with a **Shield** can choose to Defend.
 
 In that case, they make a roll opposed to the Attack. The Dice Pool used is:
 

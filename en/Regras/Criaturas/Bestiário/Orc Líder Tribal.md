@@ -1,4 +1,4 @@
-<!-- source: 62d572314c4c -->
+<!-- source: d52449341de7 -->
 # Orc Chieftain
 
 The deadliest warrior of the clan, who leads through fear.
@@ -12,7 +12,7 @@ The deadliest warrior of the clan, who leads through fear.
 | **Health · Willpower · Initiative · Movement · Absorption** | 7 · 5 · 3 · 6 · 3 (base 0, Breastplate 3) |
 | **Resistances, Vulnerabilities and Immunities** | Electric Vulnerability 1 |
 | **Attacks** | Battle Axe, Damage 2 (3 with both hands), Slashing, Reach 1, Flexible, Heavy |
-| **Capabilities** | [Fury](../../Compet%C3%AAncias/Furioso.md#level-1--fury) and [Blood for Blood](../../Compet%C3%AAncias/Furioso.md#level-2--blood-for-blood) (Furious 2), [Darkvision](../../Capacidades/Capacidades%20de%20NPC.md#darkvision-12-squares) (12 squares) · cost 2 |
+| **Capabilities** | [Fury](../../Capacidades/Capacidades%20de%20NPC.md#fury) and [Blood for Blood](../../Capacidades/Capacidades%20de%20NPC.md#blood-for-blood), [Darkvision](../../Capacidades/Capacidades%20de%20NPC.md#darkvision-12-squares) (12 squares) · cost 2 |
 | **Equipment** | Battle Axe, Breastplate |
 
 ---

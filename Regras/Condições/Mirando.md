@@ -15,7 +15,7 @@ Todos os acúmulos são perdidos se, antes de atacar, o personagem:
 
 Os acúmulos não se aplicam às respostas a um Confronto.
 
-Realizar o Ataque também encerra a Mira, salvo quando uma Capacidade disser expressamente o contrário.
+Realizar o Ataque também encerra a Mira.
 
 A Condição também termina no fim da Cena.
 
