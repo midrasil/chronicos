@@ -1,5 +1,13 @@
 # Jornal do Chronicos
 
+## 2026-12-06 — Livro de regras online em português (opencode)
+
+- Executor: opencode
+- Primeira versão em português para validar os fluxos de leitura e consulta. Astro e Starlight geram o site a partir das regras existentes, com a paleta oficial e um favicon de d10.
+- Arquivos principais: `site/astro.config.mjs`, `site/scripts/book.mjs`, `site/src/theme.css` e `site/public/favicon.svg`.
+- Validação: build de 100 páginas, links e âncoras verificados e busca por “Vontade” testada no Edge em 1440 px e 390 px.
+- PR: [#105](https://github.com/midrasil/chronicos/pull/105).
+
 ## 2026-12-06 — Renomear o sistema para Chronicos (opencode)
 
 - Executor: opencode

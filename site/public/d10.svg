@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 248" fill="none" stroke="#66788A" stroke-width="1.25" stroke-linejoin="round">
+  <circle cx="120" cy="124" r="110" stroke-dasharray="2 7"/>
+  <circle cx="120" cy="124" r="95"/>
+  <path d="M120 25 205 97 189 163 120 222 51 163 35 97Z M120 25 74 117 120 190 166 117Z M35 97 74 117 51 163 120 190 189 163 166 117 205 97 M120 190V222"/>
+  <path d="M120 2v12m0 220v12M0 124h12m216 0h12"/>
+</svg>
