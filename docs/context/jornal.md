@@ -1,5 +1,14 @@
 # Jornal do Chronicos
 
+## 2026-12-06 — Remover Conhecimento Específico (Claude)
+
+- Executor: Claude
+- O Vitor retirou a regra de Perícias de assunto livre. As 24 Perícias do núcleo ficam como estão; as notas em `cofre/Design/` seguem como histórico.
+- Arquivos: `cofre/Regras/Personagens/Perícias.md`, `cofre/Criação de Personagem/2 - Atributos e Perícias.md` e as traduções em `cofre/en/`. O `en/Readme.md` ganhou a seção de licença que faltava.
+- Foundry: botão da HUD, campo `system.knowledge` e chaves de idioma removidos em [midrasil/chronicos-foundryvtt#3](https://github.com/midrasil/chronicos-foundryvtt/pull/3).
+- Validação: wiki regerada (97 páginas por idioma, traduções em dia), `npm run validate` do Foundry com 393 testes passando e `git diff --check` limpo.
+- PR: [#107](https://github.com/midrasil/chronicos/pull/107).
+
 ## 2026-12-06 — Separar o site e o cofre do Obsidian (opencode)
 
 - Executor: opencode
