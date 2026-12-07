@@ -1,4 +1,4 @@
-<!-- source: 1d8d34ae54db -->
+<!-- source: 0cd189fc6c63 -->
 # Attributes and Skills
 
 Beyond the concept, a character is defined numerically by their [Attributes](../Regras/Personagens/Atributos.md) and [Skills](../Regras/Personagens/Per%C3%ADcias.md). This subsection covers the starting distribution of points between them.
@@ -21,7 +21,7 @@ The core has **24 Skills**. Start with all of them at **0** and choose **one** o
 - **Balanced** — two at 3, four at 2 and six at 1.
 - **Specialist** — one at 4, two at 3, two at 2 and two at 1.
 
-Skills that get no points stay at **0**. Points can also go into a [Specific Knowledge](../Regras/Personagens/Per%C3%ADcias.md#specific-knowledge), and each Level in Scholarship gives an additional [language](../Regras/Personagens/Per%C3%ADcias.md#languages).
+Skills that get no points stay at **0**. Each Level in Scholarship gives an additional [language](../Regras/Personagens/Per%C3%ADcias.md#languages).
 
 ## Cap during creation
 
