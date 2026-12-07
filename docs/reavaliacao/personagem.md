@@ -12,6 +12,10 @@ depois que todos os blocos forem discutidos.
 - Esta reavaliação monta a base. Depois virão classes ou Capacidades de
   personagem, no estilo Savage Worlds. As decisões de agora devem servir de
   vocabulário para elas, sem desenhá-las ainda.
+- **Combate raro e significativo**: diferente do D&D, os combates acontecem
+  em momentos específicos e importantes, por isso são rápidos e letais e
+  deixam marcas. O dinamismo buscado é de ritmo de mesa, não de frequência de
+  combate.
 - **NPCs** passarão por uma reavaliação própria. Até lá, considere que eles
   **não têm o sistema de Capacidades**: nenhuma decisão daqui depende dele.
 
@@ -28,11 +32,11 @@ depois que todos os blocos forem discutidos.
 | --- | --- | --- |
 | A. Atributos | A1 Lista e peso · A2 Escala e dado · A3 Distribuição na criação · A4 Categorias e penalidades | fechado em 2026-12-07 |
 | B. Perícias | B5 Lista e sobreposições · B6 Escala · B7 Perfis de criação · B8 Regras especiais | fechado em 2026-12-07 |
-| C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | C9 em discussão |
-| D. Vontade | D13 Trilha e usos · D14 Trilha cheia e Romper Limite · D15 Recuperação | — |
+| C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | fechado em 2026-12-07 |
+| D. Vontade | D13 Trilha e usos · D14 Trilha cheia e Romper Limite · D15 Recuperação | fechado em 2026-12-07 |
 | Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos | — |
 | Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | — |
-| E. Motivações | E16 Ambição e Desejo | — |
+| E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | — |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | — |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
@@ -161,14 +165,101 @@ depois que todos os blocos forem discutidos.
 - **Perícias por cenário**: mantém; ajustar o exemplo, que cita Dirigir e
   Pilotar, para a Perícia única Pilotar.
 
-### C9. Trilha de Vida — em discussão
+### C9. Trilha de Vida — fechado em 2026-12-07
 
 - Mantém **3 + Vigor** espaços, sem crescimento por XP. Vida extra virá no
   futuro pelas habilidades (classes ou Capacidades de personagem).
 
+### C10. Gravidade do dano — fechado em 2026-12-07
+
+- Mantém a regra atual: dano **agravado por padrão**, superficial só quando a
+  fonte indicar; a **Absorção** converte agravado em superficial; Tipo de Dano
+  separado da gravidade. Motivo: combates são raros e significativos e devem
+  deixar marcas.
+
+### C11. Trilha de Vida cheia — fechado em 2026-12-07
+
+- **Trilha cheia não dá penalidade.** Sai o Debilitado por Vida cheia. O
+  personagem fica **Ferido**, um estado sem efeito próprio (como o *Bloodied*
+  do D&D) que outras regras usam como gatilho: Maestrias, habilidades
+  futuras, reação de NPCs. O Narrador pode anunciar "está Ferido" sem revelar
+  números.
+- Mantém: com a trilha cheia, cada dano a mais converte 1 superficial em
+  agravado; com a trilha toda agravada, o personagem fica **Incapacitado**.
+- **Beira da morte** (nova): o personagem Incapacitado fica **Morrendo**.
+  - **Teste de morte** no início de cada Turno dele: **1d10 puro** (sem
+    atributo), sucesso em **5 ou mais**. **3 sucessos** estabilizam e
+    **3 falhas** matam. **10 natural** estabiliza na hora; **1 natural** conta
+    2 falhas.
+  - **Vontade:** sofrer 1 dano de Vontade dá **1 sucesso**, uma vez por teste;
+    com a trilha de Vontade cheia, paga com Romper Limite.
+  - **Dano enquanto morre:** cada dano sofrido conta 1 falha.
+  - **Aliados não estabilizam** no núcleo. Isso virá depois, por habilidades ou
+    Consumíveis.
+  - **Estável:** continua Incapacitado até receber Tratamento, mas não morre.
+  - Sem Vontade, a chance de morrer é de cerca de 34%.
+
+### C12. Recuperação da Vida — fechado em 2026-12-07
+
+- **Descanso Prolongado** recupera **todo o dano superficial de Vida** (antes:
+  quantidade igual ao Vigor). **Provisório:** o Vitor vai testar em jogo e
+  ajustar se não funcionar.
+- **Tratamento** continua como único caminho para o dano agravado (Astúcia +
+  Curar, um por dia, com material de cura).
+- **Instalações Adequadas**: o texto deve deixar claro que é um **local
+  especializado**, como o curandeiro da vila, um médico ou um hospital, e não
+  só um hospital.
+- Cura em combate e tratamento sem alguém com Curar ficam para habilidades e
+  Consumíveis futuros.
+
+### D13–D15. Vontade como recurso — fechado em 2026-12-07
+
+Decisões do Vitor (2026-12-07), que valem para todo o bloco D e para o E:
+
+- A **Vontade vira um recurso simples** de pontos, que todo personagem tem:
+  **3 + Determinação** pontos. Usar Vontade gasta pontos.
+- Acabam as **duas gravidades** de Vontade e a **conversão** de superficial em
+  agravado.
+- **Romper Limite deixa de existir.**
+- **Descanso Prolongado devolve todos os pontos.**
+- **Desejo e Ambição não recuperam Vontade** nem dão qualquer compensação
+  mecânica.
+
+- **Não existem efeitos que causem dano à Vontade.** Como no D&D, efeitos
+  causam dano direto (Vida) ou condições.
+- Some a penalidade de Vontade cheia (−2 Mental).
+- **Uso padrão:** 1 ponto para rerrolar até 3 dados. Também: especialidade
+  (rerrolagem grátis, uma vez por cena) e teste de morte (1 ponto = 1
+  sucesso).
+- **Com 0 pontos**, o personagem não pode usar Vontade.
+- **Ignorar Penalidades Físicas sai** como uso de Vontade.
+- **Esgotado:** com 0 pontos de Vontade, o personagem fica Esgotado, estado
+  sem efeito próprio (como o Ferido), usado como gatilho por habilidades de
+  personagens e NPCs.
+- **Exaustão** (nova condição, adaptada da Exaustão do D&D 2024):
+  - acumulável em níveis; o personagem **morre no nível 6**;
+  - **−1 dado em todas as Reservas por nível** (mínimo de 1 dado);
+  - **−1 quadrado de Movimentação por nível**;
+  - o **Descanso Prolongado remove 1 nível**;
+  - o personagem **Esgotado** pode usar Vontade **ganhando 1 nível de
+    Exaustão** no lugar do ponto (substitui o Romper Limite);
+  - outras fontes também dão Exaustão (marcha forçada, noite sem dormir,
+    fome, efeitos de criaturas);
+  - **não vale no teste de morte**, que é um teste especial e não conta para o
+    resto das regras.
+- **D14** (trilha cheia e Romper Limite) e **D15** (recuperação) ficam
+  resolvidos por estas decisões: não há trilha cheia nem Romper Limite, e a
+  Vontade só se recupera no Descanso Prolongado.
+
+### E16. Ambição e Desejo — fechado em 2026-12-07
+
+- Ambição e Desejo viram **guias** do personagem para o jogador e o Narrador,
+  **sem efeito mecânico**.
+- **Ambição:** o objetivo final do personagem na campanha, ou ao menos no arco
+  da campanha.
+- **Desejo:** o próximo passo, o que ele quer fazer em seguida. Exemplo do
+  Vitor: Ambição "encontrar o homem que matou meu irmão"; Desejo "encontrar o
+  ferreiro que forjou a faca que o matou, para rastrear o assassino".
+
 ## Ideias em aberto
 
-- **Vontade como recurso simples** (levantada em 2026-12-07): talvez a
-  Vontade vire algo apenas gasto, sem distinção entre dano superficial e
-  agravado. A **Vida mantém** superficial e agravado. Discutir no bloco D,
-  seguindo a ordem do roteiro.
