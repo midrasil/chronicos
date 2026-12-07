@@ -27,9 +27,10 @@ depois que todos os blocos forem discutidos.
 | Bloco | Passos | Estado |
 | --- | --- | --- |
 | A. Atributos | A1 Lista e peso · A2 Escala e dado · A3 Distribuição na criação · A4 Categorias e penalidades | fechado em 2026-12-07 |
-| B. Perícias | B5 Lista e sobreposições · B6 Escala · B7 Perfis de criação · B8 Regras especiais | B5 em discussão |
-| C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | — |
+| B. Perícias | B5 Lista e sobreposições · B6 Escala · B7 Perfis de criação · B8 Regras especiais | fechado em 2026-12-07 |
+| C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | C9 em discussão |
 | D. Vontade | D13 Trilha e usos · D14 Trilha cheia e Romper Limite · D15 Recuperação | — |
+| Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos | — |
 | Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | — |
 | E. Motivações | E16 Ambição e Desejo | — |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | — |
@@ -102,15 +103,72 @@ depois que todos os blocos forem discutidos.
 - A revisão condição por condição vai para o passo **Condições**, depois do
   bloco D.
 
+### B5. Lista e sobreposições — fechado em 2026-12-07
+
+- **Dirigir** e **Pilotar** viram uma só Perícia, **Pilotar**, para qualquer
+  veículo, sem escolha de veículos ou tipos por ponto. **Cavalgar** fica.
+- **Conhecimento Geral**, **Erudição**, **Ocultismo** e **Pesquisar** ficam.
+- **Mentir** e **Persuadir** ficam.
+- **Navegar** sai; orientar-se e traçar rotas passa para **Sobrevivência**.
+- O núcleo passa de 24 para **22 Perícias**.
+
+### B6. Escala das Perícias — fechado em 2026-12-07
+
+- Perícia em **0** (sem treino): **−2 dados** na rolagem, em qualquer
+  Perícia (Reserva mínima de 1 dado continua).
+- **Especialidades** (substituem o antigo Conhecimento Específico):
+  - O personagem ganha **uma especialidade ao chegar a 4** na Perícia e
+    **outra ao chegar a 5**. Não se compram especialidades com XP.
+  - Uma especialidade é um recorte específico da Perícia, escrito pelo jogador
+    e aprovado pelo Narrador (ex.: Erudição (história antiga), Persuadir
+    (negociação)).
+  - Só **uma** especialidade vale por rolagem.
+  - **Efeito:** quando a especialidade se aplica, o personagem pode usar a
+    **rerrolagem da Vontade (até 3 dados) sem gastar Vontade**, **uma vez por
+    cena** para cada especialidade. A especialidade não tem nível.
+  - **Lutar, Atirar e Arremessar** não têm especialidades: dão o **Domínio
+    de uma arma** (ver Maestria abaixo).
+- **Maestria** (decidido em 2026-12-07, depois de discutir alternativas):
+  fica o modelo atual. A **arma tem a sua Maestria**, que junto com as
+  Propriedades é o que diferencia as armas, já que elas não têm dados de dano.
+  Lutar, Atirar e Arremessar continuam Perícias. O personagem ganha o
+  **Domínio de uma arma específica** ao chegar ao nível **4** e de **outra**
+  ao chegar ao **5** de cada uma dessas Perícias. Não há Domínio comprado com
+  XP. A lista de Maestrias ainda será revista no
+  passo Maestrias.
+- Descartadas: Maestria do personagem aplicada a qualquer arma; proficiência
+  por arma ou por família no lugar de Lutar, Atirar e Arremessar.
+
+### B7. Perfis de criação — fechado em 2026-12-07
+
+- Mantêm-se os **três perfis atuais**, que valem exatamente **90 XP** cada
+  pelo custo de Perícia (novo nível × 3):
+  - Generalista: um 3, seis 2, seis 1;
+  - Equilibrado: dois 3, quatro 2, seis 1;
+  - Especialista: um 4, dois 3, dois 2, dois 1.
+- Os perfis são equilibrados pelo **custo em XP**, não pela soma de pontos.
+- Só o Especialista começa com um 4 e, portanto, com uma especialidade ou um
+  Domínio de arma.
+
+### B8. Regras especiais — fechado em 2026-12-07
+
+- **Ler Pessoas** não é regra especial: notar mentiras e intenções
+  escondidas é simplesmente uso de **Perceber**. A seção própria vira parte
+  da descrição da Perícia.
+- Intimidar e Persuadir contra personagens **não** usam Resistência Mental
+  (proposta recusada).
+- **Idiomas**: mantém um idioma adicional por Nível em Erudição.
+- **Perícias por cenário**: mantém; ajustar o exemplo, que cita Dirigir e
+  Pilotar, para a Perícia única Pilotar.
+
+### C9. Trilha de Vida — em discussão
+
+- Mantém **3 + Vigor** espaços, sem crescimento por XP. Vida extra virá no
+  futuro pelas habilidades (classes ou Capacidades de personagem).
+
 ## Ideias em aberto
 
 - **Vontade como recurso simples** (levantada em 2026-12-07): talvez a
   Vontade vire algo apenas gasto, sem distinção entre dano superficial e
   agravado. A **Vida mantém** superficial e agravado. Discutir no bloco D,
   seguindo a ordem do roteiro.
-
-- **Especialidades de Perícia** (levantada em 2026-12-07, ainda incerta): a
-  volta dos conhecimentos específicos como especialização, liberada quando a
-  Perícia chega ao nível máximo. Funcionaria como as especialidades do
-  Vampiro: a Máscara, com **+1 dado** quando a especialidade se aplica.
-  Discutir no bloco B (Perícias) e no G (Progressão).
