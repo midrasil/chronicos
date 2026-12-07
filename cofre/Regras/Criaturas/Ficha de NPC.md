@@ -19,7 +19,7 @@ A **ficha de NPC** é a ficha de personagem simplificada. Ela vale para NPCs hum
 | **[Carga máxima](../Equipamentos/Equipamentos.md#carga-m%C3%A1xima)** | 5 + Força, como nos personagens |
 | **Capacidades** | Capacidades soltas, com os valores entre parênteses |
 
-A ficha não inclui Ambição, Desejo, Convicções, Pilares ou XP. O Narrador escolhe as [Capacidades de NPC](../Capacidades/Capacidades%20de%20NPC.md) conforme o orçamento do patamar.
+A ficha não inclui Ambição, Desejo ou XP. O Narrador escolhe as [Capacidades de NPC](../Capacidades/Capacidades%20de%20NPC.md) conforme o orçamento do patamar.
 
 O NPC tem Carga máxima como os personagens, **5 + Força**. O Narrador escolhe um equipamento coerente com ele, e carregar além da Carga máxima o deixa em [Sobrecarga](../Equipamentos/Equipamentos.md#sobrecarga).
 
@@ -36,7 +36,7 @@ O Tamanho não muda a Vida.
 
 Todo NPC tem uma trilha de [Vontade](../Personagens/Vontade.md) de **3 + Determinação** espaços, como os personagens, com todas as regras da Vontade, inclusive as Capacidades que custam Vontade.
 
-O NPC recupera o dano superficial de Vontade no [Descanso Prolongado](../Personagens/Descanso%20Prolongado.md). O dano agravado é recuperado quando o Narrador decidir, porque o NPC não tem Ambição nem Convicções.
+O NPC recupera o dano superficial de Vontade no [Descanso Prolongado](../Personagens/Descanso%20Prolongado.md). O dano agravado é recuperado quando o Narrador decidir, porque o NPC não tem Ambição.
 
 Quando toda a trilha está preenchida por dano agravado, a consequência é definida pelo Narrador, como na regra de [Vontade Preenchida](../Personagens/Vontade.md#vontade-preenchida). Para NPCs, a mais comum é fugir ou se render.
 

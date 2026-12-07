@@ -42,8 +42,6 @@ Se uma regra substituiu o Atributo de uma fórmula, o valor passa a acompanhar o
 | Dominar uma **arma** a mais | 3 XP (ver [Domínio de arma](../Equipamentos/Armas.md#dom%C3%ADnio-de-arma)) |
 | Outros aprimoramentos | determinado pelo cenário ou módulo |
 
-Enquanto o personagem tiver Convicções rompidas, toda compra custa **+2 XP para cada Convicção rompida** (ver [Convicção Rompida](Convic%C3%A7%C3%B5es%20e%20Pilares.md#convic%C3%A7%C3%A3o-rompida)).
-
 ### Exemplos
 
 - Aumentar um Atributo de 2 para 3 custa **15 XP**.

@@ -1,11 +1,11 @@
-<!-- source: ed2d6777ec58 -->
+<!-- source: d518c0ef3873 -->
 # Chronicos
 
 **Chronicos** is a generic tabletop RPG system, designed to serve different settings, genres and play styles. Characters are built freely, without classes or levels, and conflicts can be resolved narratively or tactically, on a map.
 
 The rules are organized into a **core**, shared by every table, on top of which **modules** can be built to add rules for specific needs, such as magic or vehicles. Each setting chooses the modules it uses and can adjust parts of the core, such as Creature Types and available equipment, without having to rewrite it.
 
-At the heart of Chronicos is the resolution of the **Storyteller** family: d10 Dice Pools, superficial and aggravated damage, Willpower, Ambition, Desire and Convictions. On top of it, play is organized in the format of **Pathfinder 2e** and **Dungeons & Dragons**: Turns with an Action and Movement, combat on a square grid, Conditions and weapon properties.
+At the heart of Chronicos is the resolution of the **Storyteller** family: d10 Dice Pools, superficial and aggravated damage, Willpower, Ambition and Desire. On top of it, play is organized in the format of **Pathfinder 2e** and **Dungeons & Dragons**: Turns with an Action and Movement, combat on a square grid, Conditions and weapon properties.
 
 The system is tightly integrated with **Foundry Virtual Tabletop**, which works as its main digital implementation. The goal, however, is not to limit Chronicos to the virtual table: its rules are designed so they can be used both at in-person tables and on other platforms.
 

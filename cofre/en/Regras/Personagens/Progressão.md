@@ -1,4 +1,4 @@
-<!-- source: 925d5d8abfe4 -->
+<!-- source: ab6325d65e86 -->
 # Advancement
 
 In **Chronicos**, characters have no global levels. They grow gradually through improvements purchased with **Experience Points** (**XP**).
@@ -44,8 +44,6 @@ If a rule replaced the Attribute of a formula, the value follows the replacement
 | Raise a **Skill** | new level × 3 XP |
 | Master one more **weapon** | 3 XP (see [Mastering a Weapon](../Equipamentos/Armas.md#mastering-a-weapon)) |
 | Other improvements | set by the setting or module |
-
-While the character has broken Convictions, every purchase costs **+2 XP for each broken Conviction** (see [Broken Conviction](Convic%C3%A7%C3%B5es%20e%20Pilares.md#broken-conviction)).
 
 ### Examples
 

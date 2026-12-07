@@ -1,4 +1,4 @@
-<!-- source: fd7b652f47d8 -->
+<!-- source: d7b96f262307 -->
 # Characters
 
 This section gathers the elements that define a character's capabilities, resources, motivations and particularities.
@@ -26,7 +26,6 @@ This section gathers the elements that define a character's capabilities, resour
 ## Identity and customization
 
 - [Ambition and Desire](Ambi%C3%A7%C3%A3o%20e%20Desejo.md) — long-term and short-term goals.
-- [Convictions and Pillars](Convic%C3%A7%C3%B5es%20e%20Pilares.md) — principles the character upholds and what sustains them.
 
 ## Advancement
 

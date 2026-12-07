@@ -1,4 +1,4 @@
-<!-- source: 96451bdd483b -->
+<!-- source: e8762c742fa6 -->
 # NPC Sheet
 
 The **NPC sheet** is the simplified character sheet. It is used for human NPCs, such as a guard or a rival, and for creatures.
@@ -22,7 +22,7 @@ The **NPC sheet** is the simplified character sheet. It is used for human NPCs, 
 | **[Maximum Load](../Equipamentos/Equipamentos.md#maximum-load)** | 5 + Strength, as for characters |
 | **Capabilities** | standalone Capabilities, with their values in parentheses |
 
-The sheet does not include Ambition, Desire, Convictions, Pillars or XP. The Narrator chooses [NPC Capabilities](../Capacidades/Capacidades%20de%20NPC.md) within the tier's budget.
+The sheet does not include Ambition, Desire or XP. The Narrator chooses [NPC Capabilities](../Capacidades/Capacidades%20de%20NPC.md) within the tier's budget.
 
 The NPC has a Maximum Load like characters, **5 + Strength**. The Narrator chooses equipment that fits it, and carrying more than the Maximum Load leaves it [Overloaded](../Equipamentos/Equipamentos.md#overload).
 
@@ -39,7 +39,7 @@ Size does not change Health.
 
 Every NPC has a [Willpower](../Personagens/Vontade.md) track of **3 + Determination** spaces, as characters do, with all the Willpower rules, including the Capabilities that cost Willpower.
 
-An NPC recovers superficial Willpower damage on a [Long Rest](../Personagens/Descanso%20Prolongado.md). Aggravated damage is recovered when the Narrator decides, because the NPC has no Ambition or Convictions.
+An NPC recovers superficial Willpower damage on a [Long Rest](../Personagens/Descanso%20Prolongado.md). Aggravated damage is recovered when the Narrator decides, because the NPC has no Ambition.
 
 When the whole track is filled with aggravated damage, the Narrator sets the consequence, as in the [Full Willpower](../Personagens/Vontade.md#full-willpower) rule. For NPCs, the most common one is to flee or surrender.
 

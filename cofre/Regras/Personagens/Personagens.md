@@ -23,7 +23,6 @@ Esta seção reúne os elementos que definem as capacidades, recursos, motivaç�
 ## Identidade e personalização
 
 - [Ambição e Desejo](Ambi%C3%A7%C3%A3o%20e%20Desejo.md) — objetivos de longo e curto prazo.
-- [Convicções e Pilares](Convic%C3%A7%C3%B5es%20e%20Pilares.md) — princípios que o personagem defende e o que os sustenta.
 
 ## Progressão
 
