@@ -1,4 +1,4 @@
-<!-- source: 2db551e91eaa -->
+<!-- source: f91a323f5e0f -->
 # Character Creation
 
 **Character Creation** is the process of building a new character in Chronicos. The result is a sheet ready to play, with identity, Attributes, Skills and starting equipment.
@@ -7,7 +7,7 @@ The steps are done in order, but you can go back and adjust earlier choices whil
 
 ## Subsections
 
-- [Identity](1%20-%20Identidade.md) — Concept, Ambition, Desire, Convictions and Pillars.
+- [Identity](1%20-%20Identidade.md) — Concept, Ambition and Desire.
 - [Attributes and Skills](2%20-%20Atributos%20e%20Per%C3%ADcias.md) — Attributes (fixed values) and Skills (profiles).
 - [Derived Traits](3%20-%20Caracter%C3%ADsticas%20Derivadas.md) — Health, Willpower, Initiative and Maximum Load.
 - [Starting Equipment](5%20-%20Equipamento%20Inicial.md) — what the character starts out carrying.

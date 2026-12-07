@@ -10,14 +10,6 @@ Escolha **1 Ambição** e **1 Desejo** (ver [Ambição e Desejo](../Regras/Perso
 
 A Ambição é um objetivo de longo prazo; o Desejo, algo imediato.
 
-## Convicções e Pilares
-
-Escolha **3 Convicções** e o **Pilar** que sustenta cada uma (ver [Convicções e Pilares](../Regras/Personagens/Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
-
-A Convicção é um princípio que o personagem se recusa a trair; o Pilar, a pessoa, lugar ou objeto que a encarna.
-
-Combine os Pilares com o Narrador, porque eles passam a fazer parte da história.
-
 ---
 
 ← [Voltar para Criação de Personagem](0%20-%20Cria%C3%A7%C3%A3o%20de%20Personagem.md)

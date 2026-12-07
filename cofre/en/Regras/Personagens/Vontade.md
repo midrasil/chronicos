@@ -1,7 +1,7 @@
-<!-- source: e76799633792 -->
+<!-- source: a956fc0c4345 -->
 # Willpower
 
-**Willpower** is a **resource**: the character spends it to push past their own limits. While [Health](Vida.md) represents the character's physical condition, the damage built up on the Willpower track represents the state of their **psyche**: the strain of that effort and the marks left by their Convictions.
+**Willpower** is a **resource**: the character spends it to push past their own limits. While [Health](Vida.md) represents the character's physical condition, the damage built up on the Willpower track represents the state of their **psyche**: the strain of that effort and the marks it leaves.
 
 ## Willpower Track
 
@@ -19,12 +19,12 @@ Willpower damage is marked as on the Health track: aggravated damage stays on th
 
 Like Health, Willpower takes **superficial** and **aggravated** damage.
 
-**By default, all Willpower damage is superficial.** It is aggravated only when the source says so, such as Conviction Fractures and [Break Limit](#break-limit).
+**By default, all Willpower damage is superficial.** It is aggravated only when the source says so, such as [Break Limit](#break-limit).
 
 Willpower damage does not count as **taking damage**: when a rule speaks of taking damage without mentioning Willpower, it refers to [Health](Vida.md).
 
 - **Superficial damage** represents stress, frustration, momentary fear and other strain the character recovers from relatively quickly.
-- **Aggravated damage** represents trauma and deep marks on the character's state of mind, which can stay with them for a long time. Each **Fracture** a Conviction receives deals **1 point of aggravated Willpower damage** (see [Convictions and Pillars](Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
+- **Aggravated damage** represents trauma and deep marks on the character's state of mind, which can stay with them for a long time.
 
 ## Full Willpower
 
@@ -46,8 +46,6 @@ This consequence does not necessarily mean unconsciousness or total loss of cont
 When using Willpower, the character takes **1 point of superficial Willpower damage** and chooses one of the effects below. Some NPC Capabilities also require using Willpower.
 
 With a full Willpower track, any use of Willpower is paid by [Breaking Limit](#break-limit).
-
-Once per session, in total, a **Conviction** lets them Reroll Dice or Ignore Physical Penalties without taking the superficial damage, even with a full track. This benefit does not pay the Willpower costs of Capabilities (see [Convictions and Pillars](Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
 
 ### Reroll Dice
 
@@ -76,7 +74,7 @@ With the track entirely filled with aggravated damage, it is not possible to Bre
 Willpower damage does not disappear at the end of conflicts. Recovery depends on the **severity** of the damage taken.
 
 - **Superficial damage:** on completing a [Long Rest](Descanso%20Prolongado.md), the character recovers all superficial Willpower damage. Acting to fulfill their **Desire** also recovers superficial damage (see [Ambition and Desire](Ambi%C3%A7%C3%A3o%20e%20Desejo.md)).
-- **Aggravated damage:** does not recover with time. It becomes superficial when the character actively works toward their **Ambition**, when the character **turns to a Pillar** (1 point, once per session), when a Conviction **Fracture** is repaired (1 point) or when a broken Conviction is **restored** (up to 2 points) (see [Convictions and Pillars](Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
+- **Aggravated damage:** does not recover with time. It becomes superficial when the character actively works toward their **Ambition** (see [Ambition and Desire](Ambi%C3%A7%C3%A3o%20e%20Desejo.md)).
 
 ---
 

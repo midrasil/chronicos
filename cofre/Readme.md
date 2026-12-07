@@ -4,7 +4,7 @@
 
 As regras se organizam em um **núcleo**, comum a qualquer mesa, sobre o qual podem ser construídos **módulos** que acrescentam regras para necessidades específicas, como magia ou veículos. Cada cenário escolhe os módulos que usa e pode ajustar partes do núcleo, como os Tipos de Criatura e os equipamentos disponíveis, sem precisar reescrevê-lo.
 
-No centro do Chronicos está a resolução da família **Storyteller**: Reservas de d10, dano superficial e agravado, Vontade, Ambição, Desejo e Convicções. Sobre ela, o jogo se organiza no formato de **Pathfinder 2e** e **Dungeons & Dragons**: Turnos com Ação e Movimentação, combate em quadrados, Condições e propriedades de armas.
+No centro do Chronicos está a resolução da família **Storyteller**: Reservas de d10, dano superficial e agravado, Vontade, Ambição e Desejo. Sobre ela, o jogo se organiza no formato de **Pathfinder 2e** e **Dungeons & Dragons**: Turnos com Ação e Movimentação, combate em quadrados, Condições e propriedades de armas.
 
 O sistema possui forte integração com o **Foundry Virtual Tabletop**, que funciona como sua principal implementação digital. A proposta, entretanto, não é limitar o Chronicos ao ambiente virtual: suas regras são desenvolvidas para que possam ser utilizadas tanto em mesas presenciais quanto em outras plataformas.
 

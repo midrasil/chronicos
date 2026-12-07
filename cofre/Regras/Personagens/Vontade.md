@@ -1,4 +1,4 @@
-A **Vontade** é um **recurso**: o personagem a gasta para ultrapassar seus próprios limites. Enquanto a [Vida](Vida.md) representa a condição física do personagem, o dano acumulado na trilha de Vontade representa o estado da sua **psique**: o desgaste desse esforço e as marcas deixadas por suas Convicções.
+A **Vontade** é um **recurso**: o personagem a gasta para ultrapassar seus próprios limites. Enquanto a [Vida](Vida.md) representa a condição física do personagem, o dano acumulado na trilha de Vontade representa o estado da sua **psique**: o desgaste desse esforço e as marcas que ele deixa.
 
 ## Trilha de Vontade
 
@@ -16,12 +16,12 @@ O dano de Vontade é marcado como na trilha de Vida: o dano agravado fica à esq
 
 Assim como a Vida, a Vontade sofre dano **superficial** e **agravado**.
 
-**Por padrão, todo dano de Vontade é superficial.** Ele é agravado somente quando a fonte indicar, como as Fraturas de Convicção e o [Romper Limite](#romper-limite).
+**Por padrão, todo dano de Vontade é superficial.** Ele é agravado somente quando a fonte indicar, como o [Romper Limite](#romper-limite).
 
 O dano de Vontade não conta como **sofrer dano**: quando uma regra fala em sofrer dano sem citar a Vontade, ela se refere à [Vida](Vida.md).
 
 - **Dano superficial** representa estresse, frustração, medo momentâneo e outros desgastes dos quais o personagem se recupera com relativa rapidez.
-- **Dano agravado** representa traumas e marcas profundas no estado mental do personagem, que podem permanecer com ele por muito tempo. Cada **Fratura** recebida por uma Convicção causa **1 ponto de dano agravado de Vontade** (ver [Convicções e Pilares](Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
+- **Dano agravado** representa traumas e marcas profundas no estado mental do personagem, que podem permanecer com ele por muito tempo.
 
 ## Vontade Preenchida
 
@@ -43,8 +43,6 @@ Essa consequência não representa necessariamente inconsciência ou perda total
 Ao utilizar Vontade, o personagem sofre **1 ponto de dano superficial de Vontade** e escolhe um dos efeitos abaixo. Algumas Capacidades de NPC também exigem o uso de Vontade.
 
 Com a trilha de Vontade cheia, qualquer uso de Vontade é pago ao [Romper Limite](#romper-limite).
-
-Uma vez por sessão, no total, uma **Convicção** permite Rerrolar Dados ou Ignorar Penalidades Físicas sem sofrer o dano superficial, mesmo com a trilha cheia. Esse benefício não paga custos de Vontade de Capacidades (ver [Convicções e Pilares](Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
 
 ### Rerrolar Dados
 
@@ -73,7 +71,7 @@ Com a trilha inteiramente preenchida por dano agravado, não é possível Romper
 O dano de Vontade não desaparece ao final dos conflitos. A recuperação depende da **gravidade** do dano sofrido.
 
 - **Dano superficial:** ao completar um [Descanso Prolongado](Descanso%20Prolongado.md), o personagem recupera todo o dano superficial de Vontade. Agir para cumprir seu **Desejo** também recupera dano superficial (ver [Ambição e Desejo](Ambi%C3%A7%C3%A3o%20e%20Desejo.md)).
-- **Dano agravado:** não se recupera com o tempo. Ele se torna superficial quando o personagem trabalha ativamente em direção à sua **Ambição**, quando o personagem **recorre a um Pilar** (1 ponto, uma vez por sessão), quando uma **Fratura** de Convicção é reparada (1 ponto) ou quando uma Convicção rompida é **restaurada** (até 2 pontos) (ver [Convicções e Pilares](Convic%C3%A7%C3%B5es%20e%20Pilares.md)).
+- **Dano agravado:** não se recupera com o tempo. Ele se torna superficial quando o personagem trabalha ativamente em direção à sua **Ambição** (ver [Ambição e Desejo](Ambi%C3%A7%C3%A3o%20e%20Desejo.md)).
 
 ---
 
