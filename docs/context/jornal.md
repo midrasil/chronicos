@@ -1,5 +1,14 @@
 # Jornal do Chronicos
 
+## 2026-12-06 — Remover Convicções e Pilares (Claude)
+
+- Executor: Claude
+- O Vitor retirou Convicções, Pilares e Fraturas; o sistema vai para um lado mais dinâmico, puxando para D&D em alguns quesitos. Com isso, a Vontade perde as Fraturas como fonte de dano agravado, a recuperação por Pilar, Fratura e restauração e o benefício gratuito; a Progressão perde a sobretaxa de XP. As notas em `cofre/Design/` seguem como histórico.
+- Arquivos: página `cofre/Regras/Personagens/Convicções e Pilares.md` removida; Identidade, Criação de Personagem, Personagens, Progressão, Vontade, Ficha de NPC e Readme ajustados, com as traduções em `cofre/en/`.
+- Foundry: aba da HUD, campo `system.convictions`, sobretaxa na Progressão e chaves de idioma removidos em [midrasil/chronicos-foundryvtt#4](https://github.com/midrasil/chronicos-foundryvtt/pull/4).
+- Validação: wiki regerada (96 páginas por idioma, traduções em dia), `npm run validate` do Foundry com 380 testes passando e `git diff --check` limpo.
+- PR: [#108](https://github.com/midrasil/chronicos/pull/108).
+
 ## 2026-12-06 — Remover Conhecimento Específico (Claude)
 
 - Executor: Claude
