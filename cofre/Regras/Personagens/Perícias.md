@@ -60,14 +60,6 @@ Quando um personagem tenta enganar outro com **Mentir**, o alvo resiste com **As
 
 Todo personagem conhece o idioma comum de sua região. Cada Nível em **Erudição** concede **um idioma adicional**, escolhido pelo jogador e registrado na ficha.
 
-## Conhecimento Específico
-
-**Conhecimento Geral** cobre o saber mediano do personagem sobre qualquer assunto. Para um domínio aprofundado de um tema, o personagem adquire um **Conhecimento Específico**: uma Perícia de assunto livre, como Venenos, Heráldica ou Folclore do Norte, sempre ligada a **Astúcia**.
-
-Cada Conhecimento Específico é uma Perícia separada, com Nível próprio, e segue as mesmas regras de distribuição e de custo das demais Perícias.
-
-Em testes sobre o seu assunto, o personagem pode utilizar o Conhecimento Específico no lugar de Conhecimento Geral, Erudição ou Ocultismo. O Narrador também pode determinar que certas informações, como detalhes raros e segredos de ofício, só estejam ao alcance de quem possui o Conhecimento Específico correspondente.
-
 ## Perícias por Cenário
 
 Esta lista representa o **núcleo padrão** do Chronicos, mas cada cenário é livre para **adicionar, remover ou substituir** Perícias conforme o mundo e a proposta da campanha.

@@ -1,4 +1,4 @@
-<!-- source: 5299367b690b -->
+<!-- source: 12ef41e7ea3d -->
 # Skills
 
 **Skills** represent trained abilities and areas of knowledge a character has developed through practice, study or experience. They do not describe innate talent, but what the character has learned to do.
@@ -62,14 +62,6 @@ When a character tries to deceive another with **Deception**, the target resists
 ## Languages
 
 Every character knows the common language of their region. Each Level in **Scholarship** grants **one additional language**, chosen by the player and recorded on the character sheet.
-
-## Specific Knowledge
-
-**General Knowledge** covers the character's average knowledge of any subject. For in-depth mastery of a topic, the character acquires a **Specific Knowledge**: a Skill with a free subject, such as Poisons, Heraldry or Northern Folklore, always linked to **Cunning**.
-
-Each Specific Knowledge is a separate Skill, with its own Level, and follows the same distribution and cost rules as the other Skills.
-
-On tests about its subject, the character can use the Specific Knowledge instead of General Knowledge, Scholarship or Occultism. The Narrator can also decide that certain information, such as rare details and trade secrets, is only within reach of someone with the matching Specific Knowledge.
 
 ## Skills by Setting
 

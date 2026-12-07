@@ -18,7 +18,7 @@ O núcleo possui **24 Perícias**. Comece com todas em **0** e escolha **um** do
 - **Equilibrado** — duas em 3, quatro em 2 e seis em 1.
 - **Especialista** — uma em 4, duas em 3, duas em 2 e duas em 1.
 
-As Perícias que não receberem pontos permanecem em **0**. Os pontos também podem ir para um [Conhecimento Específico](../Regras/Personagens/Per%C3%ADcias.md#conhecimento-espec%C3%ADfico), e cada Nível em Erudição dá um [idioma](../Regras/Personagens/Per%C3%ADcias.md#idiomas) adicional.
+As Perícias que não receberem pontos permanecem em **0**. Cada Nível em Erudição dá um [idioma](../Regras/Personagens/Per%C3%ADcias.md#idiomas) adicional.
 
 ## Teto na criação
 

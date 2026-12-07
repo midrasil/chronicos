@@ -43,3 +43,7 @@ All rules on this page belong to the core. Modules, when they exist, live in the
 ## Character creation
 
 To build a character, follow the steps in [Character Creation](Cria%C3%A7%C3%A3o%20de%20Personagem/0%20-%20Cria%C3%A7%C3%A3o%20de%20Personagem.md).
+
+## License
+
+Copyright © 2026 Vitor José Gervasio de Lima. All rights reserved. See [LICENSE.md](../LICENSE.md).
