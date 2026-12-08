@@ -583,42 +583,57 @@ fim as lacunas (sentidos, controle, atributo específico).
   Vida; todo dano a preenche primeiro; não acumula (fica o maior valor); some
   no fim da Cena; não conta para Ferido nem para a trilha cheia. Na interface,
   a trilha ganha outra cor (decisão de front-end, para depois).
-- **Nível 1, habilidade 1 — Aguentar Firme** (fechada em 2026-12-08). Texto:
+- **Nível 1 — Aguentar Firme** (fechada em 2026-12-08). Texto:
   > **Aguentar Firme** — *Marcial 1 · empréstimo de 1 Vontade · uma vez por
   > Cena · não gasta a Ação*. Durante o seu Turno, você pode emprestar 1 ponto
   > de Vontade para ganhar **Adrenalina** igual ao seu Vigor. O ponto fica
   > travado enquanto a Adrenalina durar e volta a ficar disponível quando ela
   > terminar. Durante o seu Turno, você pode encerrar a Adrenalina a qualquer
   > momento para recuperar o ponto de Vontade.
-- **Nível 1, habilidade 2 — Investida Súbita** (fechada em 2026-12-08):
+- **Nível 1 — Investida Súbita** (fechada em 2026-12-08):
   > **Investida Súbita** — *Marcial 1 · uma vez por Cena; depois, 1 Vontade
   > por uso*. Quando você usa a Ação para Correr e termina o deslocamento
   > adjacente a um inimigo, você pode fazer um Ataque corpo a corpo contra
   > ele, com arma ou desarmado. Depois do primeiro uso na Cena, você pode
   > gastar 1 ponto de Vontade para usá-la de novo.
-- **Nível 1, habilidade 3 — Comando de Batalha** (fechada em 2026-12-08):
-  > **Comando de Batalha** — *Marcial 1 · custa a Ação*. Escolha um aliado que
-  > possa ver ou ouvir você. Ele faz imediatamente um Ataque, fora do Turno
-  > dele. Para cada ponto de Vontade que você gastar, o aliado soma +1 dado à
-  > Reserva desse Ataque, até um máximo igual ao seu nível no Domínio
-  > Marcial.
-- **Nível 1, habilidade 4 — Golpe Derrubador** (fechada em 2026-12-08):
-  > **Golpe Derrubador** — *Marcial 1 · uma vez por Cena; depois, 1 Vontade
-  > por uso*. Quando você vence um Ataque corpo a corpo, pode forçar o alvo a
-  > fazer um teste de Resistência Física (Agilidade), com Dificuldade igual
-  > aos Sucessos do seu Ataque. Se falhar, ele fica Caído. Respeita os
-  > requisitos da Manobra Derrubar, como o limite de Tamanho.
-- **Nível 1, habilidade 5 — Golpe Desarmante** (fechada em 2026-12-08):
-  > **Golpe Desarmante** — *Marcial 1 · uma vez por Cena; depois, 1 Vontade
-  > por uso*. Quando você vence um Ataque corpo a corpo, pode forçar o alvo a
-  > fazer um teste de Resistência Física (Força), com Dificuldade igual aos
-  > Sucessos do seu Ataque. Se falhar, ele larga um item que empunha.
-  > Respeita os requisitos da Manobra Desarmar.
+
+- **Nível 1 — Golpe Derrubador** (fechada em 2026-12-08):
+  > **Golpe Derrubador** — *Marcial 1 · Golpe · sem limite de usos*. Com a Ação, você faz um Ataque corpo a corpo. Se
+  > vencer, o alvo faz um teste de Resistência Física (Agilidade), com
+  > Dificuldade igual aos Sucessos do seu Ataque. Se falhar, fica Caído.
+  > Respeita os requisitos da Manobra Derrubar, como o limite de Tamanho.
+- **Nível 1 — Golpe Desarmante** (fechada em 2026-12-08):
+  > **Golpe Desarmante** — *Marcial 1 · Golpe · sem limite de usos*. Com a Ação, você faz um Ataque corpo a corpo. Se
+  > vencer, o alvo faz um teste de Resistência Física (Força), com
+  > Dificuldade igual aos Sucessos do seu Ataque. Se falhar, larga um item
+  > que empunha. Respeita os requisitos da Manobra Desarmar.
+- **Nível 1 — Golpe Agarrador** (fechada em 2026-12-08):
+  > **Golpe Agarrador** — *Marcial 1 · Golpe · sem limite de usos*. Com a Ação, tendo uma mão livre, você faz um Ataque
+  > corpo a corpo. Se vencer, o alvo faz um teste de Resistência Física
+  > (Força), com Dificuldade igual aos Sucessos do seu Ataque. Se falhar,
+  > fica Agarrado por você. Respeita os requisitos da Manobra Agarrar.
+
+## Ideias em aberto
+
+- **Golpes** (regra das habilidades de ataque, como no Pathfinder): são
+  Ataques especiais **declarados com a Ação**, e não efeitos que surgem depois
+  de vencer. Cada Ataque é **um único Golpe**, então nunca se combinam dois
+  Golpes no mesmo Ataque. Golpes só valem em Ataques que o personagem inicia.
+  **Golpes não têm limite de usos nem custo de Vontade**: o custo é a Ação, a
+  necessidade de vencer o Ataque e o teste de resistência do alvo.
 - **Padrão de resistência contra habilidades ligadas a um Ataque**: a
   Dificuldade é igual aos **Sucessos do Ataque** vencido (quanto melhor o
   golpe, mais difícil resistir).
-- **Nível 1 do Marcial — fechado em 2026-12-08**: Aguentar Firme, Investida
-  Súbita, Comando de Batalha, Golpe Derrubador e Golpe Desarmante.
+- **Critério de nível do Marcial** (2026-12-08): **1** técnicas básicas com
+  um efeito simples (Golpes de Manobra, investida, fôlego); **2** técnicas de
+  grupo e tática (afetam aliados ou o campo); **3** técnicas reativas (mudam
+  as respostas ao Ataque); **4** vários alvos ou efeitos combinados; **5**
+  técnicas de assinatura, poucas e decisivas. Opções do mesmo nível têm força
+  parecida.
+- **Nível 1 do Marcial — fechado em 2026-12-08** (revisado pelo critério):
+  Aguentar Firme, Investida Súbita, Golpe Derrubador, Golpe Desarmante e
+  Golpe Agarrador. O Comando de Batalha subiu para o nível 2. O Golpe
+  Empurrão fica de fora por ora (a Maestria Empurrar cobre algo parecido).
 - **Manobras do Mestre de Batalha espalhadas pelos níveis** (plano): nível
   2 com Golpe Empurrão, Golpe Agarrador, Golpe Distrativo e Ataque
   Provocador; nível 3 ou mais com Contra-ataque, Finta, Passos Evasivos,
@@ -628,8 +643,12 @@ fim as lacunas (sentidos, controle, atributo específico).
   valor); não conta para a trilha cheia nem para Ferido.
 - **Estilo de texto das habilidades**: cabeçalho curto em linha e só a
   mecânica, como no D&D; sem tabela e sem ambientação.
-
-## Ideias em aberto
+- **Nível 2 — Comando de Batalha** (fechada em 2026-12-08):
+  > **Comando de Batalha** — *Marcial 2 · custa a Ação*. Escolha um aliado que
+  > possa ver ou ouvir você. Ele faz imediatamente um Ataque, fora do Turno
+  > dele. Para cada ponto de Vontade que você gastar, o aliado soma +1 dado à
+  > Reserva desse Ataque, até um máximo igual ao seu nível no Domínio
+  > Marcial.
 
 - **Rebote das Drogas** (adiado em 2026-12-08): o rebote das Drogas da mente
   causa dano de Vontade, o que não existe mais desde o D13, e o das Drogas do
