@@ -613,8 +613,6 @@ fim as lacunas (sentidos, controle, atributo específico).
   > (Força), com Dificuldade igual aos Sucessos do seu Ataque. Se falhar,
   > fica Agarrado por você. Respeita os requisitos da Manobra Agarrar.
 
-## Ideias em aberto
-
 - **Golpes** (regra das habilidades de ataque, como no Pathfinder): são
   Ataques especiais **declarados com a Ação**, e não efeitos que surgem depois
   de vencer. Cada Ataque é **um único Golpe**, então nunca se combinam dois
@@ -634,10 +632,10 @@ fim as lacunas (sentidos, controle, atributo específico).
   Aguentar Firme, Investida Súbita, Golpe Derrubador, Golpe Desarmante e
   Golpe Agarrador. O Comando de Batalha subiu para o nível 2. O Golpe
   Empurrão fica de fora por ora (a Maestria Empurrar cobre algo parecido).
-- **Manobras do Mestre de Batalha espalhadas pelos níveis** (plano): nível
-  2 com Golpe Empurrão, Golpe Agarrador, Golpe Distrativo e Ataque
-  Provocador; nível 3 ou mais com Contra-ataque, Finta, Passos Evasivos,
-  Varredor, Troca de Posição e Avaliação Tática.
+- **Manobras do Mestre de Batalha pelos níveis** (plano, revisto pelo
+  critério): nível 2 com Golpe Distrativo e Ataque Provocador; nível 3 com
+  Contra-ataque, Passos Evasivos e Finta; nível 4 com Varredor e Troca de
+  Posição; Avaliação Tática a encaixar.
 - **Adrenalina vira condição com valor** (ex.: "Adrenalina 3"): o dano reduz
   primeiro o valor; termina em 0 ou no fim da Cena; não acumula (fica o maior
   valor); não conta para a trilha cheia nem para Ferido.
@@ -649,6 +647,8 @@ fim as lacunas (sentidos, controle, atributo específico).
   > dele. Para cada ponto de Vontade que você gastar, o aliado soma +1 dado à
   > Reserva desse Ataque, até um máximo igual ao seu nível no Domínio
   > Marcial.
+
+## Ideias em aberto
 
 - **Rebote das Drogas** (adiado em 2026-12-08): o rebote das Drogas da mente
   causa dano de Vontade, o que não existe mais desde o D13, e o das Drogas do
