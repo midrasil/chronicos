@@ -34,8 +34,8 @@ depois que todos os blocos forem discutidos.
 | B. Perícias | B5 Lista e sobreposições · B6 Escala · B7 Perfis de criação · B8 Regras especiais | fechado em 2026-12-07 |
 | C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | fechado em 2026-12-07 |
 | D. Vontade | D13 Trilha e usos · D14 Trilha cheia e Romper Limite · D15 Recuperação | fechado em 2026-12-07 |
-| Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos · reavaliar as Propriedades de arma (ex.: Guarda) | em discussão |
-| Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | — |
+| Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos · reavaliar as Propriedades de arma (ex.: Guarda) | fechado em 2026-12-08 |
+| Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | em discussão |
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | — |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | — |
@@ -261,7 +261,7 @@ Decisões do Vitor (2026-12-07), que valem para todo o bloco D e para o E:
   Vitor: Ambição "encontrar o homem que matou meu irmão"; Desejo "encontrar o
   ferreiro que forjou a faca que o matou, para rastrear o assassino".
 
-### Maestrias — em discussão
+### Maestrias — fechado em 2026-12-08
 
 Pesquisa de apoio: `docs/reavaliacao/pesquisa-maestrias.md`. Processo:
 primeiro definir nome e efeito de cada Maestria, candidato por candidato, sem
@@ -363,9 +363,23 @@ marcial para cada uma, revisada pelo Vitor.
 
 Cada Maestria aparece em 2 armas, exceto Perfurar, Letal e Raspão (3).
 
+#### Propriedades de arma — fechado em 2026-12-08
+
+- Mantêm-se: Pesado, Flexível, Duas mãos, Acoplada, Arremesso, Versátil,
+  Munição, Manobra (X), Investida e **Não letal** (o −2 dados para causar
+  agravado é justificado).
+- **Leve** continua sem efeito próprio, como preparação para a luta com duas
+  armas, que virá com feats ou classes. Até lá, vale a base atual: o
+  personagem empunha uma arma em cada mão e escolhe qual usar a cada Ataque.
+- **Guarda é removida** (sai da Espada Curta, da Cimitarra e do Montante).
+- **Recarga**: o texto deve dizer explicitamente que, depois de disparar, a
+  arma **não pode ser usada para Aceitar o Confronto** até a próxima Rodada.
+  É a compensação da Besta ser a arma à distância de maior dano.
+
 ## Ideias em aberto
 
-- **Luta com duas armas** (levantada em 2026-12-07): hoje o personagem só
-  escolhe com qual arma ataca a cada Ataque. O Vitor tem ideias para um
-  funcionamento próprio; ver também a sinergia com o Embalo.
+- **Luta com duas armas** (levantada em 2026-12-07): por ora fica a base
+  atual (uma arma em cada mão, escolhendo qual usar a cada Ataque). Uma linha
+  de feats, uma classe ou um arquétipo focado em duas armas virá depois e vai
+  usar a propriedade **Leve**. Ver também a sinergia com o Embalo.
 
