@@ -38,7 +38,8 @@ depois que todos os blocos forem discutidos.
 | Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | fechado em 2026-12-08 |
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
-| G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | — |
+| G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
+| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart e Disciplinas do V5) | a abrir |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -501,6 +502,39 @@ fim as lacunas (sentidos, controle, atributo específico).
   quando dois inimigos que o ameaçam corpo a corpo estão em **lados opostos**
   dele; enquanto isso, fica **Desprevenido** contra os ataques corpo a corpo
   deles.
+
+### G21. Progressão — fechado em 2026-12-08
+
+- Mantém-se a sugestão de **XP por sessão** (2, ou 1 a 3).
+- Mantêm-se os custos: **Atributo = novo nível × 5 XP**; **Perícia = novo
+  nível × 3 XP**.
+- Sai a linha **Domínio de arma: 3 XP** (o Domínio vem nos níveis 4 e 5).
+- O ritmo de XP será revisto quando as **habilidades** entrarem.
+- Direção para as habilidades: o Vitor quer se basear no sistema de
+  **classes, domínios e cartas do Daggerheart** (pesquisa em
+  `docs/reavaliacao/pesquisa-daggerheart.md`). Patamares de XP ficaram como
+  ideia possível.
+- **Habilidades por domínios** (em discussão, 2026-12-08): sem limite de mão e
+  sem custo de troca. Domínios no estilo das Disciplinas do V5, com nível de
+  **1 a 5** e uma habilidade escolhida por nível. Talvez **sem classes**: o
+  personagem começa com **1 ou 2 domínios** e paga um custo extra em XP para
+  **entrar** num domínio novo; depois, cada nível custa **novo nível × 5 XP**
+  (como as Disciplinas do V5), igual aos domínios que já tinha.
+  - **Nome:** fica **Domínio** (palavra comum; **Vertente** como reserva).
+  - **Criação:** conjunto fixo, como no Vampiro: **um Domínio no nível 2 e
+    outro no nível 1** (três habilidades). Substitui os perfis Focado e
+    Versátil.
+  - **Entrar num Domínio novo** depois da criação: **15 XP** pelo nível 1;
+    depois, custo normal.
+  - **Sem amálgamas** (habilidades que exigem dois Domínios), pelo menos por
+    enquanto.
+  - **Especialidades e Maestrias continuam separadas** dos Domínios.
+  - **O jogo precisa funcionar sem os Domínios.** Eles são uma camada a mais:
+    uma sessão deve rodar bem só com Atributos, Perícias, Maestrias e
+    especialidades.
+  - **Conteúdo:** os Domínios do núcleo serão desenhados um a um, habilidade
+    por habilidade, usando como base os domínios do Daggerheart e os poderes
+    das Disciplinas do Vampiro V5, mesclados.
 
 ## Ideias em aberto
 
