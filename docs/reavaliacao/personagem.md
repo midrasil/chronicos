@@ -35,9 +35,9 @@ depois que todos os blocos forem discutidos.
 | C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | fechado em 2026-12-07 |
 | D. Vontade | D13 Trilha e usos · D14 Trilha cheia e Romper Limite · D15 Recuperação | fechado em 2026-12-07 |
 | Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos · reavaliar as Propriedades de arma (ex.: Guarda) | fechado em 2026-12-08 |
-| Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | em discussão |
+| Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | fechado em 2026-12-08 |
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
-| F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | — |
+| F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | F17 em discussão |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | — |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
@@ -376,7 +376,99 @@ Cada Maestria aparece em 2 armas, exceto Perfurar, Letal e Raspão (3).
   arma **não pode ser usada para Aceitar o Confronto** até a próxima Rodada.
   É a compensação da Besta ser a arma à distância de maior dano.
 
+### Condições — fechado em 2026-12-08
+
+Pesquisa de apoio: `docs/reavaliacao/pesquisa-condicoes.md`. Ordem: primeiro
+as condições que se repetem, depois as afetadas por decisões anteriores, por
+fim as lacunas (sentidos, controle, atributo específico).
+
+- **Padrão das condições acumuláveis:** em Cena Tática, perdem **1 acúmulo
+  por Turno**, salvo indicação contrário da própria condição. Fora de Cenas
+  Táticas, acúmulos raramente importam. (Noção de design; não precisa virar
+  texto de regra.)
+
+- **Abalado** (reformulada): **guarda aberta**. **−2 dados para Esquivar e
+  Defender** até o fim do próximo Turno do personagem. Equivale ao
+  Desprevenido do Pathfinder e preenche a lacuna de defesa reduzida. Aplicada
+  pela Maestria Abalar.
+- **Debilitado** fica como a condição de **−2 dados em rolagens Físicas**
+  (fontes a definir, já que a Vida cheia não a aplica mais).
+- **Nauseado** (nova): a cada Turno, o personagem usa a
+  **Ação ou a Movimentação, não as duas**.
+- **Envenenado** deixa de ter efeito fixo: vira o rótulo de quem está sob um
+  **veneno**, e **cada veneno define o próprio efeito** (ex.: "Veneno 3"
+  causa dano por Turno como o Sangrando, outro aplica Nauseado ou Debilitado).
+- **Prejudicado e Rebote das Drogas: adiados.** O Prejudicado só existe como
+  rebote das Drogas do corpo. O Rebote das Drogas (corpo e mente) será
+  repensado no futuro; a ideia de trocá-lo por Exaustão (metade do Grau) foi
+  levantada, mas não decidida.
+- **Medo** (reformulada, acumulável): **−X dados nas rolagens contra a fonte**
+  do medo, com X = acúmulos de Medo, e **não pode se aproximar** dela. Perde 1
+  acúmulo por Turno.
+- **Apavorado** (nova): o personagem **gasta o Turno fugindo** da fonte, como
+  o Fugindo do Pathfinder. O Medo tem **máximo de 5 acúmulos**; um novo
+  acúmulo além do 5º aplica **Apavorado**, que dura **até o fim do próximo Turno** do personagem. A Ação e a
+  Movimentação só podem ser usadas para se afastar da fonte.
+- **Testes para encerrar condições** (regra geral): no fim de cada Turno, o
+  personagem pode rolar a **Resistência que a fonte indicar**, contra
+  **Dificuldade 2**; se passar, a condição termina. Sem indicação, vale
+  Resistência Física para condições do corpo e Resistência Mental para as da
+  mente. A condição pode dizer que não permite teste (ex.: Incapacitado).
+  Para o Medo: **Resistência Mental (Carisma)**.
+- **Caído** (reformulada): rasteja; levantar custa metade da Movimentação;
+  ataques corpo a corpo contra ele **+2 dados**, à distância **−2 dados**. Sai
+  o −2 em todas as próprias Reservas. No lugar, **golpe sem apoio**: os ataques
+  corpo a corpo do personagem caído **não somam a Margem** ao dano, só o Dano
+  da arma.
+- **Agarrado**: mantém-se como está (Movimentação 0, arrasto, −2 dados para
+  atacar quem não o agarra, escapar com a Ação).
+- **Escada de condições acumuláveis** (padrão): **máximo de 5 acúmulos**; um
+  novo acúmulo além do 5º aplica a condição seguinte da escada e os acúmulos
+  **voltam a 0**. Toda fonte acumula e só diz **quantos acúmulos** aplica.
+- **Lento** (reformulada, acumulável): **−1 de Movimentação por acúmulo**,
+  máximo 5; o 6º acúmulo aplica **Atordoado**. É a condição aplicada pela
+  Maestria Entravar.
+- **Lúcido**: o próximo uso de Vontade **não gasta ponto de Vontade** (só
+  ajuste de texto).
+- **Obstinado é removido** (rever a Droga Fúria Negra, que o aplica).
+- **Anestesiado**: ignora as penalidades do **Debilitado** e da **Exaustão**.
+- **Mirando**: mantém-se (+2 dados por acúmulo no próximo Ataque à distância,
+  máximo igual à Astúcia). É a única Manobra própria do combate à distância e
+  exige gastar Ações parado; o limite próprio é exceção à escada de 5.
+- Mantêm-se: **Debilitado** (fontes: venenos, doenças, efeitos) e
+  **Atordoado**.
+- **Paralisado** e **Incapacitado** mantêm-se e contam como **alvo sem
+  resposta** quando atacados (o Incapacitado ligado ao Morrendo).
+- **Instável vira Confuso**: no início do Turno, rola 1 dado; sem Sucesso,
+  usa a Ação para atacar a criatura mais próxima, aliada ou inimiga.
+- **Sangrando** entra na escada: até 5 acúmulos, dano superficial igual aos
+  acúmulos no fim do Turno. Um acúmulo além do 5º aplica **Hemorragia**, que
+  dura até o fim do próximo Turno do personagem: nesse momento ele perde a
+  Hemorragia e sofre os **5 acúmulos como dano agravado**, e os acúmulos de
+  Sangrando **zeram** (decisão de jogabilidade: quem sofre a Hemorragia
+  provavelmente cai).
+- **Ofuscado** (acumulável): **−1 dado por acúmulo** nas rolagens que dependem
+  de ver (atacar, responder a um Ataque, Perceber pela visão), até 5. O 6º
+  acúmulo aplica **Cego**.
+- **Cego** (nova): até o fim do próximo Turno (ou o que a fonte indicar), só
+  pode atacar criaturas **adjacentes**, com **−5 dados**; falha em Perceber pela
+  visão; ataques contra ele recebem **+2 dados**.
+- **Como escrever as escadas:** a evolução fica na descrição da condição
+  **base** (Sangrando, Medo, Lento, Ofuscado), que explica o que acontece no 6º
+  acúmulo e o que ocorre com os acúmulos depois. A condição do topo
+  (Hemorragia, Apavorado, Atordoado, Cego) descreve só o próprio efeito e pode
+  ser aplicada diretamente por uma fonte.
+- **Enfraquecido (Atributo)** (nova, acumulável): **−1 dado por acúmulo** nas
+  rolagens que usem o Atributo indicado (ex.: Enfraquecido (Força)), até 5.
+  Não tem condição seguinte no 6º acúmulo.
+- Ficam **fora do núcleo**: Enfeitiçado, Surdo e Fascinado (cenários e
+  Capacidades podem criá-las).
+
 ## Ideias em aberto
+
+- **Rebote das Drogas** (adiado em 2026-12-08): o rebote das Drogas da mente
+  causa dano de Vontade, o que não existe mais desde o D13, e o das Drogas do
+  corpo usa o Prejudicado. Repensar os dois juntos; uma ideia é usar Exaustão.
 
 - **Luta com duas armas** (levantada em 2026-12-07): por ora fica a base
   atual (uma arma em cada mão, escolhendo qual usar a cada Ataque). Uma linha

@@ -35,33 +35,48 @@ negativas e positivas.
 | Petrificado (Petrified) | vira pedra; incapacitado; resistência a todo dano | estado extremo |
 | Surdo (Deafened) | não ouve; falha em testes de audição | sentido |
 
-## Pathfinder 2e (condições mais relevantes)
+## Pathfinder 2e (lista completa do Player Core)
+
+Conferida no Archives of Nethys. [X] indica condição com valor.
 
 | Condição | Efeito resumido | Tipo de efeito |
 | --- | --- | --- |
-| Agarrado (Grabbed) | imobilizado e desprevenido | movimento, defesa |
-| Amedrontado X (Frightened) | −X em todos os testes e CDs; cai 1 por turno | rolagem, acumulável |
-| Atordoado X (Stunned) | perde X ações | ação |
-| Cego / Ofuscado / Surdo | sentidos; Ofuscado dá chance de errar | sentido |
-| Confuso (Confused) | age de forma aleatória, ataca qualquer um | controle |
-| Desajeitado X (Clumsy) | −X em testes de Destreza | atributo específico |
+| Acelerado (Quickened) | ganha 1 ação extra por turno, para o uso que a fonte permitir | positiva, ação |
+| Agarrado (Grabbed) | desprevenido e imobilizado; ações de manipular podem falhar | movimento, defesa |
+| Amedrontado [X] (Frightened) | −X em todos os testes e CDs; cai 1 no fim de cada turno | rolagem, acumulável |
+| Atordoado [X] (Stunned) | perde ações igual ao valor | ação |
+| Caído (Prone) | desprevenido; −2 para atacar; só rasteja ou levanta | posição |
+| Cego (Blinded) | não vê; terreno difícil; imune a efeitos visuais | sentido |
+| Condenado [X] (Doomed) | reduz em X o valor de Morrendo em que se morre | morte |
+| Confuso (Confused) | desprevenido; ataca a esmo; sem reações | controle |
+| Controlado (Controlled) | quem controla decide as ações | controle |
+| Desajeitado [X] (Clumsy) | −X em rolagens, CDs e CA de Destreza | atributo específico |
 | Desprevenido (Off-Guard) | −2 na CA | defesa |
-| Drenado X (Drained) | −X em Constituição; perde PV máximos | atributo específico, vida |
-| Enfraquecido X (Enfeebled) | −X em testes de Força | atributo específico |
-| Enjoado X (Sickened) | −X em testes; não come nem bebe; pode gastar ação para vomitar e reduzir | rolagem, restrição |
-| Estupefato X (Stupefied) | −X em testes mentais; pode falhar ao lançar magia | atributo específico |
-| Fascinado (Fascinated) | −2 em Percepção; não usa ações hostis contra outros | atenção, restrição |
-| Fatigado (Fatigued) | −1 em CA e salvaguardas; não explora | defesa, viagem |
-| Fugindo (Fleeing) | precisa gastar ações se afastando | controle |
+| Drenado [X] (Drained) | −X em Constituição e perda de PV máximos | atributo específico, vida |
+| Enfraquecido [X] (Enfeebled) | −X em rolagens de Força | atributo específico |
+| Enjoado [X] (Sickened) | −X em testes; não ingere nada; pode vomitar para reduzir | rolagem, restrição |
+| Escondido (Hidden) | a posição é conhecida, mas não exata; atacá-lo exige teste | sentido, defesa |
+| Estupefato [X] (Stupefied) | −X em Inteligência, Sabedoria e Carisma; magia pode falhar | atributo específico |
+| Fascinado (Fascinated) | −2 em Percepção e perícias; limita ações de concentração | atenção |
+| Fatigado (Fatigued) | −1 em CA e salvaguardas; não faz atividades de viagem | defesa, viagem |
+| Ferido [X] (Wounded) | piora o Morrendo da próxima vez | morte |
+| Fugindo (Fleeing) | gasta as ações tentando se afastar da fonte | controle |
 | Imobilizado (Immobilized) | não se move | movimento |
-| Impedido (Restrained) | imobilizado, desprevenido, só ações físicas limitadas | movimento, defesa |
-| Lento X (Slowed) | perde X ações | ação |
-| Acelerado (Quickened) | ganha 1 ação extra (positiva) | ação |
-| Morrendo X (Dying) | morre em X = 4; salvaguarda de recuperação | morte |
-| Ferido X (Wounded) | aumenta o Morrendo da próxima vez | morte |
-| Condenado X (Doomed) | reduz o limite de Morrendo | morte |
-| Dano persistente | dano a cada turno até passar num teste | tempo |
-| Caído, Paralisado, Petrificado, Inconsciente | semelhantes ao D&D | — |
+| Impedido (Restrained) | desprevenido e imobilizado; só ações de escapar | movimento, defesa |
+| Inconsciente (Unconscious) | não age; −4 em CA, Percepção e Reflexos; cego, desprevenido, caído | ação |
+| Invisível (Invisible) | não detectado por todos; pode ser procurado | sentido |
+| Lento [X] (Slowed) | perde X ações por turno | ação |
+| Morrendo [X] (Dying) | inconsciente; morre no 4; teste de recuperação a cada turno | morte |
+| Não detectado / Despercebido | o outro não sabe onde está ou nem que está ali | sentido |
+| Ocultado (Concealed) | quem ataca faz teste simples (CD 5) ou falha | sentido, defesa |
+| Ofuscado (Dazzled) | se a visão é o único sentido preciso, tudo fica ocultado | sentido |
+| Paralisado (Paralyzed) | desprevenido; só ações mentais | ação |
+| Petrificado (Petrified) | vira pedra; não age nem percebe | estado extremo |
+| Sobrecarregado (Encumbered) | desajeitado 1 e −3 m de deslocamento | movimento, carga |
+| Surdo (Deafened) | não ouve; ações auditivas podem falhar | sentido |
+| Dano persistente | dano a cada turno até passar num teste simples | tempo |
+| Quebrado (Broken) | só objetos | objeto |
+| Atitudes (Amistoso, Prestativo, Indiferente, Inamistoso, Hostil) | disposição de uma criatura | social |
 
 ## Chronicos hoje
 
