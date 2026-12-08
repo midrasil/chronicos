@@ -34,7 +34,7 @@ depois que todos os blocos forem discutidos.
 | B. Perícias | B5 Lista e sobreposições · B6 Escala · B7 Perfis de criação · B8 Regras especiais | fechado em 2026-12-07 |
 | C. Vida | C9 Trilha · C10 Gravidade do dano · C11 Trilha cheia · C12 Recuperação | fechado em 2026-12-07 |
 | D. Vontade | D13 Trilha e usos · D14 Trilha cheia e Romper Limite · D15 Recuperação | fechado em 2026-12-07 |
-| Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos | — |
+| Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos · reavaliar as Propriedades de arma (ex.: Guarda) | em discussão |
 | Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | — |
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | — |
@@ -261,5 +261,111 @@ Decisões do Vitor (2026-12-07), que valem para todo o bloco D e para o E:
   Vitor: Ambição "encontrar o homem que matou meu irmão"; Desejo "encontrar o
   ferreiro que forjou a faca que o matou, para rastrear o assassino".
 
+### Maestrias — em discussão
+
+Pesquisa de apoio: `docs/reavaliacao/pesquisa-maestrias.md`. Processo:
+primeiro definir nome e efeito de cada Maestria, candidato por candidato, sem
+armas; depois uma passada única de distribuição nas armas, com justificativa
+marcial para cada uma, revisada pelo Vitor.
+
+- **Golpe Crítico**: vencer um Ataque com **pelo menos um par de
+  10**. É o gatilho padrão das Maestrias de crítico.
+- **Distribuição nas armas segue a lógica marcial real.** Ex.: Varredura é
+  de armas pensadas para enfrentar vários oponentes (montante, espadas
+  grandes como a Zweihänder), não de machados, que são mais ferramentas.
+- **Tamanho da lista:** cerca de 10 a 12 Maestrias para as ~25 armas do
+  catálogo; várias armas podem compartilhar a mesma Maestria.
+- **Nenhuma Maestria exige abrir mão de dano** (Margem ou Dano da arma) para
+  aplicar seu efeito.
+- **Critério de dano das Maestrias:** efeito **frequente** (ex.: ao perder um
+  Ataque) causa **dano superficial**; efeito **raro** (Golpe Crítico) causa o
+  **dano padrão**.
+- **Varredura** (em inglês, *Cleave*; reformulada): no Golpe Crítico, o alvo sofre o dano normal e
+  uma criatura **adjacente** a ele, ao alcance da arma, sofre o **Dano da
+  arma**, sem rolagem, com a gravidade padrão (agravado, salvo indicação da
+  fonte).
+- **Raspão** (*Graze*; mantida, ajustada): quando o personagem é o
+  **atacante** e **perde** o Confronto, o alvo sofre o **Dano da arma
+  inteiro** como **dano superficial**. Não vale quando o personagem é o
+  defensor. Não vale se o atacante não obteve nenhum Sucesso. O empate segue
+  a regra geral. Distribuição em outras armas fica para depois.
+- **Empurrar** (*Push*; nova, separada do Deslocar): ao vencer um Ataque,
+  empurra o alvo **2 quadrados em linha reta**, para longe do atacante,
+  respeitando os limites de Tamanho.
+- **Deslocar** (mantida): ao vencer um Ataque, move o alvo **1 quadrado em
+  qualquer direção**, inclusive para perto, respeitando os limites de
+  Tamanho.
+- **Perfurar** (reformulada, inspirada no grupo Picareta do Pathfinder): no
+  **Golpe Crítico**, o ataque ignora uma quantidade da **Absorção total**
+  (Absorção base + armadura) do alvo igual ao **Dano da arma**. As
+  **Resistências não** são ignoradas. Sai a redução de 1 ponto em toda
+  vitória.
+- **Letal** (reformulada): ao vencer um Ataque, **cada 10** na rolagem do
+  atacante soma **+1 de dano**, sem precisar de par. Sai o "Dano da arma por
+  par de 10".
+- **Entravar** (antes Debilitante (Lento); reformulada): ao vencer
+  um Ataque, **sem abrir mão do dano**, o alvo recebe uma condição que
+  **reduz a Movimentação** (nome a definir no passo Condições, ex.: Manco,
+  Debilitado ou o atual Lento) **até o fim do próximo Turno do alvo**.
+- **Abalar** (antes Debilitante (Abalado); reformulada): ao vencer um
+  Ataque, sem custo, o alvo fica **Abalado** até o fim do próximo Turno dele.
+  O efeito de Abalado é definido no passo Condições.
+- **Embalo** (*Vex*; reformulada): ao vencer um Ataque **iniciado pelo
+  personagem**, o próximo Ataque que ele iniciar contra o **mesmo alvo**, até
+  o fim do seu próximo Turno, recebe **+2 dados**, valor fixo e sem acúmulo.
+  Responder a um ataque não ativa nem consome o Embalo. Descartados: o
+  acúmulo (difícil de balancear) e a Pressão (impedir Esquiva), que à
+  distância deixava o alvo sem resposta.
+- **Novas Maestrias escolhidas** (lista final com 11): **Derrubar** e
+  **Aparar**. O **Executar** entrou e foi removido. Descartados os demais
+  candidatos novos (inclusive Sangrar).
+- **Derrubar** (nova; Maestria que aprimora Manobra): com a arma dominada, a
+  **Manobra Derrubar** usa a **Reserva de ataque da arma** no lugar de Força +
+  Atletismo, o **empate derruba**, e ao derrubar o alvo sofre o **Dano da
+  arma como dano superficial**.
+- **Aparar** (nova): com a arma dominada (corpo a corpo), o personagem pode
+  **Defender sem escudo**, usando a **Reserva de ataque da arma** (a mesma do
+  Derrubar), **sem Proteção** nem outro bônus. A Maestria só habilita a
+  defesa.
+- **Executar**: definida (contra alvo Ferido, somava o Dano da arma mais uma
+  vez) e depois **removida** por ser forte demais. A lista fica com **11
+  Maestrias**.
+
+#### Distribuição nas armas — aprovada em 2026-12-07
+
+| Arma | Maestria | Justificativa marcial |
+| --- | --- | --- |
+| Adaga | Letal | estocada curta em ponto vital, nas frestas |
+| Espada Curta | Embalo | estocadas curtas e seguidas, pressão constante (gládio) |
+| Machadinha | Entravar | golpe baixo nas pernas, o gancho que trava o avanço |
+| Porrete | Abalar | pancada que atordoa |
+| Lança Curta | Letal | estocada precisa em ponto vital |
+| Cimitarra | Aparar | sabre de corte com guarda e defesa ativa |
+| Espada Longa | Aparar | o aparar é o centro dos tratados de espada longa (Liechtenauer, Fiore) |
+| Maça | Perfurar | arma feita para vencer armadura |
+| Martelo de Guerra | Perfurar | bico e martelo contra placas |
+| Mangual | Derrubar | a corrente enrola e derruba (Pathfinder: Mangual) |
+| Machado de Batalha | Deslocar | o gancho do machado puxa escudo e oponente |
+| Montante | Varredura | o montante ibérico foi pensado contra vários oponentes |
+| Machado Grande | Raspão | o peso do golpe machuca mesmo quando é bloqueado |
+| Malho | Raspão | a massa que machuca mesmo quando é bloqueada |
+| Clava Massiva | Empurrar | o impacto que arremessa (Pathfinder: Clava) |
+| Porrete com Espinhos | Raspão | os espinhos ferem mesmo de raspão |
+| Alabarda | Derrubar | o gancho da haste derruba cavaleiros e infantes |
+| Bordão | Varredura | Silver e Swetnam: o bastão longo contra vários |
+| Chicote | Deslocar | o chicote laça e puxa |
+| Lança | Empurrar | a lança longa mantém o inimigo à distância |
+| Arco Curto | Embalo | disparos rápidos e seguidos |
+| Arco Longo | Letal | o tiro preciso de longe |
+| Besta | Perfurar | o virote atravessa armadura |
+| Funda | Abalar | a pedra que atordoa (Pathfinder: Funda) |
+| Dardo | Entravar | arremessos que atrasam o avanço |
+
+Cada Maestria aparece em 2 armas, exceto Perfurar, Letal e Raspão (3).
+
 ## Ideias em aberto
+
+- **Luta com duas armas** (levantada em 2026-12-07): hoje o personagem só
+  escolhe com qual arma ataca a cada Ataque. O Vitor tem ideias para um
+  funcionamento próprio; ver também a sinergia com o Embalo.
 
