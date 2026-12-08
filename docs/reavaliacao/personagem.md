@@ -39,7 +39,7 @@ depois que todos os blocos forem discutidos.
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
-| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart e Disciplinas do V5) | a abrir |
+| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: nível 1 fechado, nível 2 a abrir |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -213,7 +213,7 @@ depois que todos os blocos forem discutidos.
 - Cura em combate e tratamento sem alguém com Curar ficam para habilidades e
   Consumíveis futuros.
 
-### D13–D15. Vontade como recurso — fechado em 2026-12-07
+### D13–D15. Vontade como recurso — fechado em 2026-12-07; reaberto e fechado de novo em 2026-12-08 (gasto e empréstimo)
 
 Decisões do Vitor (2026-12-07), que valem para todo o bloco D e para o E:
 
@@ -251,6 +251,26 @@ Decisões do Vitor (2026-12-07), que valem para todo o bloco D e para o E:
 - **D14** (trilha cheia e Romper Limite) e **D15** (recuperação) ficam
   resolvidos por estas decisões: não há trilha cheia nem Romper Limite, e a
   Vontade só se recupera no Descanso Prolongado.
+
+#### Reabertura do bloco D (2026-12-08): gasto e empréstimo
+
+- A Vontade tem duas formas de uso:
+  - **Gastar**: efeitos **instantâneos** (ex.: rerrolagem). O ponto só volta
+    no Descanso Prolongado.
+  - **Emprestar**: efeitos **que duram** (ex.: Adrenalina, posturas, auras). O
+    ponto fica **travado** enquanto o efeito existe e **volta** quando ele
+    termina; todo empréstimo termina no máximo no fim da Cena.
+- Cada ponto da trilha tem três estados: **disponível**, **travado** e
+  **gasto**.
+- **Esgotado** vale quando não há **nenhum ponto disponível** (travados
+  contam como indisponíveis).
+- **Exaustão** serve só para **gastar**: o personagem Esgotado não pode
+  emprestar usando Exaustão.
+- **Sem recuperação de Vontade durante a sessão**: o empréstimo resolve a
+  preocupação de inflar a Vontade (descartada a ideia do par de 10). Como os
+  combates são raros, a Vontade funciona quase como recurso por combate. O
+  Vitor vai **testar em jogo** sem recuperação; habilidades de recuperação por
+  Domínio ou um Descanso Curto ficam como alternativas se os testes pedirem.
 
 ### E16. Ambição e Desejo — fechado em 2026-12-07
 
@@ -535,6 +555,79 @@ fim as lacunas (sentidos, controle, atributo específico).
   - **Conteúdo:** os Domínios do núcleo serão desenhados um a um, habilidade
     por habilidade, usando como base os domínios do Daggerheart e os poderes
     das Disciplinas do Vampiro V5, mesclados.
+
+### H. Domínios e habilidades — em discussão
+
+- **Base:** Daggerheart, D&D 5e/2024 e Pathfinder 2e remaster. As
+  Disciplinas do Vampiro ficam para Domínios mágicos no futuro.
+- **Opções por nível:** **5 habilidades por nível**, 25 por Domínio. O
+  personagem escolhe uma a cada nível.
+
+#### Domínio Marcial
+
+- **Nome:** Marcial (sorteado entre Marcial e Guerra).
+- **Escopo:** **técnica marcial**, como o guerreiro do D&D. Força bruta e
+  fúria ficam para um futuro Domínio no estilo bárbaro.
+- Pesquisa de apoio: `docs/reavaliacao/pesquisa-dominio-marcial.md`.
+- **Habilidade × Maestria**: a **Maestria** é o efeito **constante e mais
+  leve**, preso a uma arma; a **Habilidade** é o efeito **pontual e mais
+  forte**, com qualquer arma, limitado por Cena, Vontade ou usos. Por isso
+  podem conviver efeitos parecidos.
+- **Princípio de custos das habilidades** (em discussão): cada habilidade usa
+  um tipo de custo, para não inflar a Vontade: **passiva**, **custo em ação**
+  (Ação ou Movimentação, como no Pathfinder), **usos por Descanso
+  Prolongado**, **gasto de Vontade** ou **empréstimo de Vontade**. Pode
+  combinar: **uma vez por Cena grátis, depois 1 Vontade por uso** (ex.:
+  Investida Súbita).
+- **Adrenalina** (regra geral nova): espaços extras à frente da trilha de
+  Vida; todo dano a preenche primeiro; não acumula (fica o maior valor); some
+  no fim da Cena; não conta para Ferido nem para a trilha cheia. Na interface,
+  a trilha ganha outra cor (decisão de front-end, para depois).
+- **Nível 1, habilidade 1 — Aguentar Firme** (fechada em 2026-12-08). Texto:
+  > **Aguentar Firme** — *Marcial 1 · empréstimo de 1 Vontade · uma vez por
+  > Cena · não gasta a Ação*. Durante o seu Turno, você pode emprestar 1 ponto
+  > de Vontade para ganhar **Adrenalina** igual ao seu Vigor. O ponto fica
+  > travado enquanto a Adrenalina durar e volta a ficar disponível quando ela
+  > terminar. Durante o seu Turno, você pode encerrar a Adrenalina a qualquer
+  > momento para recuperar o ponto de Vontade.
+- **Nível 1, habilidade 2 — Investida Súbita** (fechada em 2026-12-08):
+  > **Investida Súbita** — *Marcial 1 · uma vez por Cena; depois, 1 Vontade
+  > por uso*. Quando você usa a Ação para Correr e termina o deslocamento
+  > adjacente a um inimigo, você pode fazer um Ataque corpo a corpo contra
+  > ele, com arma ou desarmado. Depois do primeiro uso na Cena, você pode
+  > gastar 1 ponto de Vontade para usá-la de novo.
+- **Nível 1, habilidade 3 — Comando de Batalha** (fechada em 2026-12-08):
+  > **Comando de Batalha** — *Marcial 1 · custa a Ação*. Escolha um aliado que
+  > possa ver ou ouvir você. Ele faz imediatamente um Ataque, fora do Turno
+  > dele. Para cada ponto de Vontade que você gastar, o aliado soma +1 dado à
+  > Reserva desse Ataque, até um máximo igual ao seu nível no Domínio
+  > Marcial.
+- **Nível 1, habilidade 4 — Golpe Derrubador** (fechada em 2026-12-08):
+  > **Golpe Derrubador** — *Marcial 1 · uma vez por Cena; depois, 1 Vontade
+  > por uso*. Quando você vence um Ataque corpo a corpo, pode forçar o alvo a
+  > fazer um teste de Resistência Física (Agilidade), com Dificuldade igual
+  > aos Sucessos do seu Ataque. Se falhar, ele fica Caído. Respeita os
+  > requisitos da Manobra Derrubar, como o limite de Tamanho.
+- **Nível 1, habilidade 5 — Golpe Desarmante** (fechada em 2026-12-08):
+  > **Golpe Desarmante** — *Marcial 1 · uma vez por Cena; depois, 1 Vontade
+  > por uso*. Quando você vence um Ataque corpo a corpo, pode forçar o alvo a
+  > fazer um teste de Resistência Física (Força), com Dificuldade igual aos
+  > Sucessos do seu Ataque. Se falhar, ele larga um item que empunha.
+  > Respeita os requisitos da Manobra Desarmar.
+- **Padrão de resistência contra habilidades ligadas a um Ataque**: a
+  Dificuldade é igual aos **Sucessos do Ataque** vencido (quanto melhor o
+  golpe, mais difícil resistir).
+- **Nível 1 do Marcial — fechado em 2026-12-08**: Aguentar Firme, Investida
+  Súbita, Comando de Batalha, Golpe Derrubador e Golpe Desarmante.
+- **Manobras do Mestre de Batalha espalhadas pelos níveis** (plano): nível
+  2 com Golpe Empurrão, Golpe Agarrador, Golpe Distrativo e Ataque
+  Provocador; nível 3 ou mais com Contra-ataque, Finta, Passos Evasivos,
+  Varredor, Troca de Posição e Avaliação Tática.
+- **Adrenalina vira condição com valor** (ex.: "Adrenalina 3"): o dano reduz
+  primeiro o valor; termina em 0 ou no fim da Cena; não acumula (fica o maior
+  valor); não conta para a trilha cheia nem para Ferido.
+- **Estilo de texto das habilidades**: cabeçalho curto em linha e só a
+  mecânica, como no D&D; sem tabela e sem ambientação.
 
 ## Ideias em aberto
 
