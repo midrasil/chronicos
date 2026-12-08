@@ -37,7 +37,7 @@ depois que todos os blocos forem discutidos.
 | Maestrias | Revisão da lista de Maestrias, do Domínio de arma e dos custos · reavaliar as Propriedades de arma (ex.: Guarda) | fechado em 2026-12-08 |
 | Condições | Estudo das condições do D&D 5e e do PF2e · proposta para as 19 condições do Chronicos, com efeitos diversos | fechado em 2026-12-08 |
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
-| F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | F17 em discussão |
+| F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | — |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
@@ -307,9 +307,9 @@ marcial para cada uma, revisada pelo Vitor.
   um Ataque, **sem abrir mão do dano**, o alvo recebe uma condição que
   **reduz a Movimentação** (nome a definir no passo Condições, ex.: Manco,
   Debilitado ou o atual Lento) **até o fim do próximo Turno do alvo**.
-- **Abalar** (antes Debilitante (Abalado); reformulada): ao vencer um
-  Ataque, sem custo, o alvo fica **Abalado** até o fim do próximo Turno dele.
-  O efeito de Abalado é definido no passo Condições.
+- **Desequilibrar** (antes Debilitante (Abalado), depois Abalar; reformulada): ao vencer um
+  Ataque, sem custo, o alvo fica **Desprevenido** até o fim do próximo Turno
+  dele (antes aplicava Abalado, removido no F20).
 - **Embalo** (*Vex*; reformulada): ao vencer um Ataque **iniciado pelo
   personagem**, o próximo Ataque que ele iniciar contra o **mesmo alvo**, até
   o fim do seu próximo Turno, recebe **+2 dados**, valor fixo e sem acúmulo.
@@ -338,7 +338,7 @@ marcial para cada uma, revisada pelo Vitor.
 | Adaga | Letal | estocada curta em ponto vital, nas frestas |
 | Espada Curta | Embalo | estocadas curtas e seguidas, pressão constante (gládio) |
 | Machadinha | Entravar | golpe baixo nas pernas, o gancho que trava o avanço |
-| Porrete | Abalar | pancada que atordoa |
+| Porrete | Desequilibrar | pancada que atordoa |
 | Lança Curta | Letal | estocada precisa em ponto vital |
 | Cimitarra | Aparar | sabre de corte com guarda e defesa ativa |
 | Espada Longa | Aparar | o aparar é o centro dos tratados de espada longa (Liechtenauer, Fiore) |
@@ -358,7 +358,7 @@ marcial para cada uma, revisada pelo Vitor.
 | Arco Curto | Embalo | disparos rápidos e seguidos |
 | Arco Longo | Letal | o tiro preciso de longe |
 | Besta | Perfurar | o virote atravessa armadura |
-| Funda | Abalar | a pedra que atordoa (Pathfinder: Funda) |
+| Funda | Desequilibrar | a pedra que atordoa (Pathfinder: Funda) |
 | Dardo | Entravar | arremessos que atrasam o avanço |
 
 Cada Maestria aparece em 2 armas, exceto Perfurar, Letal e Raspão (3).
@@ -387,10 +387,10 @@ fim as lacunas (sentidos, controle, atributo específico).
   Táticas, acúmulos raramente importam. (Noção de design; não precisa virar
   texto de regra.)
 
-- **Abalado** (reformulada): **guarda aberta**. **−2 dados para Esquivar e
-  Defender** até o fim do próximo Turno do personagem. Equivale ao
-  Desprevenido do Pathfinder e preenche a lacuna de defesa reduzida. Aplicada
-  pela Maestria Abalar.
+- **Abalado é removido** (decisão de 2026-12-08, no F20). A "guarda aberta"
+  passa a ser a condição **Desprevenido**: **−2 dados em qualquer resposta a
+  um Confronto** (Aceitar, Esquivar ou Defender). É aplicada pelo flanqueio e
+  pela Maestria Desequilibrar (até o fim do próximo Turno do alvo).
 - **Debilitado** fica como a condição de **−2 dados em rolagens Físicas**
   (fontes a definir, já que a Vida cheia não a aplica mais).
 - **Nauseado** (nova): a cada Turno, o personagem usa a
@@ -463,6 +463,44 @@ fim as lacunas (sentidos, controle, atributo específico).
   Não tem condição seguinte no 6º acúmulo.
 - Ficam **fora do núcleo**: Enfeitiçado, Surdo e Fascinado (cenários e
   Capacidades podem criá-las).
+
+### F17. Iniciativa — fechado em 2026-12-08
+
+- Mantém-se como está: Reserva de **Astúcia + Determinação** no início da
+  Cena, ordem fixa do maior para o menor número de Sucessos e as regras
+  atuais de empate.
+
+### F18. Movimentação e Tamanho — fechado em 2026-12-08
+
+- **Sem ataque de oportunidade no núcleo.** Proteger aliados e punir quem
+  sai do alcance fica para habilidades futuras (ex.: uma linha de defensor),
+  como o texto de Movimentação já prevê.
+- Mantêm-se: Movimentação base 6, Movimentação Especial, Correr e as regras
+  de Tamanho.
+- Ajuste de texto: **Terreno Difícil dobra o custo** do deslocamento
+  (normal 1 → 2; Movimentação Especial 2 → 4), em vez de "os custos se
+  somam".
+
+### F19. Carga, Sobrecarga e Absorção — fechado em 2026-12-08
+
+- Mantêm-se a **Carga** (5 + Força, Mochila +2) e a **Absorção** (base +
+  armadura).
+- **Sobrecarga vira uma condição** própria: **Movimentação base pela metade**,
+  **não pode Correr nem Esquivar**. Sai o −2 dados Físicos. Acima do dobro da
+  Carga máxima, o personagem não se move carregando tudo.
+
+### F20. Respostas ao ataque — fechado em 2026-12-08
+
+- Mantém-se a estrutura: **Aceitar o Confronto**, **Defender** e **Esquivar**,
+  com a tabela atual de resultados e o **alvo sem resposta** (1 Sucesso).
+- Incorporar as decisões anteriores: Aparar (Defender sem escudo com a Maestria),
+  Sobrecarga (não pode Esquivar), Caído (golpe sem apoio), Paralisado e
+  Incapacitado como alvo sem resposta.
+- O **Golpe Crítico vale também para quem revida** ao Aceitar o Confronto.
+- **Vantagem Numérica sai.** No lugar, **Flanqueado**: o alvo está flanqueado
+  quando dois inimigos que o ameaçam corpo a corpo estão em **lados opostos**
+  dele; enquanto isso, fica **Desprevenido** contra os ataques corpo a corpo
+  deles.
 
 ## Ideias em aberto
 
