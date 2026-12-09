@@ -39,7 +39,7 @@ depois que todos os blocos forem discutidos.
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
-| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: níveis 1 a 4 fechados (formato 4-3-3-2-2), nível 5 a abrir |
+| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial completo (14 cartas, 2026-12-09); próximos Domínios a definir |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -639,7 +639,7 @@ fim as lacunas (sentidos, controle, atributo específico).
   Firme, Investida Súbita, Golpe Derrubador e Golpe Desarmante; **nível 2**
   Golpe Distrativo, Provocação e Ordem de Avanço; **nível 3** Golpe
   Agarrador, Comando de Batalha e Encorajar (com reforço); **nível 4** Redemoinho e Ataque
-  Duplo; **nível 5** a fazer (2 cartas). O Golpe Empurrão fica de fora por ora.
+  Duplo; **nível 5** Inquebrável e Surto de Ação. O Golpe Empurrão fica de fora por ora.
 - **Manobras do Mestre de Batalha pelos níveis** (plano, revisto pelo
   critério): nível 2 com Golpe Distrativo e Ataque Provocador; nível 3 com
   Contra-ataque, Passos Evasivos e Finta; nível 4 com Varredor e Troca de
@@ -689,6 +689,16 @@ fim as lacunas (sentidos, controle, atributo específico).
   > uso*. Com a Ação, você faz dois Ataques contra o mesmo alvo. Ele só pode
   > Aceitar o Confronto em um deles; no outro, só pode Defender ou Esquivar.
   > Os dois são Ataques comuns: nenhum deles pode ser um Golpe.
+- **Nível 5 — Inquebrável** (fechada em 2026-12-09):
+  > **Inquebrável** — *Marcial 5 · uma vez por Descanso Prolongado*. Quando
+  > você ficaria Incapacitado, em vez disso fica com 1 espaço de Vida livre e
+  > ganha Adrenalina igual ao seu Vigor.
+- **Nível 5 — Surto de Ação** (fechada em 2026-12-09):
+  > **Surto de Ação** — *Marcial 5 · uma vez por Descanso Prolongado*.
+  > Durante o seu Turno, você pode usar duas Ações em vez de uma.
+- **Domínio Marcial completo** (2026-12-09): 14 cartas no formato
+  4-3-3-2-2. Guardada para outro Domínio: **Vontade de Ferro** (uma vez por
+  Descanso Prolongado, recupera todos os pontos de Vontade gastos).
 
 ## Ideias em aberto
 
