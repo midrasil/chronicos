@@ -39,7 +39,7 @@ depois que todos os blocos forem discutidos.
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
-| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: níveis 1 a 3 fechados (formato 4-3-3-2-2), nível 4 a abrir |
+| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: níveis 1 a 4 fechados (formato 4-3-3-2-2), nível 5 a abrir |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -638,8 +638,8 @@ fim as lacunas (sentidos, controle, atributo específico).
 - **Distribuição no formato 4-3-3-2-2** (2026-12-09): **nível 1** Aguentar
   Firme, Investida Súbita, Golpe Derrubador e Golpe Desarmante; **nível 2**
   Golpe Distrativo, Provocação e Ordem de Avanço; **nível 3** Golpe
-  Agarrador, Comando de Batalha e Encorajar (com reforço); **níveis 4 e 5**
-  a fazer (2 cartas cada). O Golpe Empurrão fica de fora por ora.
+  Agarrador, Comando de Batalha e Encorajar (com reforço); **nível 4** Redemoinho e Ataque
+  Duplo; **nível 5** a fazer (2 cartas). O Golpe Empurrão fica de fora por ora.
 - **Manobras do Mestre de Batalha pelos níveis** (plano, revisto pelo
   critério): nível 2 com Golpe Distrativo e Ataque Provocador; nível 3 com
   Contra-ataque, Passos Evasivos e Finta; nível 4 com Varredor e Troca de
@@ -678,6 +678,17 @@ fim as lacunas (sentidos, controle, atributo específico).
   > **Ordem de Avanço** — *Marcial 2 · gasta a Movimentação*. Escolha um
   > aliado que possa ver ou ouvir você. Ele pode se mover imediatamente até a
   > metade da Movimentação base dele, fora do Turno dele.
+- **Nível 4 — Redemoinho** (fechada em 2026-12-09):
+  > **Redemoinho** — *Marcial 4 · uma vez por Cena; depois, 1 Vontade por
+  > uso*. Com a Ação, você faz um Ataque corpo a corpo contra cada inimigo
+  > adjacente, com uma única rolagem. Escolha um deles como alvo principal:
+  > ele responde normalmente. Os demais só podem responder com Defender ou
+  > Esquivar.
+- **Nível 4 — Ataque Duplo** (fechada em 2026-12-09):
+  > **Ataque Duplo** — *Marcial 4 · uma vez por Cena; depois, 1 Vontade por
+  > uso*. Com a Ação, você faz dois Ataques contra o mesmo alvo. Ele só pode
+  > Aceitar o Confronto em um deles; no outro, só pode Defender ou Esquivar.
+  > Os dois são Ataques comuns: nenhum deles pode ser um Golpe.
 
 ## Ideias em aberto
 
