@@ -39,7 +39,7 @@ depois que todos os blocos forem discutidos.
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
-| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: níveis 1 e 2 fechados, nível 3 a abrir |
+| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: níveis 1 a 3 fechados (formato 4-3-3-2-2), nível 4 a abrir |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -558,10 +558,16 @@ fim as lacunas (sentidos, controle, atributo específico).
 
 ### H. Domínios e habilidades — em discussão
 
-- **Base:** Daggerheart, D&D 5e/2024 e Pathfinder 2e remaster. As
-  Disciplinas do Vampiro ficam para Domínios mágicos no futuro.
-- **Opções por nível:** **5 habilidades por nível**, 25 por Domínio. O
-  personagem escolhe uma a cada nível.
+- **Base:** principalmente o **Daggerheart**, além de Pathfinder 2e remaster,
+  D&D 5e/2024 e, como inspiração, o Vampiro (reforçado em 2026-12-09).
+- **Mantidas as cartas com nível** (2026-12-09): a ideia de lista livre sem
+  nível e a "técnica de mestre" foram discutidas e descartadas.
+- **Cartas por nível** (revisto em 2026-12-09, no estilo do domínio Blade do
+  Daggerheart): **4 no nível 1, 3 no 2, 3 no 3, 2 no 4 e 2 no 5**, total de
+  **14 cartas por Domínio**. A cada nível, o personagem escolhe uma carta do
+  seu nível **ou de nível menor** (confirmado: ao subir do nível 2 para o 3,
+  pode pegar uma carta de nível 3, 2 ou 1). As 10 cartas já feitas do
+  Marcial serão redistribuídas nesse formato, com ajustes de força.
 
 #### Domínio Marcial
 
@@ -607,12 +613,13 @@ fim as lacunas (sentidos, controle, atributo específico).
   > vencer, o alvo faz um teste de Resistência Física (Força), com
   > Dificuldade igual aos Sucessos do seu Ataque. Se falhar, larga um item
   > que empunha. Respeita os requisitos da Manobra Desarmar.
-- **Nível 1 — Golpe Agarrador** (fechada em 2026-12-08):
-  > **Golpe Agarrador** — *Marcial 1 · Golpe · sem limite de usos*. Com a Ação, tendo uma mão livre, você faz um Ataque
-  > corpo a corpo. Se vencer, o alvo faz um teste de Resistência Física
-  > (Força), com Dificuldade igual aos Sucessos do seu Ataque. Se falhar,
-  > fica Agarrado por você. Respeita os requisitos da Manobra Agarrar.
-
+- **Nível 3 — Golpe Agarrador** (subiu do nível 1 com reforço, 2026-12-09):
+  > **Golpe Agarrador** — *Marcial 3 · Golpe · sem limite de usos*. Com a
+  > Ação, tendo uma mão livre, você faz um Ataque corpo a corpo. Se vencer,
+  > o alvo faz um teste de Resistência Física (Força), com Dificuldade igual
+  > aos Sucessos do seu Ataque. Se falhar, fica Agarrado por você e, enquanto
+  > estiver Agarrado, também fica **Desprevenido**. Respeita os requisitos da
+  > Manobra Agarrar.
 - **Golpes** (regra das habilidades de ataque, como no Pathfinder): são
   Ataques especiais **declarados com a Ação**, e não efeitos que surgem depois
   de vencer. Cada Ataque é **um único Golpe**, então nunca se combinam dois
@@ -628,10 +635,11 @@ fim as lacunas (sentidos, controle, atributo específico).
   as respostas ao Ataque); **4** vários alvos ou efeitos combinados; **5**
   técnicas de assinatura, poucas e decisivas. Opções do mesmo nível têm força
   parecida.
-- **Nível 1 do Marcial — fechado em 2026-12-08** (revisado pelo critério):
-  Aguentar Firme, Investida Súbita, Golpe Derrubador, Golpe Desarmante e
-  Golpe Agarrador. O Comando de Batalha subiu para o nível 2. O Golpe
-  Empurrão fica de fora por ora (a Maestria Empurrar cobre algo parecido).
+- **Distribuição no formato 4-3-3-2-2** (2026-12-09): **nível 1** Aguentar
+  Firme, Investida Súbita, Golpe Derrubador e Golpe Desarmante; **nível 2**
+  Golpe Distrativo, Provocação e Ordem de Avanço; **nível 3** Golpe
+  Agarrador, Comando de Batalha e Encorajar (com reforço); **níveis 4 e 5**
+  a fazer (2 cartas cada). O Golpe Empurrão fica de fora por ora.
 - **Manobras do Mestre de Batalha pelos níveis** (plano, revisto pelo
   critério): nível 2 com Golpe Distrativo e Ataque Provocador; nível 3 com
   Contra-ataque, Passos Evasivos e Finta; nível 4 com Varredor e Troca de
@@ -641,12 +649,11 @@ fim as lacunas (sentidos, controle, atributo específico).
   valor); não conta para a trilha cheia nem para Ferido.
 - **Estilo de texto das habilidades**: cabeçalho curto em linha e só a
   mecânica, como no D&D; sem tabela e sem ambientação.
-- **Nível 2 — Comando de Batalha** (fechada em 2026-12-08):
-  > **Comando de Batalha** — *Marcial 2 · custa a Ação*. Escolha um aliado que
+- **Nível 3 — Comando de Batalha** (subiu do nível 2 com reforço, 2026-12-09):
+  > **Comando de Batalha** — *Marcial 3 · custa a Ação*. Escolha um aliado que
   > possa ver ou ouvir você. Ele faz imediatamente um Ataque, fora do Turno
-  > dele. Para cada ponto de Vontade que você gastar, o aliado soma +1 dado à
-  > Reserva desse Ataque, até um máximo igual ao seu nível no Domínio
-  > Marcial.
+  > dele, somando **+2 dados** à Reserva. Você pode gastar Vontade para somar
+  > +1 dado por ponto, até um máximo igual ao seu nível no Domínio Marcial.
 - **Nível 2 — Golpe Distrativo** (fechada em 2026-12-09):
   > **Golpe Distrativo** — *Marcial 2 · Golpe · sem limite de usos*. Com a
   > Ação, você faz um Ataque. Se vencer, o alvo fica Desprevenido contra o
@@ -661,18 +668,16 @@ fim as lacunas (sentidos, controle, atributo específico).
   sofre **−2 dados nos Ataques contra quem não tem a condição Provocador
   ligada a ela**. Sem teste de resistência (como o Goading Attack do D&D). No
   Foundry, a condição fica no usuário e nos alvos, ligando os dois.
-- **Nível 2 — Encorajar** (fechada em 2026-12-09):
-  > **Encorajar** — *Marcial 2 · empréstimo de 1 Vontade · custa a Ação*.
+- **Nível 3 — Encorajar** (subiu do nível 2 com reforço, 2026-12-09):
+  > **Encorajar** — *Marcial 3 · empréstimo de 1 Vontade · custa a Ação*.
   > Escolha um aliado que possa ver ou ouvir você. Ele ganha Adrenalina igual
-  > ao seu nível no Domínio Marcial. O seu ponto de Vontade fica travado
-  > enquanto a Adrenalina dele durar e volta a ficar disponível quando ela
-  > terminar.
+  > ao seu nível no Domínio Marcial e **perde todos os acúmulos de Medo** (o
+  > Apavorado termina). O seu ponto de Vontade fica travado enquanto a
+  > Adrenalina dele durar e volta a ficar disponível quando ela terminar.
 - **Nível 2 — Ordem de Avanço** (fechada em 2026-12-09):
   > **Ordem de Avanço** — *Marcial 2 · gasta a Movimentação*. Escolha um
   > aliado que possa ver ou ouvir você. Ele pode se mover imediatamente até a
   > metade da Movimentação base dele, fora do Turno dele.
-- **Nível 2 do Marcial — fechado em 2026-12-09**: Comando de Batalha, Golpe
-  Distrativo, Provocação, Encorajar e Ordem de Avanço.
 
 ## Ideias em aberto
 
