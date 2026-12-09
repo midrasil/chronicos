@@ -39,7 +39,7 @@ depois que todos os blocos forem discutidos.
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
-| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: nível 1 fechado, nível 2 a abrir |
+| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial: níveis 1 e 2 fechados, nível 3 a abrir |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -647,6 +647,32 @@ fim as lacunas (sentidos, controle, atributo específico).
   > dele. Para cada ponto de Vontade que você gastar, o aliado soma +1 dado à
   > Reserva desse Ataque, até um máximo igual ao seu nível no Domínio
   > Marcial.
+- **Nível 2 — Golpe Distrativo** (fechada em 2026-12-09):
+  > **Golpe Distrativo** — *Marcial 2 · Golpe · sem limite de usos*. Com a
+  > Ação, você faz um Ataque. Se vencer, o alvo fica Desprevenido contra o
+  > próximo Ataque que sofrer, até o início do seu próximo Turno. Sem teste
+  > de resistência.
+- **Nível 2 — Provocação** (fechada em 2026-12-09):
+  > **Provocação** — *Marcial 2 · custa a Ação*. Escolha até um número de
+  > criaturas igual ao seu nível no Domínio Marcial que possam ver ou ouvir
+  > você, a até 6 quadrados. Você fica **Provocador** e elas ficam
+  > **Provocadas** por você até o fim do próximo Turno delas.
+- **Provocado / Provocador** (nova condição em par): a criatura Provocada
+  sofre **−2 dados nos Ataques contra quem não tem a condição Provocador
+  ligada a ela**. Sem teste de resistência (como o Goading Attack do D&D). No
+  Foundry, a condição fica no usuário e nos alvos, ligando os dois.
+- **Nível 2 — Encorajar** (fechada em 2026-12-09):
+  > **Encorajar** — *Marcial 2 · empréstimo de 1 Vontade · custa a Ação*.
+  > Escolha um aliado que possa ver ou ouvir você. Ele ganha Adrenalina igual
+  > ao seu nível no Domínio Marcial. O seu ponto de Vontade fica travado
+  > enquanto a Adrenalina dele durar e volta a ficar disponível quando ela
+  > terminar.
+- **Nível 2 — Ordem de Avanço** (fechada em 2026-12-09):
+  > **Ordem de Avanço** — *Marcial 2 · gasta a Movimentação*. Escolha um
+  > aliado que possa ver ou ouvir você. Ele pode se mover imediatamente até a
+  > metade da Movimentação base dele, fora do Turno dele.
+- **Nível 2 do Marcial — fechado em 2026-12-09**: Comando de Batalha, Golpe
+  Distrativo, Provocação, Encorajar e Ordem de Avanço.
 
 ## Ideias em aberto
 
