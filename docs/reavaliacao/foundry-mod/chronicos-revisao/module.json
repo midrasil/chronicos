@@ -1,0 +1,14 @@
+{
+  "id": "chronicos-revisao",
+  "title": "Chronicos — Revisão do personagem",
+  "description": "Visualizador somente leitura das decisões da reavaliação do personagem (sem Domínios) e da defasagem do sistema Chronicos no Foundry em relação a elas.",
+  "version": "0.1.0",
+  "authors": [{ "name": "Vitor José Gervasio de Lima", "url": "https://github.com/Flinmt" }],
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": {
+    "systems": [{ "id": "chronicos", "type": "system", "compatibility": {} }]
+  },
+  "esmodules": ["scripts/revisao.js"],
+  "styles": ["styles/revisao.css"],
+  "languages": []
+}
