@@ -39,7 +39,8 @@ depois que todos os blocos forem discutidos.
 | E. Motivações | E16 Ambição e Desejo | fechado em 2026-12-07 |
 | F. Derivados e combate | F17 Iniciativa · F18 Movimentação e Tamanho · F19 Carga, Sobrecarga e Absorção · F20 Respostas ao ataque | fechado em 2026-12-08 |
 | G. Progressão | G21 XP sem níveis e espaço para classes ou Capacidades | fechado em 2026-12-08 |
-| H. Domínios e habilidades | Desenhar os Domínios do núcleo um a um, habilidade por habilidade (base: Daggerheart, D&D 5e/2024 e Pathfinder 2e; Disciplinas do V5 só para Domínios mágicos no futuro) | Marcial completo (14 cartas, 2026-12-09); próximos Domínios a definir |
+| H. Domínios e habilidades | Domínios desenhados carta por carta | substituído pelo bloco I em 2026-12-29 |
+| I. Trunfos, Antecedentes e Desvantagens | Três listas no estilo do Savage Worlds, misturadas às Vantagens e Defeitos do Vampiro V5 | fechado em 2026-12-29; números a testar |
 | Fechamento | Impacto no Foundry e micro etapas de implementação | — |
 
 ## Decisões
@@ -534,7 +535,7 @@ fim as lacunas (sentidos, controle, atributo específico).
   **classes, domínios e cartas do Daggerheart** (pesquisa em
   `docs/reavaliacao/pesquisa-daggerheart.md`). Patamares de XP ficaram como
   ideia possível.
-- **Habilidades por domínios** (em discussão, 2026-12-08): sem limite de mão e
+- **Habilidades por domínios** (substituídas pelo bloco I em 2026-12-29; discussão de 2026-12-08): sem limite de mão e
   sem custo de troca. Domínios no estilo das Disciplinas do V5, com nível de
   **1 a 5** e uma habilidade escolhida por nível. Talvez **sem classes**: o
   personagem começa com **1 ou 2 domínios** e paga um custo extra em XP para
@@ -556,7 +557,10 @@ fim as lacunas (sentidos, controle, atributo específico).
     por habilidade, usando como base os domínios do Daggerheart e os poderes
     das Disciplinas do Vampiro V5, mesclados.
 
-### H. Domínios e habilidades — em discussão
+### H. Domínios e habilidades — substituído em 2026-12-29
+
+> Os Domínios saíram do sistema. As cartas do Marcial e da Fúria viraram
+> Trunfos no bloco I. O texto abaixo fica como registro.
 
 - **Base:** principalmente o **Daggerheart**, além de Pathfinder 2e remaster,
   D&D 5e/2024 e, como inspiração, o Vampiro (reforçado em 2026-12-09).
@@ -699,6 +703,32 @@ fim as lacunas (sentidos, controle, atributo específico).
 - **Domínio Marcial completo** (2026-12-09): 14 cartas no formato
   4-3-3-2-2. Guardada para outro Domínio: **Vontade de Ferro** (uma vez por
   Descanso Prolongado, recupera todos os pontos de Vontade gastos).
+
+### I. Trunfos, Antecedentes e Desvantagens — fechado em 2026-12-29
+
+A lista completa está em [trunfos.md](trunfos.md). O restante do sistema,
+inclusive o combate em grade, continua como decidido nos outros blocos.
+
+- **Três listas separadas**, no estilo do Savage Worlds, misturadas às
+  Vantagens e Defeitos do Vampiro V5. Substituem os Domínios.
+- **Criação:** todo personagem começa com **3 Antecedentes, 2 Trunfos e 2
+  Desvantagens**.
+- **Trunfos** (56, em cinco categorias): não têm nível. Podem ter requisito e
+  alguns têm uma versão **aprimorada**. São a única das três listas comprada
+  com XP. Devem dar algo novo para fazer; somar dados é exceção (princípio do
+  A4).
+- **Antecedentes** (8, lista única): não têm versão aprimorada nem custo em
+  XP. Alguns Trunfos melhoram um Antecedente, como a Biblioteca para o
+  Refúgio, e podem exigir dinheiro na campanha.
+- **Alcance** (Local, Regional, Nacional): mede a importância de Aliado,
+  Contatos, Fama, Nobre e Posição. Muda só pela história, nunca por XP. Na
+  criação, pode subir com o Trunfo **Grande Alcance**.
+- **Desvantagens** (30, lista única): obrigatórias, sem divisão em maior e
+  menor. Não recuperam Vontade nem dão nada em troca.
+- **Desvantagens de comportamento:** o **Narrador** escolhe quando uma delas
+  pesa na cena. O jogador então age de acordo com ela ou gasta 1 Vontade para
+  resistir.
+- **A testar:** custo de 6 XP por Trunfo e os valores em dinheiro.
 
 ## Ideias em aberto
 
